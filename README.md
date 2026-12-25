@@ -1,60 +1,174 @@
-# DT160 • Bộ tích hợp dữ liệu hai thời kỳ
+# DT160 · An toàn cho trẻ em trên các trò chơi hướng metaverse
 
-Giải nén vào D:\DT160_Child_Online_Safety để tạo DT160_Complete cạnh dt160 và DT160_Final. Không ghi đè dự án cũ. Nhấp đúp CHAY_DT160.cmd hoặc chạy từ thư mục dự án cũ với .venv đang bật.
+**Học phần** An toàn bảo mật hệ thống thông tin  
+**Sinh viên** Hoàng Quang Phương · 1150080112 · 11_ĐH_CNPM2  
+**Hình thức** Đồ án cá nhân · Python 3.12 · Phân tích tài liệu công khai
 
-```powershell
-python .\DT160_Complete\run_all.py
-```
+Dự án so sánh cách Roblox, Minecraft, Fortnite, PlayStation và Xbox mô tả các biện pháp bảo vệ trẻ em. Người đọc có thể tra từng nhận định về một tính năng, xem tài liệu hỗ trợ và so sánh hai thời kỳ. Quy trình chạy cục bộ, không cần máy chủ web hay tài khoản trò chơi.
 
-Không cần chạy compare.py riêng. Tệp snapshot/DT160_results.xlsx chứa kết quả sẵn có. Mỗi lần chạy mới tạo runs/<mốc UTC>/DT160_results.xlsx. Xem Matched, Full_evidence, Text_overlap, Two_periods, Lag_sensitivity, Risk_controls, Review_queue và Archive_audit. Tệp human/DT160.xlsx chỉ dùng cho người chấm.
+**Xem nhanh** · [Kết quả Excel](snapshot/DT160_results.xlsx) · [So sánh hai phương án](snapshot/Search.csv) · [Bộ tiêu chí mở rộng](dt160/rubric.txt) · [Đối chiếu hai thời kỳ](snapshot/Two_periods.csv)
 
-study/archive_cache có 18 HTML, 18 biên nhận, 17 TXT. Không mở HTML lưu trữ bằng trình duyệt để đọc dữ liệu động, chương trình phân tích tĩnh khi chạy. SRC008 chỉ có cấu hình trang và không đủ văn bản. SRC002 sau mốc bị loại. Không lấy văn bản 2026 thay thế. Các SHA256 gốc của 18 bản lưu ở study/inputs/expected_archives.json. Cột Matches supplied digest đối chiếu gói đã cung cấp, không xác nhận nguồn gốc pháp lý. Bản hiện tại sử dụng 19 TXT, tự kiểm tra các tệp HTML/PDF gốc nếu tìm thấy trong dự án cũ.
+> Các mức đánh giá do AI đề xuất đang chờ rà soát. Nghiên cứu đo mức độ tài liệu mô tả biện pháp bảo vệ. Hiệu quả thực tế đối với trẻ em nằm ngoài phạm vi khảo sát.
 
-study/inputs/historical_review.psv lưu 89 nhãn AI kèm vị trí tìm theo cụm từ. Các nhãn dựa vào toàn văn, có tham khảo nhãn hiện tại. Chỉ đưa mức vào bảng khi mã băm và cụm từ khớp. Nếu cụm lặp lại, chương trình hiển thị lần xuất hiện đầu. Mỗi tài liệu chỉ đại diện cho phạm vi chính sách của chính nó. Các cụm từ được chọn trên cùng dữ liệu nên tỷ lệ trùng điểm không thể dùng làm độ tin cậy giữa hai người chấm. Nên ưu tiên đọc lại các nguồn có Jaccard thấp, đặc biệt SRC001, SRC014 và SRC009. Bảng Archive_hits cũ chỉ giữ một lần khớp mỗi cặp từ khóa và nguồn, vì vậy số ô ở đây khác DT160_Pairs. Xem tests/test_snapshot.py để kiểm tra lại dữ liệu đã đóng gói.
+## 1. Câu hỏi nghiên cứu
 
-# DT160 • An toàn trẻ em trên năm nền tảng trò chơi
+- Có thể tái lập phần nào trong sáu bảng kết quả của bài báo gốc?
+- Với cùng một bộ tài liệu, bổ sung cách diễn đạt tương đương giúp tìm thêm bao nhiêu bằng chứng và làm tăng bao nhiêu trường hợp báo nhầm?
+- Khi so sánh hai thời kỳ, những kết luận nào còn đủ căn cứ nếu chỉ giữ cùng nguồn tài liệu?
 
-Chương trình Python 3.12 chạy tại máy. Không cần website, tài khoản trò chơi hay dữ liệu cá nhân. Bản riêng phục vụ học tập có tài liệu người dùng đã cung cấp. Không đưa nguyên ZIP lên kho công khai. Quyền phân phối lại, đặc biệt với SRC002, chưa được xác nhận.
+Bài báo nền là Cavaioni và cộng sự (2026), [*Situational crime prevention and child online safety: a comparative analysis of metaverse-ready games*](https://doi.org/10.1093/cybsec/tyag016), *Journal of Cybersecurity*. Dự án tái lập có chọn lọc các bảng 3–8 và sử dụng khung phòng ngừa tội phạm theo tình huống (SCP) gồm 5 nhóm, 25 kỹ thuật.
 
-## Chạy từ dự án đang có
+## 2. Chạy trên Windows bằng PowerShell
 
-Giải nén ZIP vào D:\DT160_Child_Online_Safety để có đúng một cấp DT160_Complete. Giữ nguyên thư mục dt160 cũ bên cạnh DT160_Complete. Đóng các bảng Excel trước khi lưu chỉnh sửa. Nhấp đúp CHAY_DT160.cmd hoặc chạy trong PowerShell tại thư mục dự án cũ với .venv đang bật.
+Các đường dẫn bên dưới tính từ thư mục chứa [run_all.py](run_all.py). Nếu tải ZIP từ GitHub, hãy giải nén đầy đủ và mở PowerShell tại thư mục đó. Giữ nguyên các thư mục dữ liệu đi kèm để chạy ngoại tuyến.
 
-```powershell
-python .\DT160_Complete\run_all.py
-```
+### Cài lần đầu
 
-Mặc định chạy ngoại tuyến. Thêm --sync nếu cần thử tải lại bản lưu còn thiếu. Nếu giải nén ở chỗ khác, thêm --workspace "D:\DT160_Child_Online_Safety". Mỗi lần chạy tạo DT160_Complete\runs\<mốc UTC> riêng. Có thể mở ngay snapshot\DT160_results.xlsx để xem lần chạy ngoại tuyến đã đóng gói. Tệp human\DT160.xlsx chỉ dành cho phần người chấm.
-
-## Cài trên máy trống
-
-Trong thư mục chứa run_all.py, dùng Python 3.12 và chạy các lệnh sau. Hai gói mạng hỗ trợ br và zstd. Gzip và deflate có sẵn trong Python. Có thể bỏ lệnh cài requirements_network.txt khi chạy ngoại tuyến.
+Cài Python 3.12 và dùng các lệnh sau. Bước cài thư viện cần kết nối mạng nếu máy chưa có bộ cài cục bộ.
 
 ```powershell
+Get-Item .\run_all.py, .\requirements.txt, .\study\inputs\quality.json
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements_network.txt
-.\.venv\Scripts\python.exe run_all.py --workspace .
-.\.venv\Scripts\python.exe tests\test_final.py
-.\.venv\Scripts\python.exe dt160\test_dt160.py
+.\.venv\Scripts\python.exe -m pip install -r .\requirements.txt
+.\.venv\Scripts\python.exe .\run_all.py --workspace .
 ```
 
-requirements_giai_doan_2.txt lưu môi trường cũ để tham khảo. Phần phân tích TXT dùng openpyxl và et_xmlfile đã khóa phiên bản. PyMuPDF phục vụ đọc PDF. Môi trường và thời gian thực tế của từng lần chạy ở metrics.json. Các script OCR cũ cần Tesseract nếu muốn trích lại bản scan. Không cần OCR lại để dùng gói này.
+Lệnh cuối dùng bộ dữ liệu đi kèm. Không cần kích hoạt môi trường ảo hoặc cài Tesseract để phân tích lại văn bản đã trích xuất.
 
-## Dữ liệu và thao tác
+### Chạy từ dự án gốc đã có môi trường ảo
 
-- study/inputs/txt lưu 19 bản văn đã trích. quality.json giữ mã băm văn bản chuẩn hóa và mã băm tệp gốc. local_files.csv đối chiếu bản gốc tại dt160/work/files. TEXT_ONLY nghĩa là đang dùng văn bản đã lưu. MISMATCH yêu cầu kiểm tra lại. Chương trình không thay dữ liệu đầu vào khi tệp cục bộ khác bản chụp.
-- history_log.csv trong study/inputs ghi lại thời điểm truy vấn và hai đích chuyển hướng trong nhật ký bạn cung cấp. --sync tìm biên nhận SRCxxx.json và bản lưu trong dt160/work/historical_downloads, kiểm tra URL, thời gian và SHA256, rồi thử tải các bản còn thiếu từ Wayback Machine. Cache tại study/archive_cache. Không tự xác nhận nội dung. SRC002 muộn 90 ngày nên loại. SRC015 chỉ cho phép khác dấu / cuối đường dẫn. SRC001 và SRC006 dùng giờ đích chuyển hướng đã quan sát. Nếu bị giới hạn 429 hoặc 503, chương trình dừng gửi thêm yêu cầu và giữ kết quả. Kiểm tra History và archive_receipts.csv trước khi thử lại.
-- TEXT_PENDING cho biết đủ chữ để dò từ. Archive_hits chứa trích đoạn, Temporal so sánh dấu hiệu từ khóa trên các cặp tài liệu. Archive_window đếm mức sẵn có theo độ lệch ngày. Thay đổi văn bản hoặc tên chính sách chưa chứng minh tính năng thay đổi. Xem Source_scope, đặc biệt SRC008 là điều khoản chung Epic và SRC009 là quy tắc nhà phát triển.
-- Giữ nguyên thư mục data/reference. Bảng Paper_crosswalk đối chiếu Bảng 3–8 của DOI 10.1093/cybsec/tyag016. 0, 1, 2 là quy ước mã hóa của dự án. Các ô AI hiện tại chỉ nhận 1 khi tìm thấy mô tả chung, 2 khi có chi tiết theo tiêu chí, hoặc trống nếu chưa đủ căn cứ. Không cộng chung EC và X. EC_current và X_current dẫn tới tệp, trang hoặc dòng và cụm từ. Các tệp anchors.txt, levels.json và x_review.txt là nhãn gợi ý đã lưu cho đúng bộ dữ liệu này. Không dùng chúng cho bộ tài liệu khác.
-- X gồm 15 tiêu chí trong dt160/rubric.txt. Dimensions đếm số ô có căn cứ, Action nêu nội dung cần làm rõ cho mức 1. Với Privacy, thiếu căn cứ cho cả 15 ô nên chưa thể kết luận mức bảo vệ. Threats mô tả ranh giới tin cậy. SCP là đề xuất gắn kỹ thuật với 21 tiêu chí.
-- Câu hỏi thực nghiệm là mở rộng cách diễn đạt có giúp tìm đủ bằng chứng trực tiếp hơn không. Giả thuyết thăm dò là F1 tăng. Search so sánh biểu thức đầu mỗi dòng patterns.txt với toàn dòng, lấy hợp theo nền tảng. Nhãn dương là DIRECT. Các mục còn lại chỉ là âm trong bài toán tìm bằng chứng. Search_raw và Errors cho phép kiểm tra lỗi. Quy tắc và nhãn AI được xây trên cùng bộ tài liệu, nên F1 là mô tả nội bộ, chưa đo khả năng tổng quát. Không có mô hình huấn luyện hay tập kiểm thử độc lập.
-- Rounds và raw_bootstrap.csv lưu 3 lần lấy mẫu lại theo cụm tiêu chí, mỗi lần 2.000 mẫu có hoàn lại cho 21 cụm, mỗi cụm giữ đủ 5 nền tảng. P2.5 và P97.5 là phân vị thực nghiệm của chênh lệch F1. Peak Python bytes đo cấp phát lúc lấy mẫu. Ablation bỏ từng nguồn và giữ nguyên nhãn. Không diễn giải bootstrap như ba lượt chấm tay.
-- Mỗi lần chạy lưu sha256.json cho đầu ra, metrics.json cho nguồn và chỉ số. Các kiểm thử dùng dữ liệu mô phỏng trong thư mục tạm, tách khỏi kết quả nghiên cứu.
+Nếu thư mục hiện tại chứa cả `.venv`, `dt160` và `DT160_Complete`, dùng lệnh sau thay cho nhóm lệnh cài lần đầu.
 
-## Chấm độc lập khi có người tham gia
+```powershell
+.\.venv\Scripts\python.exe .\DT160_Complete\run_all.py --workspace .
+```
 
-Chương trình ưu tiên dt160/work trong dự án cũ nếu có sources.xlsx, nếu thiếu sẽ dùng bộ mẫu trong gói. Tệp kết quả ghi human_input. Hai người lớn A và B làm việc độc lập, không xem nhãn AI hay bảng điểm bài báo trước khi chấm. Chỉ dùng tài liệu công khai. Không nhập dữ liệu trẻ em.
+Tham số `--workspace` xác định thư mục chứa `dt160/work` để chương trình tìm bản gốc và phiếu chấm. Nếu bỏ tham số, chương trình dùng thư mục cha của thư mục chứa `run_all.py`. Có thể nhấp đúp `CHAY_DT160.cmd` trên Windows khi đã cài đủ thư viện.
 
-1. Đối chiếu nội dung, tên và phiên bản thực tế từng nguồn. Với bản lịch sử đã xác minh, sao chép bản HTML/PDF từ cache vào work/files của bộ chấm, điền dòng historical tương ứng trong Sources. Cột G–M lần lượt là tên tệp, URL thực, ngày truy cập UTC, ngày phiên bản hoặc ngày bản lưu, điều khoản, xác nhận YES và SHA256. Ngày theo YYYY-MM-DD. Nếu chưa biết ngày phiên bản hiện tại thì để trống. Không điền ngày giả cho SRC019. Chỉ xác nhận sau khi đọc và kiểm tra quyền sử dụng.
-2. R1_A.xlsx đến R3_B.xlsx có cột G–J dành cho điểm, mã nguồn cách nhau bằng dấu phẩy, vị trí và lý do. Thiếu bằng chứng thì để trống. Điểm 0 chỉ dùng sau khi rà hết nguồn của nền tảng cùng kỳ, dẫn đủ các mã. Không sao chép điểm giữa các vòng.
-3. Chạy lại run_all.py. Agreement trong human/DT160.xlsx hiện số cặp, tỷ lệ trùng, Cohen kappa và MAE. Kappa trống khi thiếu cặp hoặc kỳ vọng trùng bằng 1. PARTIAL STUDY báo số ô chấm độc lập còn thiếu trên 2.160 ô kế hoạch. Không dùng điểm AI để lấp chỗ trống.
+### Mở kết quả vừa tạo
+
+Mỗi lần chạy tạo thư mục riêng trong `runs/` theo thời gian UTC. Xem đường dẫn ở dòng `OPEN:` hoặc dùng đoạn sau từ thư mục chứa `run_all.py`.
+
+```powershell
+$run = Get-ChildItem .\runs -Directory |
+    Where-Object { Test-Path (Join-Path $_.FullName 'DT160_results.xlsx') } |
+    Sort-Object Name -Descending |
+    Select-Object -First 1
+if ($run) {
+    Invoke-Item (Join-Path $run.FullName 'DT160_results.xlsx')
+}
+```
+
+**Hai tệp Excel có vai trò riêng.** `DT160_results.xlsx` chứa kết quả phân tích tài liệu. `human/DT160.xlsx` tổng hợp phiếu chấm của người đánh giá. Thư mục `snapshot/` lưu kết quả có sẵn để đối chiếu với lần chạy mới.
+
+## 3. Dữ liệu và phương pháp
+
+| Thành phần | Phạm vi | Cách sử dụng |
+|---|---|---|
+| Bài báo gốc | 6 chủ đề, 15 tiểu mục, 21 tiêu chí EC | Quy đổi ký hiệu của 105 ô để lập bảng tham chiếu |
+| Kỳ hiện tại | 19 tài liệu, 53.068 từ, truy cập ngày 25/12/2026 | Phân tích văn bản trích từ 15 HTML và 4 PDF |
+| Kỳ lịch sử | 17 nguồn đọc được, 31.178 từ | So sánh với nguồn tương ứng ở kỳ hiện tại |
+| Phần mở rộng | 15 tiêu chí X, 3 tiêu chí mỗi nhóm | Đánh giá trò chuyện, báo cáo, quyền riêng tư, kiểm duyệt và kiểm soát của phụ huynh |
+
+Mốc lịch sử theo nhóm là 09/06/2024 cho Roblox và Minecraft, 10/06/2024 cho Fortnite, 15/07/2025 cho PlayStation và Xbox. Bản lưu SRC002 muộn hơn mốc 90 ngày. SRC008 lịch sử chỉ trích xuất được một từ. Cả hai bị loại khỏi phép so sánh văn bản theo cặp. Xem [nhật ký nguồn](snapshot/History.csv) và [bảng kiểm tra bản lưu](snapshot/Archive_audit.csv).
+
+### Từ văn bản đến kết quả
+
+1. Đối chiếu SHA-256 khi có tệp gốc. Ghi trạng thái từng nguồn vào `local_files.csv`.
+2. Áp dụng [quy tắc tìm kiếm](study/inputs/patterns.txt) cho từng tài liệu. Phương án cơ sở dùng nhánh đầu của biểu thức. Phương án mở rộng dùng toàn bộ các nhánh.
+3. Tổng hợp kết quả theo cặp nền tảng và tiêu chí. Một ô được dự đoán dương khi ít nhất một tài liệu của nền tảng khớp quy tắc. Nhãn AI `DIRECT` là mốc đối chiếu dương cho phép đo tìm kiếm.
+4. Ghép hai thời kỳ theo mã nguồn và tiêu chí. Đọc lại đoạn văn khi có thay đổi để phân biệt thay đổi cách viết với thay đổi chính sách.
+5. Lấy mẫu lại theo cụm tiêu chí, lần lượt loại từng nguồn và kiểm tra độ nhạy với khoảng cách ngày lưu.
+
+**Quy ước chấm.** Bảng tham chiếu giữ các mức 0, 1, 2 theo phép quy đổi của dự án. Với đánh giá mới, thiếu căn cứ được để trống hoặc ghi NA. Mức 1 và 2 phản ánh mức chi tiết của bằng chứng theo từng tiêu chí. Không tự chuyển ô thiếu thành điểm 0.
+
+## 4. Kết quả có thể đối chiếu
+
+| Chỉ số | Kết quả | Diễn giải |
+|---|---:|---|
+| Tổng điểm tham chiếu | 101/210 | Có 95/105 ô tham chiếu mang mức 1 hoặc 2 |
+| EC hiện tại | 61/105 (58,10%) | Số ô có bằng chứng trực tiếp theo nhãn sơ bộ |
+| X hiện tại | 39/75 (52,00%) | Số ô có bằng chứng trực tiếp theo 15 câu hỏi mở rộng |
+| Cặp nguồn và tiêu chí EC | 357 | 17 nguồn × 21 tiêu chí, trong đó 10 cặp đổi trạng thái khớp từ khóa |
+
+Trong [năm nhóm mở rộng](snapshot/Dimensions.csv), kiểm duyệt có 11/15 ô đủ căn cứ, trò chuyện và kiểm soát của phụ huynh cùng có 10/15, báo cáo có 8/15 và quyền riêng tư có 0/15. Ví dụ, việc tài liệu mô tả cách chỉnh quyền hiển thị hồ sơ chưa cho biết ai có thể xem hồ sơ trẻ theo thiết lập mặc định.
+
+### Hiệu quả tìm kiếm trên 105 ô EC
+
+| Phương án | TP | FP | FN | TN | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Cơ sở | 30 | 2 | 31 | 42 | 93,75% | 49,18% | 64,52% |
+| Mở rộng | 61 | 6 | 0 | 38 | 91,04% | 100,00% | 95,31% |
+
+Phương án mở rộng tìm thêm 31 ô dương theo nhãn AI và tạo thêm 4 báo nhầm. Người rà soát phải đọc 67 gợi ý thay vì 32. Các quy tắc và nhãn được xây dựng trên cùng bộ tài liệu. F1 đo mức trùng trong tập này, chưa cho biết hiệu quả trên tài liệu mới.
+
+Ba lần bootstrap dùng seed 42, 43, 44, mỗi lần lấy 2.000 mẫu có hoàn lại từ 21 cụm tiêu chí. Mỗi cụm giữ đủ năm nền tảng. [Rounds](snapshot/Rounds.csv) ghi phân vị của chênh lệch F1, thời gian và bộ nhớ Python trong vòng lấy mẫu. [Ablation](snapshot/Ablation.csv) cho biết kết quả khi bỏ lần lượt từng nguồn.
+
+## 5. Cách kiểm tra một nhận định
+
+Ví dụ với tiêu chí đăng ký tuổi của Roblox, mở `DT160_results.xlsx` và thực hiện lần lượt các bước sau.
+
+1. Trong `EC_current`, lọc `Platform = RB` và `Code = EC01`. Kiểm tra mã SRC002, trang 4 và cụm từ định vị.
+2. Trong `Search_raw`, tìm SRC002 và EC01 để xem cụm từ mà hai phương án phát hiện.
+3. Trong `Inventory`, tra đường dẫn tài liệu. Đọc đoạn gốc và kiểm tra đó là yêu cầu đăng ký tuổi hay chỉ là lời nhắc về ngày sinh.
+4. Trong `Two_periods`, đối chiếu hai kỳ. Ô lịch sử còn trống chưa đủ để kết luận tính năng mới xuất hiện.
+
+| Câu hỏi | Trang tính nên mở |
+|---|---|
+| Nguồn nào được đưa vào phân tích? | Inventory, Source_scope, History, Archive_audit |
+| Bằng chứng nằm ở đâu? | EC_current, X_current, Full_evidence, Review_queue |
+| Còn thiếu thông tin gì? | Provisional, Dimensions, Action |
+| Quy tắc nào gây lỗi? | Search, Search_raw, Errors |
+| Kết quả thay đổi theo thời gian thế nào? | Temporal, Text_overlap, Two_periods, Matched, Lag_sensitivity |
+| Rủi ro và biện pháp nào cần xem xét? | Threats, SCP, Risk_controls |
+
+## 6. Kiểm thử và giới hạn
+
+Chạy từ thư mục chứa `run_all.py` sau khi cài môi trường tại đây.
+
+```powershell
+.\.venv\Scripts\python.exe .\tests\test_final.py
+.\.venv\Scripts\python.exe .\dt160\test_dt160.py
+.\.venv\Scripts\python.exe .\tests\test_snapshot.py
+```
+
+Ba bộ kiểm thử lần lượt có 12, 6 và 5 ca. Khi thành công, mỗi bộ kết thúc bằng `OK`. Các kiểm thử xác nhận hành vi phần mềm và tính nhất quán của dữ liệu đóng gói.
+
+**Tình trạng chấm độc lập.** Bộ phiếu đi kèm dành cho 3 vòng, 2 người chấm, 2 thời kỳ, 5 nền tảng và 36 tiêu chí, tổng cộng 2.160 ô. Bản mẫu ghi nhận 0/38 hồ sơ xác minh thủ công và 0/2.160 điểm độc lập. Thông báo `PARTIAL STUDY` cho biết các ô thiếu được loại khỏi phép tính. Đồ án cá nhân chưa có kết quả đồng thuận giữa hai người chấm. Hệ số kappa giữa quy tắc và AI trong Search không thay thế phép đánh giá này.
+
+### Xử lý thông báo thường gặp
+
+| Thông báo | Cách xử lý |
+|---|---|
+| Không tìm thấy requirements.txt | Kiểm tra thư mục đang mở bằng `Get-Location` và `Get-ChildItem`. Chuyển tới thư mục có run_all.py. |
+| TEXT_ONLY | Có văn bản trích sẵn nhưng thiếu bản gốc tại workspace. Vẫn có thể chạy ngoại tuyến. Kiểm tra `dt160/work/files` nếu cần xác minh tệp gốc. |
+| MISMATCH | Xem `local_files.csv`, đối chiếu bản gốc và mã băm trước khi sử dụng kết quả. |
+| TEXT_PENDING | Có văn bản lịch sử cần rà soát nội dung. Xem Archive_audit và Full_evidence. |
+| Check human inputs | Xem trường human trong `metrics.json`, kiểm tra `sources.xlsx` và phiếu chấm ở workspace. |
+
+## 7. Tổ chức mã nguồn và dữ liệu
+
+| Đường dẫn | Chức năng |
+|---|---|
+| [run_all.py](run_all.py) | Điều phối phân tích, ghi Excel, JSON và danh sách mã băm |
+| [study/](study/) | Phân tích hiện tại, xử lý bản lưu và so sánh hai thời kỳ |
+| [dt160/](dt160/) | Kiểm tra tài liệu, OCR, bộ tiêu chí và xử lý phiếu chấm |
+| [src/](src/) · [configs/](configs/) | Chuẩn bị dữ liệu và cấu hình tái lập bài báo |
+| [tests/](tests/) | Kiểm thử chương trình và kết quả đóng gói |
+| [snapshot/](snapshot/) | Bản kết quả đã lưu để đối chiếu |
+| `runs/<UTC>/` | Đầu ra mới gồm Excel, CSV, metrics.json, sha256.json và thư mục human |
+
+### Tùy chọn cập nhật bản lưu
+
+Chỉ dùng khi cần thử lấy lại bản lưu còn thiếu qua mạng. Để đối chiếu với kết quả đóng gói, ưu tiên chạy ngoại tuyến trước.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r .\requirements_network.txt
+.\.venv\Scripts\python.exe .\run_all.py --workspace . --sync
+```
+
+Khả năng tải lại phụ thuộc dịch vụ lưu trữ. Kiểm tra ngày lưu, địa chỉ đích và nội dung thực nhận trước khi dùng bản mới.
+
+## 8. Phạm vi sử dụng và chia sẻ
+
+Dự án chỉ phân tích tài liệu công khai, không thu thập dữ liệu cá nhân của trẻ em hay tương tác với tài khoản trẻ em. Khi chia sẻ mã nguồn, loại bỏ môi trường ảo, thông tin đăng nhập và dữ liệu riêng tư. Kiểm tra quyền phân phối lại từng tài liệu, đặc biệt SRC002, trước khi công khai bản gốc, toàn văn trích xuất hoặc bản lưu HTML. Nếu kho chỉ có mã nguồn, cần cung cấp riêng bộ đầu vào được phép sử dụng để chạy đầy đủ.
