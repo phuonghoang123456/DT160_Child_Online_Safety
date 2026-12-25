@@ -1,0 +1,40 @@
+﻿Method,Platform,Code,Type,Matched sources,AI category,AI source,Check
+base,RB,EC01,FN,,DIRECT,SRC002,Age registration
+base,RB,EC02,FN,,DIRECT,SRC002,Child accounts
+base,RB,EC03,FN,,DIRECT,SRC002,Default age restrictions
+base,RB,EC04,FN,,DIRECT,SRC002,Parental account
+base,RB,EC06,FN,,DIRECT,SRC002,Money limit by parents
+base,RB,EC07,FN,,DIRECT,SRC002,Parental messaging restrictions
+base,RB,EC11,FN,,DIRECT,SRC002,Reporting tools
+base,RB,EC16,FN,,DIRECT,SRC003,Chat filters
+base,RB,EC19,FN,,DIRECT,SRC001,Inappropriate behaviour
+base,MC,EC04,FN,,DIRECT,SRC007,Parental account
+base,MC,EC07,FN,,DIRECT,SRC007,Parental messaging restrictions
+base,MC,EC19,FN,,DIRECT,SRC005,Inappropriate behaviour
+base,FN,EC11,FN,,DIRECT,SRC008,Reporting tools
+base,FN,EC12,FN,,DIRECT,SRC008,Voice reporting
+base,FN,EC15,FN,,DIRECT,SRC008,Moderators
+base,FN,EC19,FN,,DIRECT,SRC009,Inappropriate behaviour
+base,FN,EC20,FP,SRC009,INDIRECT,SRC009,Quy định nội dung chưa chứng minh có tài nguyên hỗ trợ.
+base,PS,EC01,FN,,DIRECT,SRC014,Age registration
+base,PS,EC03,FN,,DIRECT,SRC010,Default age restrictions
+base,PS,EC04,FN,,DIRECT,SRC014,Parental account
+base,PS,EC06,FN,,DIRECT,SRC010,Money limit by parents
+base,PS,EC07,FN,,DIRECT,SRC010,Parental messaging restrictions
+base,PS,EC09,FN,,DIRECT,SRC011,Screen time limits
+base,PS,EC12,FN,,DIRECT,SRC013,Voice reporting
+base,PS,EC17,FP,SRC015,UNLOCATED,,Terrorism
+base,PS,EC18,FN,,DIRECT,SRC015,Bullying
+base,PS,EC19,FN,,DIRECT,SRC015,Inappropriate behaviour
+base,PS,EC21,FN,,DIRECT,SRC015,Advice on sharing personal information
+base,XB,EC04,FN,,DIRECT,SRC017,Parental account
+base,XB,EC06,FN,,DIRECT,SRC017,Money limit by parents
+base,XB,EC07,FN,,DIRECT,SRC017,Parental messaging restrictions
+base,XB,EC11,FN,,DIRECT,SRC017,Reporting tools
+base,XB,EC19,FN,,DIRECT,SRC019,Inappropriate behaviour
+expanded,MC,EC03,FP,SRC007,INDIRECT,SRC007,Chưa thấy cấu hình mặc định theo tuổi.
+expanded,FN,EC13,FP,SRC008,INDIRECT,SRC008,Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.
+expanded,FN,EC14,FP,SRC008,INDIRECT,SRC008,Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.
+expanded,FN,EC20,FP,SRC009,INDIRECT,SRC009,Quy định nội dung chưa chứng minh có tài nguyên hỗ trợ.
+expanded,PS,EC17,FP,SRC015,UNLOCATED,,Terrorism
+expanded,XB,EC03,FP,SRC017,INDIRECT,SRC017,Tùy chọn lọc theo tuổi chưa xác nhận trạng thái mặc định.

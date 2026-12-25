@@ -1,0 +1,69 @@
+=================================================================
+DT160 - ORIGINAL SOURCE REGISTRY
+=================================================================
+
+[1] ORIGINAL SOURCES
+SRC001 | REF 138 | Roblox | Roblox Community Standards
+SRC002 | REF 139 | Roblox | Roblox Parental Control Instructions
+SRC003 | REF 140 | Roblox | Safety and Civility at Roblox
+SRC004 | REF 141 | Minecraft | Minecraft End User License Agreement
+SRC005 | REF 142 | Minecraft | Minecraft Community Standards
+SRC006 | REF 143 | Minecraft | Minecraft Usage Guidelines
+SRC007 | REF 144 | Minecraft | Parental Controls in Minecraft
+SRC008 | REF 145 | Fortnite | Fortnite End User License Agreement
+SRC009 | REF 146 | Fortnite | The Fortnite Island Creator Rules
+SRC010 | REF 147 | PlayStation | How to Set Parental Controls on PlayStation Consoles
+SRC011 | REF 148 | PlayStation | PlayStation Safety
+SRC012 | REF 149 | PlayStation | How to Block or Unblock Players on PSN
+SRC013 | REF 150 | PlayStation | How to Make a Report on PSN
+SRC014 | REF 151 | PlayStation | PlayStation Network Rules
+SRC015 | REF 152 | PlayStation | PlayStation Network Code of Conduct
+SRC016 | REF 153 | Xbox | Digital Safety at Xbox
+SRC017 | REF 154 | Xbox | Xbox Family Hub
+SRC018 | REF 155 | Xbox | Xbox Child Account
+SRC019 | REF 156 | Xbox | Xbox Community Standards
+
+[2] SOURCE DISTRIBUTION
+Roblox: 3
+Minecraft: 4
+Fortnite: 2
+PlayStation: 6
+Xbox: 4
+TOTAL SOURCES: 19
+
+[3] COLLECTION MANIFEST
+HISTORICAL RECORDS: 19
+CURRENT RECORDS: 19
+TOTAL RECORDS: 38
+
+[4] VALIDATION
+[PASS] Source count
+[PASS] Unique source IDs
+[PASS] Reference numbers 138-156
+[PASS] Platform count
+[PASS] Expected source distribution
+[PASS] Table 1 source count
+[PASS] Table 2 source count
+[PASS] Valid URL structure
+[PASS] Manifest record count
+[PASS] Historical record count
+[PASS] Current record count
+[PASS] Unique manifest record IDs
+[PASS] Manifest source references
+[PASS] Target folders exist
+[PASS] Initial collection status
+[PASS] Historical evidence not fabricated
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+TOTAL SOURCES: 19
+HISTORICAL RECORDS: 19
+CURRENT RECORDS: 19
+TOTAL RECORDS: 38
+TOTAL CHECKS: 16
+PASSED: 16
+FAILED: 0
+REGISTRY STATUS: SUCCESS
+URL VERIFICATION: NOT_PERFORMED
+READY FOR STEP 2.5

@@ -1,0 +1,121 @@
+
+{
+    "project_id": "DT160",
+    "project_name": "Child Online Safety",
+    "paper": {
+        "title": "Situational crime prevention and child online safety: a comparative analysis of metaverse-ready games",
+        "authors": [
+            "Linda Cavaioni",
+            "Ashly Fuller",
+            "Martin Lo",
+            "Tiago Garrido Marques",
+            "Enrico Mariconti",
+            "Lorenzo Pasculli"
+        ],
+        "institution": "University College London",
+        "journal": "Journal of Cybersecurity",
+        "publisher": "Oxford University Press",
+        "publication_year": 2026,
+        "volume": 12,
+        "issue": 1,
+        "pages": 22,
+        "doi": "10.1093/cybsec/tyag016",
+        "url": "https://doi.org/10.1093/cybsec/tyag016",
+        "received_date": "2025-11-13",
+        "revised_date": "2026-03-31",
+        "accepted_date": "2026-05-06",
+        "license": "CC BY 4.0"
+    },
+    "research": {
+        "framework": "Situational Crime Prevention",
+        "framework_abbreviation": "SCP",
+        "research_type": "Qualitative comparative document analysis",
+        "main_objective": "Identify, categorize and compare child online safety measures across selected games and consoles using the SCP framework.",
+        "original_research_question": "What safety measures addressing online harms to children are in place, and how do these differ across platforms?",
+        "original_question_source": {
+            "section": "Methodology",
+            "page": 5
+        },
+        "replication_questions": [
+            {
+                "id": "RQ1",
+                "question": "What child online safety measures are documented across the selected platforms?"
+            },
+            {
+                "id": "RQ2",
+                "question": "How do safety measures differ across the five selected platforms?"
+            },
+            {
+                "id": "RQ3",
+                "question": "How can the identified safety measures be mapped to SCP techniques?"
+            },
+            {
+                "id": "RQ4",
+                "question": "What gaps and limitations can be identified in platform safety policies?"
+            }
+        ],
+        "replication_questions_note": "These questions are operational questions developed for the DT160 replication, not separately numbered questions in the original paper."
+    },
+    "platforms": [
+        {
+            "id": "RB",
+            "name": "Roblox",
+            "company": "Roblox Corporation",
+            "type": "game"
+        },
+        {
+            "id": "MC",
+            "name": "Minecraft",
+            "company": "Mojang Studios / Microsoft",
+            "type": "game"
+        },
+        {
+            "id": "FN",
+            "name": "Fortnite",
+            "company": "Epic Games",
+            "type": "game"
+        },
+        {
+            "id": "PS",
+            "name": "PlayStation",
+            "company": "Sony Interactive Entertainment",
+            "type": "console"
+        },
+        {
+            "id": "XB",
+            "name": "Xbox",
+            "company": "Microsoft",
+            "type": "console"
+        }
+    ],
+    "scope": {
+        "platform_count": 5,
+        "game_count": 3,
+        "console_count": 2,
+        "theme_count": 6,
+        "subcategory_count": 15,
+        "scp_technique_count": 25,
+        "reference_tables": [3, 4, 5, 6, 7, 8],
+        "historical_period": "2024-2025",
+        "current_period": "2026"
+    },
+    "replication_design": {
+        "programming_language": "Python",
+        "build_website": false,
+        "use_database": false,
+        "use_machine_learning": false,
+        "historical_replication": true,
+        "current_policy_analysis": true,
+        "improved_method": true,
+        "compare_baseline_and_improved": true,
+        "measure_real_world_crime_reduction": false
+    },
+    "ethical_constraints": {
+        "public_documents_only": true,
+        "collect_personal_data": false,
+        "interact_with_children": false,
+        "simulate_harmful_behavior": false,
+        "preserve_source_evidence": true,
+        "cite_original_sources": true
+    }
+}

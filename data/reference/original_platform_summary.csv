@@ -1,0 +1,6 @@
+﻿platform_id,platform_name,criterion_count,score_0_count,score_1_count,score_2_count,total_score,maximum_score,mean_score,data_type
+RB,Roblox,21,1,17,3,23,42,1.095238,PUBLISHED_REFERENCE
+MC,Minecraft,21,6,15,0,15,42,0.714286,PUBLISHED_REFERENCE
+FN,Fortnite,21,3,17,1,19,42,0.904762,PUBLISHED_REFERENCE
+PS,PlayStation,21,0,19,2,23,42,1.095238,PUBLISHED_REFERENCE
+XB,Xbox,21,0,21,0,21,42,1.0,PUBLISHED_REFERENCE

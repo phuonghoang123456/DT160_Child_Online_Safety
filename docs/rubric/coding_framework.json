@@ -1,0 +1,424 @@
+{
+    "project_id": "DT160",
+    "framework_version": "1.0.0",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "open_coding_concepts": [
+        "Parental controls",
+        "Reporting",
+        "Blocking and muting",
+        "Moderation",
+        "Inappropriate behaviours",
+        "Other"
+    ],
+    "axial_coding_concepts": [
+        "Age restrictions",
+        "Parental controls",
+        "Reporting",
+        "Blocking and muting",
+        "Moderation",
+        "Inappropriate behaviours",
+        "Other"
+    ],
+    "themes": [
+        {
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "theme_name_vi": "Gioi han va bien phap do tuoi",
+            "reference_table": 3
+        },
+        {
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "theme_name_vi": "Cai dat phu huynh",
+            "reference_table": 4
+        },
+        {
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "theme_name_vi": "Cong cu bao ve nguoi dung",
+            "reference_table": 5
+        },
+        {
+            "theme_id": "T04",
+            "theme_name": "Moderation",
+            "theme_name_vi": "Kiem duyet",
+            "reference_table": 6
+        },
+        {
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "theme_name_vi": "Chinh sach cam va khong khoan nhuong",
+            "reference_table": 7
+        },
+        {
+            "theme_id": "T06",
+            "theme_name": "User information and support",
+            "theme_name_vi": "Thong tin va ho tro nguoi dung",
+            "reference_table": 8
+        }
+    ],
+    "subcategories": [
+        {
+            "subcategory_id": "SC01",
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "subcategory_name": "Age registration",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC02",
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "subcategory_name": "Default age restrictions",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC03",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "subcategory_name": "Money limits",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC04",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "subcategory_name": "Messaging restrictions",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC05",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "subcategory_name": "Parental accounts",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC06",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "subcategory_name": "Content recommendations",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC07",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "subcategory_name": "Reporting tools",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC08",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "subcategory_name": "Voice reporting",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC09",
+            "theme_id": "T04",
+            "theme_name": "Moderation",
+            "subcategory_name": "Human moderators",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC10",
+            "theme_id": "T04",
+            "theme_name": "Moderation",
+            "subcategory_name": "Chat filters",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC11",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "subcategory_name": "General",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC12",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "subcategory_name": "Bullying",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC13",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "subcategory_name": "Terrorism",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC14",
+            "theme_id": "T06",
+            "theme_name": "User information and support",
+            "subcategory_name": "Mental health resources",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "subcategory_id": "SC15",
+            "theme_id": "T06",
+            "theme_name": "User information and support",
+            "subcategory_name": "Sharing personal information",
+            "paper_figure": 1,
+            "paper_page": 8,
+            "framework_type": "AXIAL_CODING",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        }
+    ],
+    "evaluation_criteria": [
+        {
+            "criterion_id": "EC01",
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "criterion_name": "Age registration",
+            "reference_table": 3,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC02",
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "criterion_name": "Child accounts",
+            "reference_table": 3,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC03",
+            "theme_id": "T01",
+            "theme_name": "Age restrictions and measures",
+            "criterion_name": "Default age restrictions",
+            "reference_table": 3,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC04",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Parental account",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC05",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Parental PIN for settings",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC06",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Money limit by parents",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC07",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Parental messaging restrictions",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC08",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Content recommendations settings for parents",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC09",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Screen time limits",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC10",
+            "theme_id": "T02",
+            "theme_name": "Parental settings",
+            "criterion_name": "Sharing user-generated content",
+            "reference_table": 4,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC11",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "criterion_name": "Reporting tools",
+            "reference_table": 5,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC12",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "criterion_name": "Voice reporting",
+            "reference_table": 5,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC13",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "criterion_name": "Blocking",
+            "reference_table": 5,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC14",
+            "theme_id": "T03",
+            "theme_name": "User empowerment features",
+            "criterion_name": "Muting",
+            "reference_table": 5,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC15",
+            "theme_id": "T04",
+            "theme_name": "Moderation",
+            "criterion_name": "Moderators",
+            "reference_table": 6,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC16",
+            "theme_id": "T04",
+            "theme_name": "Moderation",
+            "criterion_name": "Chat filters",
+            "reference_table": 6,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC17",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "criterion_name": "Terrorism",
+            "reference_table": 7,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC18",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "criterion_name": "Bullying",
+            "reference_table": 7,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC19",
+            "theme_id": "T05",
+            "theme_name": "Prohibition and zero tolerance policy",
+            "criterion_name": "Inappropriate behaviour",
+            "reference_table": 7,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC20",
+            "theme_id": "T06",
+            "theme_name": "User information and support",
+            "criterion_name": "Mental health resources",
+            "reference_table": 8,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "criterion_id": "EC21",
+            "theme_id": "T06",
+            "theme_name": "User information and support",
+            "criterion_name": "Advice on sharing personal information",
+            "reference_table": 8,
+            "framework_type": "BASELINE_EVALUATION",
+            "paper_doi": "10.1093/cybsec/tyag016"
+        }
+    ],
+    "counts": {
+        "open_concepts": 6,
+        "axial_concepts": 7,
+        "themes": 6,
+        "subcategories": 15,
+        "evaluation_criteria": 21
+    },
+    "score_mapping": {
+        "0": "No mention in examined documents",
+        "1": "Measure mentioned in policy",
+        "2": "Clear mention of strong specific tools or procedures"
+    },
+    "missing_score": null,
+    "notes": [
+        "Figure 1 contains 15 subcategories.",
+        "Tables 3-8 contain 21 evaluation criteria.",
+        "The two sets must not be confused.",
+        "Identifiers are assigned by DT160.",
+        "Numeric scoring is a DT160 representation.",
+        "No experimental scores are assigned here."
+    ]
+}

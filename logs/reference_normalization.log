@@ -1,0 +1,98 @@
+=================================================================
+DT160 - REFERENCE DATA NORMALIZATION
+=================================================================
+
+[1] CHECK INPUT FILES
+[PASS] data\reference\original_reference_results.csv
+[PASS] data\reference\original_reference_results.json
+[PASS] data\reference\original_reference_matrix.csv
+[PASS] results\metrics\reference_results_validation.json
+[PASS] papers\original_paper.pdf
+
+[2] NORMALIZE REFERENCE DATA
+REFERENCE ROWS: 105
+REFERENCE SCORE TOTAL: 101
+
+[3] PLATFORM METRICS
+Roblox | SCORE: 23/42 | COVERAGE: 95.24% | SPECIFIC: 14.29% | NORMALIZED: 54.76%
+Minecraft | SCORE: 15/42 | COVERAGE: 71.43% | SPECIFIC: 0.00% | NORMALIZED: 35.71%
+Fortnite | SCORE: 19/42 | COVERAGE: 85.71% | SPECIFIC: 4.76% | NORMALIZED: 45.24%
+PlayStation | SCORE: 23/42 | COVERAGE: 100.00% | SPECIFIC: 9.52% | NORMALIZED: 54.76%
+Xbox | SCORE: 21/42 | COVERAGE: 100.00% | SPECIFIC: 0.00% | NORMALIZED: 50.00%
+
+[4] THEME METRICS
+T01 | SCORE: 14/30 | COVERAGE: 93.33%
+T02 | SCORE: 34/70 | COVERAGE: 82.86%
+T03 | SCORE: 18/40 | COVERAGE: 90.00%
+T04 | SCORE: 10/20 | COVERAGE: 100.00%
+T05 | SCORE: 15/30 | COVERAGE: 100.00%
+T06 | SCORE: 10/20 | COVERAGE: 90.00%
+
+[5] PLATFORM-THEME METRICS
+PLATFORM-THEME ROWS: 30
+
+[6] INDEPENDENT EVALUATION TEMPLATE
+HISTORICAL ROWS: 105
+CURRENT ROWS: 105
+TOTAL TEMPLATE ROWS: 210
+ASSIGNED SCORES: 0
+
+[7] VALIDATION
+[PASS] Previous step completed
+[PASS] Paper DOI
+[PASS] Original paper integrity
+[PASS] Reference row count
+[PASS] Unique reference IDs
+[PASS] Platform count
+[PASS] Criterion count
+[PASS] Theme count
+[PASS] Complete platform-criterion pairs
+[PASS] Valid score values
+[PASS] No missing scores
+[PASS] CSV and JSON score consistency
+[PASS] CSV and matrix score consistency
+[PASS] Symbol-score consistency
+[PASS] Theme criterion distribution
+[PASS] Evidence image integrity
+[PASS] Platform metrics count
+[PASS] Theme metrics count
+[PASS] Platform-theme metrics count
+[PASS] Platform score reconciliation
+[PASS] Theme score reconciliation
+[PASS] Platform-theme score reconciliation
+[PASS] Valid normalized percentages
+[PASS] Evaluation template row count
+[PASS] Unique evaluation IDs
+[PASS] Historical and current records
+[PASS] Independent scores remain empty
+[PASS] Published scores excluded from template
+[PASS] Initial evaluation status
+[PASS] Reference dataset role
+
+[8] SAVE OUTPUT FILES
+[SAVED] data\processed\normalized_reference_results.csv
+[SAVED] data\reference\reference_platform_metrics.csv
+[SAVED] data\reference\reference_theme_metrics.csv
+[SAVED] data\reference\reference_platform_theme_metrics.csv
+[SAVED] data\coded\independent_evaluation_template.csv
+
+[9] BUILD SHA256 MANIFEST
+[SAVED] data\manifest\reference_integrity_manifest.json
+PROTECTED FILES: 7
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+REFERENCE ROWS: 105
+PLATFORM METRICS: 5
+THEME METRICS: 6
+PLATFORM-THEME METRICS: 30
+HISTORICAL TEMPLATE ROWS: 105
+CURRENT TEMPLATE ROWS: 105
+TOTAL EVALUATION ROWS: 210
+ASSIGNED SCORES IN NEW TEMPLATE: 0
+TOTAL CHECKS: 30
+PASSED: 30
+FAILED: 0
+NORMALIZATION STATUS: SUCCESS
+READY FOR STEP 2.9

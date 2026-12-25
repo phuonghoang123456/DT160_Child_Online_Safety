@@ -1,0 +1,16 @@
+﻿subcategory_id,theme_id,theme_name,subcategory_name,paper_figure,paper_page,framework_type,paper_doi
+SC01,T01,Age restrictions and measures,Age registration,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC02,T01,Age restrictions and measures,Default age restrictions,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC03,T02,Parental settings,Money limits,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC04,T02,Parental settings,Messaging restrictions,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC05,T02,Parental settings,Parental accounts,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC06,T02,Parental settings,Content recommendations,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC07,T03,User empowerment features,Reporting tools,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC08,T03,User empowerment features,Voice reporting,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC09,T04,Moderation,Human moderators,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC10,T04,Moderation,Chat filters,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC11,T05,Prohibition and zero tolerance policy,General,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC12,T05,Prohibition and zero tolerance policy,Bullying,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC13,T05,Prohibition and zero tolerance policy,Terrorism,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC14,T06,User information and support,Mental health resources,1,8,AXIAL_CODING,10.1093/cybsec/tyag016
+SC15,T06,User information and support,Sharing personal information,1,8,AXIAL_CODING,10.1093/cybsec/tyag016

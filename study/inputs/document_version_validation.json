@@ -1,0 +1,168 @@
+{
+    "project_id": "DT160",
+    "total_documents": 19,
+    "exact_version_count": 3,
+    "partial_version_count": 1,
+    "partial_version_details": {
+        "SRC019": {
+            "version": "2024-05",
+            "precision": "MONTH",
+            "evidence": "Last updated: May 2024",
+            "note": "Exact day not published"
+        }
+    },
+    "records": [
+        {
+            "source_id": "SRC001",
+            "document_title": "Roblox Community Standards",
+            "actual_url": "https://about.roblox.com/community-standards",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC002",
+            "document_title": "Roblox Parental Control Instructions",
+            "actual_url": "https://cdn.buttercms.com/PndQirxRSeG82Wc2kdnV",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC003",
+            "document_title": "Safety and Civility at Roblox",
+            "actual_url": "https://en.help.roblox.com/hc/en-us/articles/4407444339348-Safety-Civility-at-Roblox",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC004",
+            "document_title": "Minecraft End User License Agreement",
+            "actual_url": "https://www.minecraft.net/en-us/eula",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC005",
+            "document_title": "Minecraft Community Standards",
+            "actual_url": "https://www.minecraft.net/en-us/community-standards",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC006",
+            "document_title": "Minecraft Usage Guidelines",
+            "actual_url": "https://www.minecraft.net/en-us/usage-guidelines",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC007",
+            "document_title": "Parental Controls in Minecraft",
+            "actual_url": "https://www.minecraft.net/en-us/article/parental-controls",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC008",
+            "document_title": "Fortnite End User License Agreement",
+            "actual_url": "https://legal.epicgames.com/epicgames/tos",
+            "access_date": "2026-12-25",
+            "version_date": "2026-09-10",
+            "version_status": "EXACT_DATE"
+        },
+        {
+            "source_id": "SRC009",
+            "document_title": "The Fortnite Island Creator Rules",
+            "actual_url": "https://legal.epicgames.com/fortnite/developer-rules",
+            "access_date": "2026-12-25",
+            "version_date": "2026-12-05",
+            "version_status": "EXACT_DATE"
+        },
+        {
+            "source_id": "SRC010",
+            "document_title": "How to Set Parental Controls on PlayStation Consoles",
+            "actual_url": "https://www.playstation.com/en-gb/support/account/ps5-parental-controls-spending-limits/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC011",
+            "document_title": "PlayStation Safety",
+            "actual_url": "https://www.playstation.com/en-gb/support/safety/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC012",
+            "document_title": "How to Block or Unblock Players on PSN",
+            "actual_url": "https://www.playstation.com/en-gb/support/account/block-players/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC013",
+            "document_title": "How to Make a Report on PSN",
+            "actual_url": "https://www.playstation.com/en-gb/support/account/ps5-report-behaviour/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC014",
+            "document_title": "PlayStation Network Rules",
+            "actual_url": "https://www.playstation.com/en-gb/legal/rules/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC015",
+            "document_title": "PlayStation Network Code of Conduct",
+            "actual_url": "https://www.playstation.com/en-us/support/account/community-code-of-conduct/",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC016",
+            "document_title": "Digital Safety at Xbox",
+            "actual_url": "https://www.xbox.com/en-GB/legal/digital-safety-at-xbox",
+            "access_date": "2026-12-25",
+            "version_date": "2024-02-16",
+            "version_status": "EXACT_DATE"
+        },
+        {
+            "source_id": "SRC017",
+            "document_title": "Xbox Family Hub",
+            "actual_url": "https://www.xbox.com/en-GB/family-hub",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC018",
+            "document_title": "Xbox Child Account",
+            "actual_url": "https://www.xbox.com/en-GB/family-hub/child-account",
+            "access_date": "2026-12-25",
+            "version_date": null,
+            "version_status": "NOT_IDENTIFIED"
+        },
+        {
+            "source_id": "SRC019",
+            "document_title": "Xbox Community Standards",
+            "actual_url": "https://www.xbox.com/en-GB/legal/community-standards",
+            "access_date": "2026-12-25",
+            "version_date": "2024-05",
+            "version_status": "MONTH_ONLY"
+        }
+    ]
+}

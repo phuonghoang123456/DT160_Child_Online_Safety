@@ -1,0 +1,26 @@
+﻿technique_id,group_id,group_name,technique_name,technique_name_vi,theoretical_source,paper_reference,paper_doi
+SCP01,G01,Increase the effort,Target harden,Tang cuong bao ve muc tieu,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP02,G01,Increase the effort,Control access to facilities,Kiem soat quyen truy cap,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP03,G01,Increase the effort,Screen exits,Kiem soat loi ra,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP04,G01,Increase the effort,Deflect offenders,Chuyen huong doi tuong vi pham,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP05,G01,Increase the effort,Control tools/weapons,Kiem soat cong cu gay hai,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP06,G02,Increase the risks,Extend guardianship,Mo rong su giam ho,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP07,G02,Increase the risks,Assist natural surveillance,Ho tro giam sat tu nhien,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP08,G02,Increase the risks,Reduce anonymity,Giam tinh an danh,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP09,G02,Increase the risks,Utilize place managers,Su dung nguoi quan ly moi truong,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP10,G02,Increase the risks,Strengthen formal surveillance,Tang cuong giam sat chinh thuc,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP11,G03,Reduce the rewards,Conceal targets,Che giau muc tieu,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP12,G03,Reduce the rewards,Remove targets,Loai bo muc tieu khoi nguy hiem,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP13,G03,Reduce the rewards,Identify property,Nhan dien tai san,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP14,G03,Reduce the rewards,Disrupt markets,Gian doan thi truong bat hop phap,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP15,G03,Reduce the rewards,Deny benefits,Loai bo loi ich cua hanh vi vi pham,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP16,G04,Reduce provocations,Reduce frustrations and stress,Giam that vong va cang thang,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP17,G04,Reduce provocations,Avoid disputes,Tranh tranh chap,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP18,G04,Reduce provocations,Reduce emotional arousal,Giam kich dong cam xuc,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP19,G04,Reduce provocations,Neutralize peer pressure,Han che ap luc dong trang lua,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP20,G04,Reduce provocations,Discourage imitation,Han che hanh vi bat chuoc,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP21,G05,Remove excuses,Set rules,Thiet lap quy tac,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP22,G05,Remove excuses,Post instructions,Cong bo huong dan,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP23,G05,Remove excuses,Alert conscience,Nang cao y thuc,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP24,G05,Remove excuses,Assist compliance,Ho tro tuan thu,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016
+SCP25,G05,Remove excuses,Control drugs and alcohol,Kiem soat chat kich thich va do uong co con,Cornish and Clarke (2003),83,10.1093/cybsec/tyag016

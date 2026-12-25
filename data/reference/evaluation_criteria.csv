@@ -1,0 +1,22 @@
+﻿criterion_id,theme_id,theme_name,criterion_name,reference_table,framework_type,paper_doi
+EC01,T01,Age restrictions and measures,Age registration,3,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC02,T01,Age restrictions and measures,Child accounts,3,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC03,T01,Age restrictions and measures,Default age restrictions,3,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC04,T02,Parental settings,Parental account,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC05,T02,Parental settings,Parental PIN for settings,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC06,T02,Parental settings,Money limit by parents,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC07,T02,Parental settings,Parental messaging restrictions,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC08,T02,Parental settings,Content recommendations settings for parents,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC09,T02,Parental settings,Screen time limits,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC10,T02,Parental settings,Sharing user-generated content,4,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC11,T03,User empowerment features,Reporting tools,5,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC12,T03,User empowerment features,Voice reporting,5,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC13,T03,User empowerment features,Blocking,5,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC14,T03,User empowerment features,Muting,5,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC15,T04,Moderation,Moderators,6,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC16,T04,Moderation,Chat filters,6,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC17,T05,Prohibition and zero tolerance policy,Terrorism,7,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC18,T05,Prohibition and zero tolerance policy,Bullying,7,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC19,T05,Prohibition and zero tolerance policy,Inappropriate behaviour,7,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC20,T06,User information and support,Mental health resources,8,BASELINE_EVALUATION,10.1093/cybsec/tyag016
+EC21,T06,User information and support,Advice on sharing personal information,8,BASELINE_EVALUATION,10.1093/cybsec/tyag016

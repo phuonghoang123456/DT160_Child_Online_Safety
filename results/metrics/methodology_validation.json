@@ -1,0 +1,151 @@
+{
+    "project_id": "DT160",
+    "step": "2.3",
+    "expected_checks": 35,
+    "total_checks": 35,
+    "passed": 35,
+    "failed": 0,
+    "status": "SUCCESS",
+    "checks": [
+        {
+            "check": "docs\\research\\methodology.json",
+            "passed": true
+        },
+        {
+            "check": "docs\\research\\research_profile.json",
+            "passed": true
+        },
+        {
+            "check": "docs\\research\\paper_metadata.json",
+            "passed": true
+        },
+        {
+            "check": "results\\metrics\\research_profile_validation.json",
+            "passed": true
+        },
+        {
+            "check": "Project ID",
+            "passed": true
+        },
+        {
+            "check": "Paper DOI",
+            "passed": true
+        },
+        {
+            "check": "Methodology version",
+            "passed": true
+        },
+        {
+            "check": "Previous step completed",
+            "passed": true
+        },
+        {
+            "check": "Qualitative research approach",
+            "passed": true
+        },
+        {
+            "check": "Comparative document analysis",
+            "passed": true
+        },
+        {
+            "check": "Comparative thematic analysis",
+            "passed": true
+        },
+        {
+            "check": "Grounded theory-informed coding",
+            "passed": true
+        },
+        {
+            "check": "Situational Crime Prevention framework",
+            "passed": true
+        },
+        {
+            "check": "Coding stage count",
+            "passed": true
+        },
+        {
+            "check": "Coding stage order",
+            "passed": true
+        },
+        {
+            "check": "Open, axial and selective coding",
+            "passed": true
+        },
+        {
+            "check": "Unique coding stage IDs",
+            "passed": true
+        },
+        {
+            "check": "Initial thematic area count",
+            "passed": true
+        },
+        {
+            "check": "Final theme count",
+            "passed": true
+        },
+        {
+            "check": "Unique theme IDs",
+            "passed": true
+        },
+        {
+            "check": "Subcategory count",
+            "passed": true
+        },
+        {
+            "check": "SCP framework technique count",
+            "passed": true
+        },
+        {
+            "check": "Platform count",
+            "passed": true
+        },
+        {
+            "check": "Python implementation",
+            "passed": true
+        },
+        {
+            "check": "Human coding required",
+            "passed": true
+        },
+        {
+            "check": "Historical and current data separated",
+            "passed": true
+        },
+        {
+            "check": "Score mapping values",
+            "passed": true
+        },
+        {
+            "check": "Missing evidence is not scored as zero",
+            "passed": true
+        },
+        {
+            "check": "Original quality control procedures",
+            "passed": true
+        },
+        {
+            "check": "SHA256 integrity verification",
+            "passed": true
+        },
+        {
+            "check": "Evidence tracking fields",
+            "passed": true
+        },
+        {
+            "check": "Replication workflow",
+            "passed": true
+        },
+        {
+            "check": "Extensions distinguished from original study",
+            "passed": true
+        },
+        {
+            "check": "Experimental configuration",
+            "passed": true
+        },
+        {
+            "check": "Research constraints",
+            "passed": true
+        }
+    ]
+}

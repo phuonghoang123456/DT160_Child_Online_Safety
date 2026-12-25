@@ -1,0 +1,55 @@
+﻿Platform,Code,Group,Issue,Question,Check,Current ID,Position
+RB,X04,Reporting,Chưa rõ quy trình,Có báo cáo hành vi trong trò chơi?,Nêu nơi gửi và bước chọn lý do,SRC002,page 24
+RB,X05,Reporting,Cần tìm thêm,Có báo cáo thoại?,Nêu cách gửi và phạm vi đoạn thoại,,
+RB,X06,Reporting,Cần tìm thêm,Người gửi có theo dõi xử lý?,Nêu kênh phản hồi và cách tra cứu,,
+RB,X07,Privacy,Cần tìm thêm,Ai xem hồ sơ trẻ theo mặc định?,Nêu đối tượng xem và nhóm tuổi,,
+RB,X08,Privacy,Cần tìm thêm,Có giới hạn tìm kiếm tài khoản?,Nêu cách tắt và phạm vi tìm kiếm,,
+RB,X09,Privacy,Cần tìm thêm,Có quyền xóa dữ liệu?,Nêu người có quyền và đường dẫn yêu cầu,,
+RB,X12,Moderation,Chưa rõ quy trình,Có khiếu nại quyết định?,Nêu kênh và điều kiện tiếp nhận,SRC002,page 27
+MC,X02,Chat,Cần tìm thêm,Có tắt tiếng người khác được không?,Nêu thao tác và phạm vi kênh bị tắt,,
+MC,X03,Chat,Cần tìm thêm,Có chặn người liên hệ được không?,Nêu thao tác và kết quả sau chặn,,
+MC,X05,Reporting,Cần tìm thêm,Có báo cáo thoại?,Nêu cách gửi và phạm vi đoạn thoại,,
+MC,X06,Reporting,Cần tìm thêm,Người gửi có theo dõi xử lý?,Nêu kênh phản hồi và cách tra cứu,,
+MC,X07,Privacy,Cần tìm thêm,Ai xem hồ sơ trẻ theo mặc định?,Nêu đối tượng xem và nhóm tuổi,,
+MC,X08,Privacy,Cần tìm thêm,Có giới hạn tìm kiếm tài khoản?,Nêu cách tắt và phạm vi tìm kiếm,,
+MC,X09,Privacy,Cần tìm thêm,Có quyền xóa dữ liệu?,Nêu người có quyền và đường dẫn yêu cầu,,
+MC,X10,Moderation,Cần tìm thêm,Có bộ lọc ngôn ngữ?,Nêu loại nội dung và cách hệ thống xử lý,,
+MC,X11,Moderation,Chưa rõ quy trình,Có người xem xét vi phạm?,Nêu điều kiện chuyển cho người và kết quả,SRC007,line 19
+MC,X14,Parental Controls,Cần tìm thêm,Có giới hạn chi tiêu?,Nêu thao tác và chu kỳ áp dụng,,
+MC,X15,Parental Controls,Cần tìm thêm,Có giới hạn thời gian chơi?,Nêu thao tác và điều gì xảy ra khi hết giờ,,
+FN,X01,Chat,Cần tìm thêm,Ai được gửi tin nhắn?,Nêu nhóm được phép và cách giới hạn người gửi,,
+FN,X02,Chat,Cần tìm thêm,Có tắt tiếng người khác được không?,Nêu thao tác và phạm vi kênh bị tắt,,
+FN,X03,Chat,Cần tìm thêm,Có chặn người liên hệ được không?,Nêu thao tác và kết quả sau chặn,,
+FN,X04,Reporting,Chưa rõ quy trình,Có báo cáo hành vi trong trò chơi?,Nêu nơi gửi và bước chọn lý do,SRC008,page 12
+FN,X05,Reporting,Chưa rõ quy trình,Có báo cáo thoại?,Nêu cách gửi và phạm vi đoạn thoại,SRC008,page 12
+FN,X06,Reporting,Cần tìm thêm,Người gửi có theo dõi xử lý?,Nêu kênh phản hồi và cách tra cứu,,
+FN,X07,Privacy,Cần tìm thêm,Ai xem hồ sơ trẻ theo mặc định?,Nêu đối tượng xem và nhóm tuổi,,
+FN,X08,Privacy,Cần tìm thêm,Có giới hạn tìm kiếm tài khoản?,Nêu cách tắt và phạm vi tìm kiếm,,
+FN,X09,Privacy,Cần tìm thêm,Có quyền xóa dữ liệu?,Nêu người có quyền và đường dẫn yêu cầu,,
+FN,X10,Moderation,Cần tìm thêm,Có bộ lọc ngôn ngữ?,Nêu loại nội dung và cách hệ thống xử lý,,
+FN,X11,Moderation,Chưa rõ quy trình,Có người xem xét vi phạm?,Nêu điều kiện chuyển cho người và kết quả,SRC008,page 12
+FN,X12,Moderation,Chưa rõ quy trình,Có khiếu nại quyết định?,Nêu kênh và điều kiện tiếp nhận,SRC008,page 12
+FN,X13,Parental Controls,Cần tìm thêm,Có liên kết tài khoản phụ huynh?,Nêu bước liên kết và quyền được cấp,,
+FN,X14,Parental Controls,Cần tìm thêm,Có giới hạn chi tiêu?,Nêu thao tác và chu kỳ áp dụng,,
+FN,X15,Parental Controls,Cần tìm thêm,Có giới hạn thời gian chơi?,Nêu thao tác và điều gì xảy ra khi hết giờ,,
+PS,X02,Chat,Chưa rõ quy trình,Có tắt tiếng người khác được không?,Nêu thao tác và phạm vi kênh bị tắt,SRC014,line 49
+PS,X06,Reporting,Chưa rõ quy trình,Người gửi có theo dõi xử lý?,Nêu kênh phản hồi và cách tra cứu,SRC013,line 86
+PS,X07,Privacy,Cần tìm thêm,Ai xem hồ sơ trẻ theo mặc định?,Nêu đối tượng xem và nhóm tuổi,,
+PS,X08,Privacy,Cần tìm thêm,Có giới hạn tìm kiếm tài khoản?,Nêu cách tắt và phạm vi tìm kiếm,,
+PS,X09,Privacy,Cần tìm thêm,Có quyền xóa dữ liệu?,Nêu người có quyền và đường dẫn yêu cầu,,
+PS,X10,Moderation,Chưa rõ quy trình,Có bộ lọc ngôn ngữ?,Nêu loại nội dung và cách hệ thống xử lý,SRC011,line 32
+PS,X12,Moderation,Cần tìm thêm,Có khiếu nại quyết định?,Nêu kênh và điều kiện tiếp nhận,,
+PS,X13,Parental Controls,Chưa rõ quy trình,Có liên kết tài khoản phụ huynh?,Nêu bước liên kết và quyền được cấp,SRC014,line 16
+PS,X15,Parental Controls,Chưa rõ quy trình,Có giới hạn thời gian chơi?,Nêu thao tác và điều gì xảy ra khi hết giờ,SRC011,line 50
+XB,X01,Chat,Chưa rõ quy trình,Ai được gửi tin nhắn?,Nêu nhóm được phép và cách giới hạn người gửi,SRC017,line 68
+XB,X02,Chat,Chưa rõ quy trình,Có tắt tiếng người khác được không?,Nêu thao tác và phạm vi kênh bị tắt,SRC017,line 79
+XB,X03,Chat,Chưa rõ quy trình,Có chặn người liên hệ được không?,Nêu thao tác và kết quả sau chặn,SRC017,line 79
+XB,X04,Reporting,Chưa rõ quy trình,Có báo cáo hành vi trong trò chơi?,Nêu nơi gửi và bước chọn lý do,SRC017,line 81
+XB,X05,Reporting,Cần tìm thêm,Có báo cáo thoại?,Nêu cách gửi và phạm vi đoạn thoại,,
+XB,X06,Reporting,Cần tìm thêm,Người gửi có theo dõi xử lý?,Nêu kênh phản hồi và cách tra cứu,,
+XB,X07,Privacy,Cần tìm thêm,Ai xem hồ sơ trẻ theo mặc định?,Nêu đối tượng xem và nhóm tuổi,,
+XB,X08,Privacy,Cần tìm thêm,Có giới hạn tìm kiếm tài khoản?,Nêu cách tắt và phạm vi tìm kiếm,,
+XB,X09,Privacy,Cần tìm thêm,Có quyền xóa dữ liệu?,Nêu người có quyền và đường dẫn yêu cầu,,
+XB,X10,Moderation,Cần tìm thêm,Có bộ lọc ngôn ngữ?,Nêu loại nội dung và cách hệ thống xử lý,,
+XB,X14,Parental Controls,Chưa rõ quy trình,Có giới hạn chi tiêu?,Nêu thao tác và chu kỳ áp dụng,SRC017,line 33
+XB,X15,Parental Controls,Chưa rõ quy trình,Có giới hạn thời gian chơi?,Nêu thao tác và điều gì xảy ra khi hết giờ,SRC017,line 18

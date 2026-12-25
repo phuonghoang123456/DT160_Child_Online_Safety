@@ -1,0 +1,110 @@
+RB
+2 actual birthday
+2 linking to your child’s account
+2 updated automatically when they reach
+2 need an account with parent privileges
+-
+2 monthly spending limit
+2 who your child can chat
+2 content maturity settings|Giới hạn nội dung truy cập. Cần kiểm tra riêng phần đề xuất.
+2 restrict the amount of time
+-
+2 Reporting in-experience
+2 voice-enabled experience|Đoạn này chỉ mô tả tắt tiếng. Cần tìm báo cáo âm thanh.
+2 Blocking in-experience
+2 You can mute
+3 human moderators
+3 Filtered chat remains
+1 Terrorism and Violent Extremism
+1 harassment, bullying
+1 not permitted on Roblox
+1 suicide prevention hotline
+2 keeping passwords
+MC
+7 under the age of 16|Ngưỡng tuổi tài khoản chưa xác nhận thao tác nhập ngày sinh.
+7 Child accounts are
+7 under the age of 16|Chưa thấy cấu hình mặc định theo tuổi.
+7 Only parent accounts
+-
+-
+7 Others can communicate
+-
+-
+-
+7 player reporting tool
+7 inappropriate chat messages|Báo cáo tin nhắn. Chưa xác nhận báo cáo thoại.
+7 hide all messages|Ẩn tin nhắn không chứng minh chặn tài khoản.
+7 hide all messages|Chức năng ẩn văn bản trong Java Edition, cần phân biệt với tắt âm thanh.
+7 Minecraft moderators
+-
+5 terrorist or violent extremist
+5 bullying
+5 suspend or permanently ban
+-
+-
+FN
+8 legal age of majority|Điều kiện pháp lý về tuổi, chưa rõ quy trình đăng ký.
+8 needs a separate Epic Games Account|Tài khoản riêng cho trẻ, cần kiểm tra loại tài khoản.
+9 maximum age rating|Xếp hạng đảo chưa xác nhận thiết lập mặc định cho trẻ.
+8 parent or guardian with your own|Tài khoản của người giám hộ chưa xác nhận cơ chế liên kết.
+-
+8 responsible for any purchases|Trách nhiệm chi trả chưa chứng minh đặt hạn mức.
+9 parental controls|Đề cập liên quan đến chat, thiếu thao tác của phụ huynh.
+9 obtain age ratings|Điều kiện của nhà phát triển, chưa xác nhận tùy chỉnh gợi ý.
+-
+9 parental controls|Cần kiểm tra quyền chia sẻ nội dung của tài khoản trẻ.
+8 in-game reporting
+8 voice chat audio data
+8 block or mute|Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.
+8 block or mute|Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.
+8 human review
+8 machine learning technologies|Phân tích hội thoại chưa chứng minh lọc tin nhắn trực tiếp.
+9 terrorist organizations
+9 Bullying and Harassment
+9 harassment, bullying
+9 self-harm or suicide|Quy định nội dung chưa chứng minh có tài nguyên hỗ trợ.
+9 Keep Personal Info Private|Hướng dẫn cho nhà phát triển đảo, cần kiểm tra đối tượng.
+PS
+14 especially your birthday
+14 set up a child account
+10 preset with age-appropriate
+14 Family Manager account
+10 account password|Mật khẩu tài khoản chưa xác nhận mã PIN bảo vệ thiết lập.
+10 monthly spending limit is set
+10 Sending text messages and voice chatting
+10 Age Filtering for Online Content|Lọc nội dung theo tuổi chưa chứng minh có tùy chỉnh gợi ý.
+11 Restrict play time
+10 Sharing user-generated content created
+13 How to report a message
+13 Voice Chat reporting is supported
+12 How to block a player
+14 blocking or muting
+11 human moderators
+11 detection of profane language|Cần phân biệt phát hiện tự động và lọc trực tiếp.
+-
+15 Do not bully
+15 Do not threaten
+11 mental health support
+15 Do not reveal personal information
+XB
+18 children 13 or under|Khuyến nghị tạo tài khoản, chưa xác nhận nhập tuổi.
+18 set up a child account
+17 based on the age of their children|Tùy chọn lọc theo tuổi chưa xác nhận trạng thái mặc định.
+17 family group to access
+17 passkey to limit purchases|Mã khóa mua hàng chưa chứng minh mã PIN của phần thiết lập.
+17 Set up an allowance
+17 Choose who can communicate
+17 Parents can filter|Lọc nội dung chưa chứng minh tùy chỉnh gợi ý.
+17 manage how long
+17 what your child watches|Quyền xem hoạt động khác với quyền chia sẻ nội dung.
+17 report a player
+17 report specific content|Cần xác minh có kênh gửi bản ghi giọng nói.
+17 Blocking a person
+17 Muting a person
+16 human moderators
+16 may block text prompts|Chưa xác nhận phạm vi lọc chat giữa người chơi.
+19 flag of a terrorist organisation
+19 free from bullying
+19 harass or stalk
+19 Mental Health Resources
+19 Post private information|Quy tắc chống tiết lộ thông tin của người khác. Xem thêm SRC017.

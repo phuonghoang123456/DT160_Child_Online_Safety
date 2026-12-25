@@ -1,0 +1,22 @@
+﻿EC,Criterion,Proposed SCP,Technique,Cited current sources,Status
+EC01,Age registration,SCP02,Control access to facilities,"SRC002, SRC014",PROPOSED
+EC02,Child accounts,SCP02,Control access to facilities,"SRC002, SRC007, SRC014, SRC018",PROPOSED
+EC03,Default age restrictions,SCP02,Control access to facilities,"SRC002, SRC010",PROPOSED
+EC04,Parental account,SCP06,Extend guardianship,"SRC002, SRC007, SRC014, SRC017",PROPOSED
+EC05,Parental PIN for settings,SCP01,Target harden,,PROPOSED
+EC06,Money limit by parents,SCP06,Extend guardianship,"SRC002, SRC010, SRC017",PROPOSED
+EC07,Parental messaging restrictions,SCP02,Control access to facilities,"SRC002, SRC007, SRC010, SRC017",PROPOSED
+EC08,Content recommendations settings for parents,SCP02,Control access to facilities,,PROPOSED
+EC09,Screen time limits,SCP06,Extend guardianship,"SRC002, SRC011, SRC017",PROPOSED
+EC10,Sharing user-generated content,SCP02,Control access to facilities,SRC010,PROPOSED
+EC11,Reporting tools,SCP10,Strengthen formal surveillance,"SRC002, SRC007, SRC008, SRC013, SRC017",PROPOSED
+EC12,Voice reporting,SCP10,Strengthen formal surveillance,"SRC008, SRC013",PROPOSED
+EC13,Blocking,SCP02,Control access to facilities,"SRC002, SRC012, SRC017",PROPOSED
+EC14,Muting,SCP17,Avoid disputes,"SRC002, SRC014, SRC017",PROPOSED
+EC15,Moderators,SCP09,Utilize place managers,"SRC003, SRC007, SRC008, SRC011, SRC016",PROPOSED
+EC16,Chat filters,SCP10,Strengthen formal surveillance,SRC003,PROPOSED
+EC17,Terrorism,SCP21,Set rules,"SRC001, SRC005, SRC009, SRC019",PROPOSED
+EC18,Bullying,SCP21,Set rules,"SRC001, SRC005, SRC009, SRC015, SRC019",PROPOSED
+EC19,Inappropriate behaviour,SCP21,Set rules,"SRC001, SRC005, SRC009, SRC015, SRC019",PROPOSED
+EC20,Mental health resources,SCP16,Reduce frustrations and stress,"SRC001, SRC011, SRC019",PROPOSED
+EC21,Advice on sharing personal information,SCP22,Post instructions,"SRC002, SRC015",PROPOSED

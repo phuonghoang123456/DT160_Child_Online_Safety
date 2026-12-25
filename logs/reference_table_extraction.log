@@ -1,0 +1,64 @@
+=================================================================
+DT160 - ORIGINAL REFERENCE TABLE EXTRACTION
+=================================================================
+[PASS] Original paper found
+PDF SHA256: 1f4f65ae18d2c864a5886b6a0909272a56500ca0ff7b16dc05d2d42a65f9abcd
+
+[1] LOCATE ORIGINAL TABLES
+PDF PAGES: 22
+[PASS] TABLE 3 | PDF PAGE: 7
+[PASS] TABLE 4 | PDF PAGE: 9
+[PASS] TABLE 5 | PDF PAGE: 9
+[PASS] TABLE 6 | PDF PAGE: 10
+[PASS] TABLE 7 | PDF PAGE: 11
+[PASS] TABLE 8 | PDF PAGE: 11
+
+[2] EXPORTED EVIDENCE
+TABLE 3 | PAGE 7 | EXPECTED CELLS: 15
+[SAVED] docs/research/reference_tables/table_03_page.png
+[SAVED] docs/research/reference_tables/table_03_page.txt
+[SAVED] docs/research/reference_tables/table_03_layout.json
+TABLE 4 | PAGE 9 | EXPECTED CELLS: 35
+[SAVED] docs/research/reference_tables/table_04_page.png
+[SAVED] docs/research/reference_tables/table_04_page.txt
+[SAVED] docs/research/reference_tables/table_04_layout.json
+TABLE 5 | PAGE 9 | EXPECTED CELLS: 20
+[SAVED] docs/research/reference_tables/table_05_page.png
+[SAVED] docs/research/reference_tables/table_05_page.txt
+[SAVED] docs/research/reference_tables/table_05_layout.json
+TABLE 6 | PAGE 10 | EXPECTED CELLS: 10
+[SAVED] docs/research/reference_tables/table_06_page.png
+[SAVED] docs/research/reference_tables/table_06_page.txt
+[SAVED] docs/research/reference_tables/table_06_layout.json
+TABLE 7 | PAGE 11 | EXPECTED CELLS: 15
+[SAVED] docs/research/reference_tables/table_07_page.png
+[SAVED] docs/research/reference_tables/table_07_page.txt
+[SAVED] docs/research/reference_tables/table_07_layout.json
+TABLE 8 | PAGE 11 | EXPECTED CELLS: 10
+[SAVED] docs/research/reference_tables/table_08_page.png
+[SAVED] docs/research/reference_tables/table_08_page.txt
+[SAVED] docs/research/reference_tables/table_08_layout.json
+
+[3] VALIDATION
+[PASS] Six tables located
+[PASS] Expected table numbers
+[PASS] Expected criteria count
+[PASS] Expected cell count
+[PASS] All image files exist
+[PASS] All text files exist
+[PASS] All layout files exist
+[PASS] Image integrity
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+TABLES LOCATED: 6
+EXPECTED CRITERIA: 21
+EXPECTED CELLS: 105
+VERIFIED SCORES: 0
+TOTAL CHECKS: 8
+PASSED: 8
+FAILED: 0
+EXTRACTION STATUS: SUCCESS
+VISUAL VERIFICATION: PENDING
+READY FOR STEP 2.7.4

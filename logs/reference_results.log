@@ -1,0 +1,102 @@
+=================================================================
+DT160 - BUILD ORIGINAL REFERENCE RESULTS
+=================================================================
+
+[1] CHECK INPUT FILES
+[PASS] papers\original_paper.pdf
+[PASS] docs\rubric\coding_framework.json
+[PASS] docs\research\reference_tables\reference_table_manifest.json
+[PASS] results\metrics\reference_table_extraction.json
+
+[2] ORIGINAL REFERENCE SCORE MATRIX
+CRITERION | RB | MC | FN | PS | XB
+EC01      | 1 | 1 | 1 | 1 | 1
+EC02      | 1 | 1 | 1 | 1 | 1
+EC03      | 1 | 0 | 1 | 1 | 1
+EC04      | 1 | 1 | 1 | 1 | 1
+EC05      | 2 | 0 | 2 | 2 | 1
+EC06      | 2 | 0 | 0 | 2 | 1
+EC07      | 1 | 1 | 1 | 1 | 1
+EC08      | 1 | 0 | 1 | 1 | 1
+EC09      | 1 | 0 | 0 | 1 | 1
+EC10      | 1 | 1 | 1 | 1 | 1
+EC11      | 1 | 1 | 1 | 1 | 1
+EC12      | 0 | 0 | 1 | 1 | 1
+EC13      | 1 | 1 | 1 | 1 | 1
+EC14      | 1 | 1 | 1 | 1 | 1
+EC15      | 1 | 1 | 1 | 1 | 1
+EC16      | 1 | 1 | 1 | 1 | 1
+EC17      | 1 | 1 | 1 | 1 | 1
+EC18      | 1 | 1 | 1 | 1 | 1
+EC19      | 1 | 1 | 1 | 1 | 1
+EC20      | 1 | 1 | 0 | 1 | 1
+EC21      | 2 | 1 | 1 | 1 | 1
+
+[3] TABLE DISTRIBUTION
+TABLE 3 | CELLS: 15
+TABLE 4 | CELLS: 35
+TABLE 5 | CELLS: 20
+TABLE 6 | CELLS: 10
+TABLE 7 | CELLS: 15
+TABLE 8 | CELLS: 10
+
+[4] SCORE DISTRIBUTION
+SCORE 0 | COUNT: 10 | PERCENT: 9.52%
+SCORE 1 | COUNT: 89 | PERCENT: 84.76%
+SCORE 2 | COUNT: 6 | PERCENT: 5.71%
+
+[5] PLATFORM SUMMARY
+Roblox | SCORE 0: 1 | SCORE 1: 17 | SCORE 2: 3 | TOTAL: 23/42
+Minecraft | SCORE 0: 6 | SCORE 1: 15 | SCORE 2: 0 | TOTAL: 15/42
+Fortnite | SCORE 0: 3 | SCORE 1: 17 | SCORE 2: 1 | TOTAL: 19/42
+PlayStation | SCORE 0: 0 | SCORE 1: 19 | SCORE 2: 2 | TOTAL: 23/42
+Xbox | SCORE 0: 0 | SCORE 1: 21 | SCORE 2: 0 | TOTAL: 21/42
+
+[6] VALIDATION
+[PASS] Previous extraction completed
+[PASS] Paper SHA256 integrity
+[PASS] Reference table count
+[PASS] Correct reference table pages
+[PASS] Criterion count
+[PASS] Reference criterion IDs
+[PASS] Five scores per criterion
+[PASS] Platform count
+[PASS] Reference row count
+[PASS] Unique reference IDs
+[PASS] Valid score values
+[PASS] No missing reference scores
+[PASS] Correct score distribution
+[PASS] Correct table distribution
+[PASS] Twenty-one scores per platform
+[PASS] Correct platform totals
+[PASS] Overall reference score
+[PASS] Symbol-score consistency
+[PASS] Evidence image integrity
+[PASS] Reference data separated from experiments
+[PASS] Score matrix row count
+[PASS] Platform summary row count
+
+[7] SAVE OUTPUT FILES
+[SAVED] data\reference\original_reference_results.csv
+[SAVED] data\reference\original_reference_matrix.csv
+[SAVED] data\reference\original_platform_summary.csv
+[SAVED] data\reference\original_reference_results.json
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+TOTAL TABLES: 6
+TOTAL CRITERIA: 21
+TOTAL PLATFORMS: 5
+TOTAL REFERENCE ROWS: 105
+VERIFIED SCORES: 105
+SCORE 0 COUNT: 10
+SCORE 1 COUNT: 89
+SCORE 2 COUNT: 6
+OVERALL REFERENCE SCORE: 101
+TOTAL CHECKS: 22
+PASSED: 22
+FAILED: 0
+REFERENCE RESULTS STATUS: SUCCESS
+VISUAL VERIFICATION: COMPLETED
+READY FOR STEP 2.8

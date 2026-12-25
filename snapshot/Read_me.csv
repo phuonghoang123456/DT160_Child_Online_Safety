@@ -1,0 +1,8 @@
+﻿Sheet,Meaning
+Text_overlap,"Jaccard trên tập cụm 5 từ liên tiếp. Độ trùng văn bản có thể chịu ảnh hưởng của menu, OCR và thay đổi cấu trúc."
+Matched,Điểm AI thăm dò. Trống là chưa đủ căn cứ. Không thay cho đánh giá độc lập.
+Full_evidence,"Tìm trong toàn văn bằng cụm từ hiện tại và danh sách bổ sung. Mức 1 cho mô tả chung, 2 cho chi tiết theo tiêu chí. Các nhãn lịch sử được lưu riêng, có tham khảo cụm từ hiện tại nên không độc lập."
+Two_periods,Chỉ so chênh lệch cùng mã nguồn và đủ hai mức. Tài liệu có thể đổi phạm vi. Không đo thay đổi an toàn thực tế.
+Lag_sensitivity,Giữ lại bản lưu trước mốc trong số ngày đã chọn.
+Risk_controls,Ánh xạ đề xuất theo nhóm. Không chứng minh kỹ thuật đã triển khai.
+Review_queue,Phân biệt thiếu bằng chứng với hướng dẫn còn chung chung. Không quy thiếu bằng chứng thành 0.

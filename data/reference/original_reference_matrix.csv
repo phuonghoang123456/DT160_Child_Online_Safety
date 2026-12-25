@@ -1,0 +1,22 @@
+﻿criterion_id,theme_id,criterion_name,reference_table,Roblox,Minecraft,Fortnite,PlayStation,Xbox
+EC01,T01,Age registration,3,1,1,1,1,1
+EC02,T01,Child accounts,3,1,1,1,1,1
+EC03,T01,Default age restrictions,3,1,0,1,1,1
+EC04,T02,Parental account,4,1,1,1,1,1
+EC05,T02,Parental PIN for settings,4,2,0,2,2,1
+EC06,T02,Money limit by parents,4,2,0,0,2,1
+EC07,T02,Parental messaging restrictions,4,1,1,1,1,1
+EC08,T02,Content recommendations settings for parents,4,1,0,1,1,1
+EC09,T02,Screen time limits,4,1,0,0,1,1
+EC10,T02,Sharing user-generated content,4,1,1,1,1,1
+EC11,T03,Reporting tools,5,1,1,1,1,1
+EC12,T03,Voice reporting,5,0,0,1,1,1
+EC13,T03,Blocking,5,1,1,1,1,1
+EC14,T03,Muting,5,1,1,1,1,1
+EC15,T04,Moderators,6,1,1,1,1,1
+EC16,T04,Chat filters,6,1,1,1,1,1
+EC17,T05,Terrorism,7,1,1,1,1,1
+EC18,T05,Bullying,7,1,1,1,1,1
+EC19,T05,Inappropriate behaviour,7,1,1,1,1,1
+EC20,T06,Mental health resources,8,1,1,0,1,1
+EC21,T06,Advice on sharing personal information,8,2,1,1,1,1

@@ -1,0 +1,31 @@
+{
+    "project_id": "DT160",
+    "paper_title": "Situational crime prevention and child online safety: a comparative analysis of metaverse-ready games",
+    "doi": "10.1093/cybsec/tyag016",
+    "publication_year": 2026,
+    "journal": "Journal of Cybersecurity",
+    "source_file": "papers\\original_paper.pdf",
+    "file_size_bytes": 1316639,
+    "sha256": "1f4f65ae18d2c864a5886b6a0909272a56500ca0ff7b16dc05d2d42a65f9abcd",
+    "page_count": 22,
+    "extracted_pages": 22,
+    "empty_pages": [],
+    "total_characters": 137350,
+    "total_words": 19895,
+    "extracted_at_utc": "2026-12-15T06:12:44.891838+00:00",
+    "extraction_method": "PyMuPDF embedded text",
+    "extraction_status": "SUCCESS",
+    "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "Situational crime prevention and child online safety: a comparative analysis of metaverse-ready games",
+        "author": "Cavaioni Linda, Fuller Ashly, Lo Martin, Marques Tiago Garrido, Mariconti Enrico, Pasculli Lorenzo",
+        "subject": "DOI: 10.1093/cybsec/tyag016 Journal of Cybersecurity, 12, 1, 00-00-2026. Abstract: Online gaming platforms such as Fortnite, Roblox, and Minecraft have become central to children&#x2019;s digital lives. Concerns over child safety have intensified as these environments are increasingly exploited by offenders to facilitate grooming, exploitation, and other forms of child abuse. Preventing and responding to such harms is complicated by platform affordances such as anonymity, cross-border communication, and limited oversight. In response, gaming companies have introduced internal safety policies and tools aimed at reducing risk. Yet, systematic research examining how these measures operate and align with established prevention frameworks remains limited. This study applies a situational crime prevention (SCP) lens to analyse and compare the safety policies and mechanisms across Fortnite, Roblox, and Minecraft. Through a document analysis of platform guidelines and policies, we identify and categorize key safety features, examining how they map onto SCP techniques such as increasing effort, raising risk, reducing rewards, and removing excuses. The findings reveal both convergence and divergence in how platforms operationalize child protection online, where console-level controls and features supplement in-game measures. However, the analysis also indicates significant gaps where safeguards are unevenly applied or rely heavily on user or parental engagement rather than proactive, system-level design. This study demonstrates the utility of SCP as an analytical tool for auditing online safety interventions. We conclude that while platforms implicitly use SCP principles, a more intentional and proactive integration of this crime science framework is recommended for developing consistent and evidence-based safety architectures as gaming evolves towards immersive and metaverse-ready spaces.",
+        "keywords": "",
+        "creator": "OUP",
+        "producer": "Acrobat Distiller 26.0 (Windows); modified using iTextSharp.LGPLv2.Core 3.7.4.0",
+        "creationDate": "D:20260608040150Z",
+        "modDate": "D:20261027055924+00'00'",
+        "trapped": "",
+        "encryption": null
+    }
+}

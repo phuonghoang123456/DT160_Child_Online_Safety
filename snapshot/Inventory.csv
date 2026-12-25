@@ -1,0 +1,38 @@
+﻿ID,Platform,Source,URL,Access UTC,Version,Terms,Original SHA256 from manifest,Normalized text SHA256,Words,Pages
+SRC001,RB,Roblox Community Standards,https://about.roblox.com/community-standards,2026-12-25,,"Roblox Terms of Use. Quyền sử dụng dịch vụ và nội dung có giới hạn.
+https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",ea27207ceeb0ea526e6bdb5c787c01dd681462a291bd368849ff5e42f7b57d95,c8e78546a08fcf5ef22cdf24b857e1af0afc2eb5fa4b55c0d8b0b196015905c1,3971,14
+SRC002,RB,Roblox Parental Control Instructions,https://cdn.buttercms.com/PndQirxRSeG82Wc2kdnV,2026-12-25,,PENDING,dfb7f9fa22616f944c02e2ade313705b28d2b3caf286db2236578ea89f1c76a8,08e7baecf721b30c353de1542067a303a89c0a4fb2ad089e67ad6b186e1a562f,4816,30
+SRC003,RB,Safety and Civility at Roblox,https://en.help.roblox.com/hc/en-us/articles/4407444339348-Safety-Civility-at-Roblox,2026-12-25,,"Roblox Terms of Use. Quyền sử dụng dịch vụ và nội dung có giới hạn.
+https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",43fa3bde5ee27ada5c4d24fd76fb1a059ac87ac6ad4c1988942d5197ebd8c53c,90efdc08388bf9774623b6a1af273bdf90daecf76b9a55d0796369831ec99382,1350,
+SRC004,MC,Minecraft End User License Agreement,https://www.minecraft.net/en-us/eula,2026-12-25,,"Minecraft EULA. Kiểm tra quyền trước khi phân phối lại nội dung.
+https://www.minecraft.net/en-us/eula",959d80d9bfcade3239c0eac8fae522bbe0e686599092e9af18e5e49e7c33cfae,448ce86facfc53a9e670eae7450f7409d21e5ef9817a9c3e8361d6e748e595a7,2854,
+SRC005,MC,Minecraft Community Standards,https://www.minecraft.net/en-us/community-standards,2026-12-25,,"Minecraft EULA. Kiểm tra quyền trước khi phân phối lại nội dung.
+https://www.minecraft.net/en-us/eula",a5e92020da4064bff113b4468cb3bff17b48a9ffff4712a985d2a41427440e6e,8ba44b763651fdb2645b88cf0123dd3732679fe866be3a5bf9c3bd1df51486e7,475,
+SRC006,MC,Minecraft Usage Guidelines,https://www.minecraft.net/en-us/usage-guidelines,2026-12-25,,"Minecraft Usage Guidelines. Kiểm tra phạm vi sử dụng được phép cùng EULA.
+https://www.minecraft.net/en-us/usage-guidelines",d03744a0b8d7f688b1cdd9a958ed6ec14a9a7d336cac0ee0524228b33a07935d,8852f666c617efee19e24d18512f75703b7ca539aa6623f1bb97629bc9ccb5e9,4437,
+SRC007,MC,Parental Controls in Minecraft,https://www.minecraft.net/en-us/article/parental-controls,2026-12-25,,"Minecraft EULA. Kiểm tra quyền trước khi phân phối lại nội dung.
+https://www.minecraft.net/en-us/eula",a274a7f3823c8d95ff2183dbe6da2f0dd568733b25f87df382302c4f109ff5e0,6f32634a31e6f9f1a075302c7c894f7bc061b812f33862de9f9f1d8363c81933,808,
+SRC008,FN,Fortnite End User License Agreement,https://legal.epicgames.com/epicgames/tos,2026-12-25,2026-09-10,"Epic Games Terms of Service. Giấy phép cá nhân, không chuyển nhượng.
+https://legal.epicgames.com/epicgames/tos",05c4b29af7878c907592ff8fb53ab6e0a210d69061b31707c1e9d69c548b330b,613f7a079ebcb2229b86bec56ec05694c837256f72715b53b74266d2f475e801,14203,45
+SRC009,FN,The Fortnite Island Creator Rules,https://legal.epicgames.com/fortnite/developer-rules,2026-12-25,2026-12-05,"Epic Games Terms of Service. Giấy phép cá nhân, không chuyển nhượng.
+https://legal.epicgames.com/epicgames/tos",9a5b6352a25faebd45fb44f32ae5a20f1283c200e3789e491f7c650a91b9241d,3c17aa4da437cd368879f4f2acd3d0009a2525d9191cc85b121c2fa14b95ed18,6027,20
+SRC010,PS,How to Set Parental Controls on PlayStation Consoles,https://www.playstation.com/en-gb/support/account/ps5-parental-controls-spending-limits/,2026-12-25,,"PlayStation UK. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-gb/legal/website-terms-of-use/",94c7d66375cbfde3108be2e8eb3b2ce3e80a3931efbf134ec0b0b38e5cc9d20a,2745d2b37ba1cc5c9cce3d07dbbea4844a2853c565fd401702d5f9a0a5b79987,2131,
+SRC011,PS,PlayStation Safety,https://www.playstation.com/en-gb/support/safety/,2026-12-25,,"PlayStation UK. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-gb/legal/website-terms-of-use/",1abf09c4bf5c5f1a60c3ff8a332d1b0a098ef0149486d65386dc074226d7243a,49367a004f5794ed0eb195e1e6d99b5e39ad4feb0d3217eaae182f59ad3cb07f,651,
+SRC012,PS,How to Block or Unblock Players on PSN,https://www.playstation.com/en-gb/support/account/block-players/,2026-12-25,,"PlayStation UK. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-gb/legal/website-terms-of-use/",c99e9c20bed8e8d4aaaadbe6539d07ffceb94c64adf9cb370bb7566c91b1c61b,10ea78f0d917a1bf41e050f092a6c5f95056717f90e88ee65788c59277b85574,519,
+SRC013,PS,How to Make a Report on PSN,https://www.playstation.com/en-gb/support/account/ps5-report-behaviour/,2026-12-25,,"PlayStation UK. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-gb/legal/website-terms-of-use/",74b89687235e71c820c19d911bd5e92f13e7802c4370036e148477849aa20e47,1f8b059d64e930041ac8ea5e609cdb6c2f344e59c1bb5cba66cfe4435afbecac,887,
+SRC014,PS,PlayStation Network Rules,https://www.playstation.com/en-gb/legal/rules/,2026-12-25,,"PlayStation UK. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-gb/legal/website-terms-of-use/",e013c6e7024d008f5a68fc6b25996d50c5afe3ba052fee3d080880aa609bb76b,ee60022de4ddd5040ade70ba0447a80dd063462b1f1a98836e3f4b5d74f3d119,950,
+SRC015,PS,PlayStation Network Code of Conduct,https://www.playstation.com/en-us/support/account/community-code-of-conduct/,2026-12-25,,"PlayStation US. Dùng cá nhân, phi thương mại. Có hạn chế về phân phối và lập cơ sở dữ liệu.
+https://www.playstation.com/en-us/legal/website-terms-of-use/",d6b11b3db6e72ce80748ac82261622ef7b0267a7bffba20853a55784610edf00,bcd86803cc592d6bf6f815b76e3448e38b87e177d7bac4650ced5aefc9aeca80,775,
+SRC016,XB,Digital Safety at Xbox,https://www.xbox.com/en-GB/legal/digital-safety-at-xbox,2026-12-25,2024-02-16,"Microsoft Terms of Use. Kiểm tra điều kiện riêng khi sao chép và phân phối tài liệu.
+https://www.microsoft.com/en-us/legal/terms-of-use",108bbf8e7b49af06c7c554ba01894df0a7fb7324dd2dcfbeab246c46ec6b7a4f,e1b311d09fe15f7e01f2d48439e1c51245f645d3833537263a7f39ceca136dc5,1263,
+SRC017,XB,Xbox Family Hub,https://www.xbox.com/en-GB/family-hub,2026-12-25,,"Microsoft Terms of Use. Kiểm tra điều kiện riêng khi sao chép và phân phối tài liệu.
+https://www.microsoft.com/en-us/legal/terms-of-use",745cb968252c1a61386cea767e0d88b38890aa6ebf6d45add96e6c8aa22c6598,aae45127d03ea5711c422e182f4c3ceca56eeb13566949ee2c655fa5c49b4706,1603,
+SRC018,XB,Xbox Child Account,https://www.xbox.com/en-GB/family-hub/child-account,2026-12-25,,"Microsoft Terms of Use. Kiểm tra điều kiện riêng khi sao chép và phân phối tài liệu.
+https://www.microsoft.com/en-us/legal/terms-of-use",2f617d51b9fd3342f8c44d88df492c0a469bc0b9f7af71bad966e4d3669aca65,f4273d761abbae7fd4eced1c836f48a548f4414ce4b086f146731c092d803afa,975,
+SRC019,XB,Xbox Community Standards,https://www.xbox.com/en-GB/legal/community-standards,2026-12-25,2024-05,"Microsoft Terms of Use. Kiểm tra điều kiện riêng khi sao chép và phân phối tài liệu.
+https://www.microsoft.com/en-us/legal/terms-of-use",ee688bd65bfc58d6995664a60b2e028c591a98bb72f2bb60baa68db50599cd7d,e79fddf8d0d0f2a162ac95ac9bf95624c88ac34975c160faf3b843ad2c1e633a,4373,

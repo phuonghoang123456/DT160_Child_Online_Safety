@@ -1,0 +1,237 @@
+
+{
+    "project_id": "DT160",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "version": "1.0",
+    "research_type": "REPLICATION_AND_EXTENSION",
+    "implementation_language": "Python",
+    "website_required": false,
+    "limitations": [
+        {
+            "id": "L01",
+            "name": "Document analysis limitation",
+            "description": "Published policies do not establish real-world effectiveness."
+        },
+        {
+            "id": "L02",
+            "name": "Limited implementation details",
+            "description": "Public documents may provide insufficient implementation details."
+        },
+        {
+            "id": "L03",
+            "name": "Uneven safety measures",
+            "description": "Safety measures vary across games and consoles."
+        },
+        {
+            "id": "L04",
+            "name": "User and parental dependency",
+            "description": "Some safeguards depend on active user or parental participation."
+        },
+        {
+            "id": "L05",
+            "name": "User safeguards",
+            "description": "Users require safeguards against misuse of safety and moderation powers."
+        },
+        {
+            "id": "L06",
+            "name": "Temporal changes",
+            "description": "Platform policies and safety features change over time."
+        },
+        {
+            "id": "L07",
+            "name": "Implicit SCP integration",
+            "description": "Existing safety measures may reflect SCP principles without intentional SCP-based design."
+        }
+    ],
+    "improvements": [
+        {
+            "id": "IMP01",
+            "name": "Reproducible data collection",
+            "related_limitations": ["L02", "L06"],
+            "methods": [
+                "Source manifest",
+                "Document snapshots",
+                "Collection timestamps",
+                "SHA256 verification"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP02",
+            "name": "Standardized scoring rubric",
+            "related_limitations": ["L02", "L03"],
+            "methods": [
+                "Explicit scoring rules",
+                "Evidence requirements",
+                "Missing evidence handling"
+            ],
+            "status": "PLANNED"
+        },
+        
+{
+    "id": "IMP03",
+    "name": "Quantitative evaluation",
+    "related_limitations": ["L01", "L03"],
+    "methods": [
+        "Coverage",
+        "Exact agreement",
+        "Mean absolute error",
+        "Cohen kappa",
+        "Distinguish policy coverage from real-world effectiveness",
+        "Explicitly report document analysis limitations"
+    ],
+    "status": "PLANNED"
+},
+
+        {
+            "id": "IMP04",
+            "name": "Temporal comparison",
+            "related_limitations": ["L06"],
+            "methods": [
+                "Historical policy analysis",
+                "Current policy analysis",
+                "Policy change comparison"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP05",
+            "name": "Privacy extension",
+            "related_limitations": ["L05"],
+            "methods": [
+                "Personal information protection",
+                "Privacy settings",
+                "Data collection transparency",
+                "Default privacy safeguards"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP06",
+            "name": "Threat modelling",
+            "related_limitations": ["L04", "L07"],
+            "methods": [
+                "Threat identification",
+                "Safety control mapping",
+                "SCP technique mapping"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP07",
+            "name": "Evaluation stability",
+            "related_limitations": ["L03"],
+            "methods": [
+                "Independent coding rounds",
+                "Inter-rater agreement",
+                "Score stability analysis"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP08",
+            "name": "Error analysis",
+            "related_limitations": ["L02", "L03", "L06"],
+            "methods": [
+                "Reference disagreement analysis",
+                "Missing evidence analysis",
+                "Policy change analysis"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP09",
+            "name": "Evidence traceability",
+            "related_limitations": ["L02"],
+            "methods": [
+                "Source identifiers",
+                "Evidence quotations",
+                "Evidence locations",
+                "Coding explanations"
+            ],
+            "status": "PLANNED"
+        },
+        {
+            "id": "IMP10",
+            "name": "Actionable recommendations",
+            "related_limitations": ["L03", "L04", "L05", "L07"],
+            "methods": [
+                "Policy gap identification",
+                "Preventive control recommendations",
+                "SCP-based recommendations"
+            ],
+            "status": "PLANNED"
+        }
+    ],
+    "baseline": {
+        "platform_count": 5,
+        "theme_count": 6,
+        "subcategory_count": 15,
+        "criterion_count": 21,
+        "scp_technique_count": 25,
+        "reference_score_count": 105,
+        "preserve_original_framework": true,
+        "independent_coding_required": true
+    },
+    "improved_method": {
+        "preserve_baseline_criteria": true,
+        "extension_dimensions": [
+            "Chat",
+            "Reporting",
+            "Privacy",
+            "Moderation",
+            "Parental Controls"
+        ],
+        "privacy_extension": true,
+        "threat_model": true,
+        "evidence_tracking": true,
+        "sha256_verification": true,
+        "separate_extension_scores": true
+    },
+    "data_periods": {
+        "historical": {
+            "start_year": 2024,
+            "end_year": 2025,
+            "historical_evidence_required": true
+        },
+        "current": {
+            "year": 2026,
+            "collection_timestamp_required": true
+        }
+    },
+    "scoring": {
+        "allowed_scores": [0, 1, 2],
+        "missing_score": null,
+        "missing_evidence_is_zero": false,
+        "evidence_required": true
+    },
+    "experiments": {
+        "planned_rounds": 3,
+        "planned_raters": 2,
+        "random_seeds": [42, 43, 44],
+        "seed_purpose": "Randomize coding order",
+        "independent_coding": true,
+        "reference_blind_coding": true,
+        "synthetic_scores_allowed": false
+    },
+    "evaluation_metrics": [
+        "exact_agreement",
+        "cohen_kappa",
+        "mean_absolute_error",
+        "coverage",
+        "specific_measure_rate",
+        "normalized_score",
+        "actionable_gaps",
+        "stability",
+        "error_analysis"
+    ],
+    "ethical_constraints": {
+        "public_documents_only": true,
+        "collect_personal_data": false,
+        "interact_with_children": false,
+        "conduct_live_attacks": false,
+        "fabricate_evidence": false,
+        "claim_real_world_effectiveness": false
+    },
+    "research_status": "PLANNED"
+}

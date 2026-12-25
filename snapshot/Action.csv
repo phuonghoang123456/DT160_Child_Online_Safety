@@ -1,0 +1,19 @@
+﻿Platform,Code,Dimension,Source,Location,Issue,Recommendation
+RB,X04,Reporting,SRC002,page 24,"Có biểu mẫu, cần tìm bước chọn lý do bắt buộc.",Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do
+RB,X12,Moderation,SRC002,page 27,"Có mô tả quyền xem xét lại, thiếu kênh cụ thể ở mục từ này.",Làm rõ trong tài liệu. Nêu kênh và điều kiện tiếp nhận
+MC,X11,Moderation,SRC007,line 19,"Báo cáo được gửi cho đội ngũ, chưa rõ kết quả phản hồi.",Làm rõ trong tài liệu. Nêu điều kiện chuyển cho người và kết quả
+FN,X04,Reporting,SRC008,page 12,Epic nêu kênh trong trò chơi. Chưa rõ bước chọn lý do.,Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do
+FN,X05,Reporting,SRC008,page 12,Nêu thu âm khi bật báo cáo. Thiếu quy trình gửi đầy đủ trong đoạn.,Làm rõ trong tài liệu. Nêu cách gửi và phạm vi đoạn thoại
+FN,X11,Moderation,SRC008,page 12,"Xét hội thoại có yếu tố con người, chưa rõ điều kiện chuyển tuyến.",Làm rõ trong tài liệu. Nêu điều kiện chuyển cho người và kết quả
+FN,X12,Moderation,SRC008,page 12,"Có liên kết, cần xác định điều kiện riêng cho Fortnite.",Làm rõ trong tài liệu. Nêu kênh và điều kiện tiếp nhận
+PS,X02,Chat,SRC014,line 49,Nêu tắt tiếng nhưng thiếu thao tác cho từng kênh.,Làm rõ trong tài liệu. Nêu thao tác và phạm vi kênh bị tắt
+PS,X06,Reporting,SRC013,line 86,"Có thông báo qua các giai đoạn, chưa rõ cách tự tra cứu.",Làm rõ trong tài liệu. Nêu kênh phản hồi và cách tra cứu
+PS,X10,Moderation,SRC011,line 32,"Phát hiện tự động, chưa xác minh lọc thời gian thực.",Làm rõ trong tài liệu. Nêu loại nội dung và cách hệ thống xử lý
+PS,X13,Parental Controls,SRC014,line 16,"Có quản lý gia đình, thiếu quy trình liên kết cụ thể trong đoạn.",Làm rõ trong tài liệu. Nêu bước liên kết và quyền được cấp
+PS,X15,Parental Controls,SRC011,line 50,"Có công cụ, cần kiểm tra hành vi khi hết giờ.",Làm rõ trong tài liệu. Nêu thao tác và điều gì xảy ra khi hết giờ
+XB,X01,Chat,SRC017,line 68,"Có lựa chọn người giao tiếp, chưa liệt kê thao tác và nhóm.",Làm rõ trong tài liệu. Nêu nhóm được phép và cách giới hạn người gửi
+XB,X02,Chat,SRC017,line 79,"Nêu tác dụng trong game và phiên chat, thiếu các bước.",Làm rõ trong tài liệu. Nêu thao tác và phạm vi kênh bị tắt
+XB,X03,Chat,SRC017,line 79,"Có hệ quả của chặn, chưa nêu thao tác đầy đủ.",Làm rõ trong tài liệu. Nêu thao tác và kết quả sau chặn
+XB,X04,Reporting,SRC017,line 81,"Có kênh khiếu nại, chưa rõ cách chọn lý do trong game.",Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do
+XB,X14,Parental Controls,SRC017,line 33,"Cấp tiền cho tài khoản, chưa xác định chu kỳ.",Làm rõ trong tài liệu. Nêu thao tác và chu kỳ áp dụng
+XB,X15,Parental Controls,SRC017,line 18,"Có thời lượng và phạm vi thiết bị, thiếu hành vi lúc hết giờ.",Làm rõ trong tài liệu. Nêu thao tác và điều gì xảy ra khi hết giờ

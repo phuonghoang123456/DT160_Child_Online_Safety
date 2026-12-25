@@ -1,0 +1,114 @@
+=================================================================
+DT160 - CODING FRAMEWORK
+=================================================================
+
+[1] OPEN CODING
+OC01 | Parental controls
+OC02 | Reporting
+OC03 | Blocking and muting
+OC04 | Moderation
+OC05 | Inappropriate behaviours
+OC06 | Other
+
+[2] AXIAL CODING
+AC01 | Age restrictions
+AC02 | Parental controls
+AC03 | Reporting
+AC04 | Blocking and muting
+AC05 | Moderation
+AC06 | Inappropriate behaviours
+AC07 | Other
+
+[3] SIX MAIN THEMES
+T01 | Age restrictions and measures
+T02 | Parental settings
+T03 | User empowerment features
+T04 | Moderation
+T05 | Prohibition and zero tolerance policy
+T06 | User information and support
+
+[4] FIFTEEN SUBCATEGORIES
+SC01 | T01 | Age registration
+SC02 | T01 | Default age restrictions
+SC03 | T02 | Money limits
+SC04 | T02 | Messaging restrictions
+SC05 | T02 | Parental accounts
+SC06 | T02 | Content recommendations
+SC07 | T03 | Reporting tools
+SC08 | T03 | Voice reporting
+SC09 | T04 | Human moderators
+SC10 | T04 | Chat filters
+SC11 | T05 | General
+SC12 | T05 | Bullying
+SC13 | T05 | Terrorism
+SC14 | T06 | Mental health resources
+SC15 | T06 | Sharing personal information
+
+[5] TWENTY-ONE EVALUATION CRITERIA
+EC01 | T01 | TABLE 3 | Age registration
+EC02 | T01 | TABLE 3 | Child accounts
+EC03 | T01 | TABLE 3 | Default age restrictions
+EC04 | T02 | TABLE 4 | Parental account
+EC05 | T02 | TABLE 4 | Parental PIN for settings
+EC06 | T02 | TABLE 4 | Money limit by parents
+EC07 | T02 | TABLE 4 | Parental messaging restrictions
+EC08 | T02 | TABLE 4 | Content recommendations settings for parents
+EC09 | T02 | TABLE 4 | Screen time limits
+EC10 | T02 | TABLE 4 | Sharing user-generated content
+EC11 | T03 | TABLE 5 | Reporting tools
+EC12 | T03 | TABLE 5 | Voice reporting
+EC13 | T03 | TABLE 5 | Blocking
+EC14 | T03 | TABLE 5 | Muting
+EC15 | T04 | TABLE 6 | Moderators
+EC16 | T04 | TABLE 6 | Chat filters
+EC17 | T05 | TABLE 7 | Terrorism
+EC18 | T05 | TABLE 7 | Bullying
+EC19 | T05 | TABLE 7 | Inappropriate behaviour
+EC20 | T06 | TABLE 8 | Mental health resources
+EC21 | T06 | TABLE 8 | Advice on sharing personal information
+
+[6] FRAMEWORK DISTRIBUTION
+T01 | SUBCATEGORIES: 2 | CRITERIA: 3
+T02 | SUBCATEGORIES: 4 | CRITERIA: 7
+T03 | SUBCATEGORIES: 2 | CRITERIA: 4
+T04 | SUBCATEGORIES: 2 | CRITERIA: 2
+T05 | SUBCATEGORIES: 3 | CRITERIA: 3
+T06 | SUBCATEGORIES: 2 | CRITERIA: 2
+
+[7] VALIDATION
+[PASS] Open concept count
+[PASS] Axial concept count
+[PASS] Theme count
+[PASS] Unique theme IDs
+[PASS] Subcategory count
+[PASS] Unique subcategory IDs
+[PASS] Valid subcategory theme references
+[PASS] Subcategory distribution
+[PASS] Evaluation criterion count
+[PASS] Unique evaluation criterion IDs
+[PASS] Valid criterion theme references
+[PASS] Evaluation criterion distribution
+[PASS] Reference table distribution
+[PASS] Platform count
+[PASS] Evaluation template row count
+[PASS] Unique evaluation IDs
+[PASS] No fabricated scores
+[PASS] Initial evaluation status
+[PASS] Score mapping values
+[PASS] Missing score is null
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+OPEN CONCEPTS: 6
+AXIAL CONCEPTS: 7
+TOTAL THEMES: 6
+TOTAL SUBCATEGORIES: 15
+TOTAL EVALUATION CRITERIA: 21
+TOTAL PLATFORMS: 5
+TOTAL EVALUATION ROWS: 105
+TOTAL CHECKS: 20
+PASSED: 20
+FAILED: 0
+FRAMEWORK STATUS: SUCCESS
+READY FOR STEP 2.6

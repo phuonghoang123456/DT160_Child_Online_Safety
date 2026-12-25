@@ -1,0 +1,526 @@
+﻿mapping_id,theme_id,criterion_id,criterion_name,reference_table,scp_group_id,scp_technique_id,scp_technique_name,is_applicable,mapping_rationale,reference_source,evidence_location,reviewer_id,status
+EC01_SCP01,T01,EC01,Age registration,3,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC01_SCP02,T01,EC01,Age registration,3,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC01_SCP03,T01,EC01,Age registration,3,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC01_SCP04,T01,EC01,Age registration,3,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC01_SCP05,T01,EC01,Age registration,3,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC01_SCP06,T01,EC01,Age registration,3,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC01_SCP07,T01,EC01,Age registration,3,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC01_SCP08,T01,EC01,Age registration,3,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC01_SCP09,T01,EC01,Age registration,3,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC01_SCP10,T01,EC01,Age registration,3,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC01_SCP11,T01,EC01,Age registration,3,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC01_SCP12,T01,EC01,Age registration,3,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC01_SCP13,T01,EC01,Age registration,3,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC01_SCP14,T01,EC01,Age registration,3,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC01_SCP15,T01,EC01,Age registration,3,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC01_SCP16,T01,EC01,Age registration,3,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC01_SCP17,T01,EC01,Age registration,3,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC01_SCP18,T01,EC01,Age registration,3,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC01_SCP19,T01,EC01,Age registration,3,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC01_SCP20,T01,EC01,Age registration,3,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC01_SCP21,T01,EC01,Age registration,3,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC01_SCP22,T01,EC01,Age registration,3,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC01_SCP23,T01,EC01,Age registration,3,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC01_SCP24,T01,EC01,Age registration,3,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC01_SCP25,T01,EC01,Age registration,3,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC02_SCP01,T01,EC02,Child accounts,3,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC02_SCP02,T01,EC02,Child accounts,3,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC02_SCP03,T01,EC02,Child accounts,3,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC02_SCP04,T01,EC02,Child accounts,3,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC02_SCP05,T01,EC02,Child accounts,3,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC02_SCP06,T01,EC02,Child accounts,3,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC02_SCP07,T01,EC02,Child accounts,3,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC02_SCP08,T01,EC02,Child accounts,3,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC02_SCP09,T01,EC02,Child accounts,3,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC02_SCP10,T01,EC02,Child accounts,3,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC02_SCP11,T01,EC02,Child accounts,3,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC02_SCP12,T01,EC02,Child accounts,3,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC02_SCP13,T01,EC02,Child accounts,3,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC02_SCP14,T01,EC02,Child accounts,3,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC02_SCP15,T01,EC02,Child accounts,3,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC02_SCP16,T01,EC02,Child accounts,3,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC02_SCP17,T01,EC02,Child accounts,3,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC02_SCP18,T01,EC02,Child accounts,3,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC02_SCP19,T01,EC02,Child accounts,3,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC02_SCP20,T01,EC02,Child accounts,3,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC02_SCP21,T01,EC02,Child accounts,3,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC02_SCP22,T01,EC02,Child accounts,3,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC02_SCP23,T01,EC02,Child accounts,3,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC02_SCP24,T01,EC02,Child accounts,3,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC02_SCP25,T01,EC02,Child accounts,3,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC03_SCP01,T01,EC03,Default age restrictions,3,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC03_SCP02,T01,EC03,Default age restrictions,3,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC03_SCP03,T01,EC03,Default age restrictions,3,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC03_SCP04,T01,EC03,Default age restrictions,3,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC03_SCP05,T01,EC03,Default age restrictions,3,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC03_SCP06,T01,EC03,Default age restrictions,3,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC03_SCP07,T01,EC03,Default age restrictions,3,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC03_SCP08,T01,EC03,Default age restrictions,3,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC03_SCP09,T01,EC03,Default age restrictions,3,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC03_SCP10,T01,EC03,Default age restrictions,3,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC03_SCP11,T01,EC03,Default age restrictions,3,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC03_SCP12,T01,EC03,Default age restrictions,3,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC03_SCP13,T01,EC03,Default age restrictions,3,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC03_SCP14,T01,EC03,Default age restrictions,3,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC03_SCP15,T01,EC03,Default age restrictions,3,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC03_SCP16,T01,EC03,Default age restrictions,3,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC03_SCP17,T01,EC03,Default age restrictions,3,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC03_SCP18,T01,EC03,Default age restrictions,3,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC03_SCP19,T01,EC03,Default age restrictions,3,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC03_SCP20,T01,EC03,Default age restrictions,3,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC03_SCP21,T01,EC03,Default age restrictions,3,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC03_SCP22,T01,EC03,Default age restrictions,3,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC03_SCP23,T01,EC03,Default age restrictions,3,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC03_SCP24,T01,EC03,Default age restrictions,3,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC03_SCP25,T01,EC03,Default age restrictions,3,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC04_SCP01,T02,EC04,Parental account,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC04_SCP02,T02,EC04,Parental account,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC04_SCP03,T02,EC04,Parental account,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC04_SCP04,T02,EC04,Parental account,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC04_SCP05,T02,EC04,Parental account,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC04_SCP06,T02,EC04,Parental account,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC04_SCP07,T02,EC04,Parental account,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC04_SCP08,T02,EC04,Parental account,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC04_SCP09,T02,EC04,Parental account,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC04_SCP10,T02,EC04,Parental account,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC04_SCP11,T02,EC04,Parental account,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC04_SCP12,T02,EC04,Parental account,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC04_SCP13,T02,EC04,Parental account,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC04_SCP14,T02,EC04,Parental account,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC04_SCP15,T02,EC04,Parental account,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC04_SCP16,T02,EC04,Parental account,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC04_SCP17,T02,EC04,Parental account,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC04_SCP18,T02,EC04,Parental account,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC04_SCP19,T02,EC04,Parental account,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC04_SCP20,T02,EC04,Parental account,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC04_SCP21,T02,EC04,Parental account,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC04_SCP22,T02,EC04,Parental account,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC04_SCP23,T02,EC04,Parental account,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC04_SCP24,T02,EC04,Parental account,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC04_SCP25,T02,EC04,Parental account,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC05_SCP01,T02,EC05,Parental PIN for settings,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC05_SCP02,T02,EC05,Parental PIN for settings,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC05_SCP03,T02,EC05,Parental PIN for settings,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC05_SCP04,T02,EC05,Parental PIN for settings,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC05_SCP05,T02,EC05,Parental PIN for settings,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC05_SCP06,T02,EC05,Parental PIN for settings,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC05_SCP07,T02,EC05,Parental PIN for settings,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC05_SCP08,T02,EC05,Parental PIN for settings,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC05_SCP09,T02,EC05,Parental PIN for settings,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC05_SCP10,T02,EC05,Parental PIN for settings,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC05_SCP11,T02,EC05,Parental PIN for settings,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC05_SCP12,T02,EC05,Parental PIN for settings,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC05_SCP13,T02,EC05,Parental PIN for settings,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC05_SCP14,T02,EC05,Parental PIN for settings,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC05_SCP15,T02,EC05,Parental PIN for settings,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC05_SCP16,T02,EC05,Parental PIN for settings,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC05_SCP17,T02,EC05,Parental PIN for settings,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC05_SCP18,T02,EC05,Parental PIN for settings,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC05_SCP19,T02,EC05,Parental PIN for settings,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC05_SCP20,T02,EC05,Parental PIN for settings,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC05_SCP21,T02,EC05,Parental PIN for settings,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC05_SCP22,T02,EC05,Parental PIN for settings,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC05_SCP23,T02,EC05,Parental PIN for settings,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC05_SCP24,T02,EC05,Parental PIN for settings,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC05_SCP25,T02,EC05,Parental PIN for settings,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC06_SCP01,T02,EC06,Money limit by parents,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC06_SCP02,T02,EC06,Money limit by parents,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC06_SCP03,T02,EC06,Money limit by parents,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC06_SCP04,T02,EC06,Money limit by parents,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC06_SCP05,T02,EC06,Money limit by parents,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC06_SCP06,T02,EC06,Money limit by parents,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC06_SCP07,T02,EC06,Money limit by parents,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC06_SCP08,T02,EC06,Money limit by parents,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC06_SCP09,T02,EC06,Money limit by parents,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC06_SCP10,T02,EC06,Money limit by parents,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC06_SCP11,T02,EC06,Money limit by parents,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC06_SCP12,T02,EC06,Money limit by parents,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC06_SCP13,T02,EC06,Money limit by parents,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC06_SCP14,T02,EC06,Money limit by parents,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC06_SCP15,T02,EC06,Money limit by parents,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC06_SCP16,T02,EC06,Money limit by parents,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC06_SCP17,T02,EC06,Money limit by parents,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC06_SCP18,T02,EC06,Money limit by parents,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC06_SCP19,T02,EC06,Money limit by parents,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC06_SCP20,T02,EC06,Money limit by parents,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC06_SCP21,T02,EC06,Money limit by parents,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC06_SCP22,T02,EC06,Money limit by parents,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC06_SCP23,T02,EC06,Money limit by parents,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC06_SCP24,T02,EC06,Money limit by parents,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC06_SCP25,T02,EC06,Money limit by parents,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC07_SCP01,T02,EC07,Parental messaging restrictions,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC07_SCP02,T02,EC07,Parental messaging restrictions,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC07_SCP03,T02,EC07,Parental messaging restrictions,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC07_SCP04,T02,EC07,Parental messaging restrictions,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC07_SCP05,T02,EC07,Parental messaging restrictions,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC07_SCP06,T02,EC07,Parental messaging restrictions,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC07_SCP07,T02,EC07,Parental messaging restrictions,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC07_SCP08,T02,EC07,Parental messaging restrictions,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC07_SCP09,T02,EC07,Parental messaging restrictions,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC07_SCP10,T02,EC07,Parental messaging restrictions,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC07_SCP11,T02,EC07,Parental messaging restrictions,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC07_SCP12,T02,EC07,Parental messaging restrictions,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC07_SCP13,T02,EC07,Parental messaging restrictions,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC07_SCP14,T02,EC07,Parental messaging restrictions,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC07_SCP15,T02,EC07,Parental messaging restrictions,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC07_SCP16,T02,EC07,Parental messaging restrictions,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC07_SCP17,T02,EC07,Parental messaging restrictions,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC07_SCP18,T02,EC07,Parental messaging restrictions,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC07_SCP19,T02,EC07,Parental messaging restrictions,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC07_SCP20,T02,EC07,Parental messaging restrictions,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC07_SCP21,T02,EC07,Parental messaging restrictions,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC07_SCP22,T02,EC07,Parental messaging restrictions,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC07_SCP23,T02,EC07,Parental messaging restrictions,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC07_SCP24,T02,EC07,Parental messaging restrictions,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC07_SCP25,T02,EC07,Parental messaging restrictions,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC08_SCP01,T02,EC08,Content recommendations settings for parents,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC08_SCP02,T02,EC08,Content recommendations settings for parents,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC08_SCP03,T02,EC08,Content recommendations settings for parents,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC08_SCP04,T02,EC08,Content recommendations settings for parents,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC08_SCP05,T02,EC08,Content recommendations settings for parents,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC08_SCP06,T02,EC08,Content recommendations settings for parents,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC08_SCP07,T02,EC08,Content recommendations settings for parents,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC08_SCP08,T02,EC08,Content recommendations settings for parents,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC08_SCP09,T02,EC08,Content recommendations settings for parents,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC08_SCP10,T02,EC08,Content recommendations settings for parents,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC08_SCP11,T02,EC08,Content recommendations settings for parents,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC08_SCP12,T02,EC08,Content recommendations settings for parents,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC08_SCP13,T02,EC08,Content recommendations settings for parents,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC08_SCP14,T02,EC08,Content recommendations settings for parents,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC08_SCP15,T02,EC08,Content recommendations settings for parents,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC08_SCP16,T02,EC08,Content recommendations settings for parents,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC08_SCP17,T02,EC08,Content recommendations settings for parents,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC08_SCP18,T02,EC08,Content recommendations settings for parents,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC08_SCP19,T02,EC08,Content recommendations settings for parents,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC08_SCP20,T02,EC08,Content recommendations settings for parents,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC08_SCP21,T02,EC08,Content recommendations settings for parents,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC08_SCP22,T02,EC08,Content recommendations settings for parents,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC08_SCP23,T02,EC08,Content recommendations settings for parents,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC08_SCP24,T02,EC08,Content recommendations settings for parents,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC08_SCP25,T02,EC08,Content recommendations settings for parents,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC09_SCP01,T02,EC09,Screen time limits,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC09_SCP02,T02,EC09,Screen time limits,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC09_SCP03,T02,EC09,Screen time limits,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC09_SCP04,T02,EC09,Screen time limits,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC09_SCP05,T02,EC09,Screen time limits,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC09_SCP06,T02,EC09,Screen time limits,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC09_SCP07,T02,EC09,Screen time limits,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC09_SCP08,T02,EC09,Screen time limits,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC09_SCP09,T02,EC09,Screen time limits,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC09_SCP10,T02,EC09,Screen time limits,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC09_SCP11,T02,EC09,Screen time limits,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC09_SCP12,T02,EC09,Screen time limits,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC09_SCP13,T02,EC09,Screen time limits,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC09_SCP14,T02,EC09,Screen time limits,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC09_SCP15,T02,EC09,Screen time limits,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC09_SCP16,T02,EC09,Screen time limits,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC09_SCP17,T02,EC09,Screen time limits,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC09_SCP18,T02,EC09,Screen time limits,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC09_SCP19,T02,EC09,Screen time limits,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC09_SCP20,T02,EC09,Screen time limits,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC09_SCP21,T02,EC09,Screen time limits,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC09_SCP22,T02,EC09,Screen time limits,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC09_SCP23,T02,EC09,Screen time limits,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC09_SCP24,T02,EC09,Screen time limits,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC09_SCP25,T02,EC09,Screen time limits,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC10_SCP01,T02,EC10,Sharing user-generated content,4,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC10_SCP02,T02,EC10,Sharing user-generated content,4,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC10_SCP03,T02,EC10,Sharing user-generated content,4,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC10_SCP04,T02,EC10,Sharing user-generated content,4,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC10_SCP05,T02,EC10,Sharing user-generated content,4,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC10_SCP06,T02,EC10,Sharing user-generated content,4,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC10_SCP07,T02,EC10,Sharing user-generated content,4,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC10_SCP08,T02,EC10,Sharing user-generated content,4,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC10_SCP09,T02,EC10,Sharing user-generated content,4,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC10_SCP10,T02,EC10,Sharing user-generated content,4,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC10_SCP11,T02,EC10,Sharing user-generated content,4,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC10_SCP12,T02,EC10,Sharing user-generated content,4,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC10_SCP13,T02,EC10,Sharing user-generated content,4,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC10_SCP14,T02,EC10,Sharing user-generated content,4,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC10_SCP15,T02,EC10,Sharing user-generated content,4,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC10_SCP16,T02,EC10,Sharing user-generated content,4,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC10_SCP17,T02,EC10,Sharing user-generated content,4,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC10_SCP18,T02,EC10,Sharing user-generated content,4,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC10_SCP19,T02,EC10,Sharing user-generated content,4,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC10_SCP20,T02,EC10,Sharing user-generated content,4,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC10_SCP21,T02,EC10,Sharing user-generated content,4,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC10_SCP22,T02,EC10,Sharing user-generated content,4,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC10_SCP23,T02,EC10,Sharing user-generated content,4,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC10_SCP24,T02,EC10,Sharing user-generated content,4,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC10_SCP25,T02,EC10,Sharing user-generated content,4,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC11_SCP01,T03,EC11,Reporting tools,5,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC11_SCP02,T03,EC11,Reporting tools,5,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC11_SCP03,T03,EC11,Reporting tools,5,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC11_SCP04,T03,EC11,Reporting tools,5,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC11_SCP05,T03,EC11,Reporting tools,5,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC11_SCP06,T03,EC11,Reporting tools,5,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC11_SCP07,T03,EC11,Reporting tools,5,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC11_SCP08,T03,EC11,Reporting tools,5,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC11_SCP09,T03,EC11,Reporting tools,5,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC11_SCP10,T03,EC11,Reporting tools,5,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC11_SCP11,T03,EC11,Reporting tools,5,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC11_SCP12,T03,EC11,Reporting tools,5,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC11_SCP13,T03,EC11,Reporting tools,5,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC11_SCP14,T03,EC11,Reporting tools,5,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC11_SCP15,T03,EC11,Reporting tools,5,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC11_SCP16,T03,EC11,Reporting tools,5,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC11_SCP17,T03,EC11,Reporting tools,5,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC11_SCP18,T03,EC11,Reporting tools,5,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC11_SCP19,T03,EC11,Reporting tools,5,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC11_SCP20,T03,EC11,Reporting tools,5,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC11_SCP21,T03,EC11,Reporting tools,5,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC11_SCP22,T03,EC11,Reporting tools,5,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC11_SCP23,T03,EC11,Reporting tools,5,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC11_SCP24,T03,EC11,Reporting tools,5,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC11_SCP25,T03,EC11,Reporting tools,5,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC12_SCP01,T03,EC12,Voice reporting,5,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC12_SCP02,T03,EC12,Voice reporting,5,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC12_SCP03,T03,EC12,Voice reporting,5,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC12_SCP04,T03,EC12,Voice reporting,5,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC12_SCP05,T03,EC12,Voice reporting,5,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC12_SCP06,T03,EC12,Voice reporting,5,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC12_SCP07,T03,EC12,Voice reporting,5,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC12_SCP08,T03,EC12,Voice reporting,5,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC12_SCP09,T03,EC12,Voice reporting,5,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC12_SCP10,T03,EC12,Voice reporting,5,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC12_SCP11,T03,EC12,Voice reporting,5,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC12_SCP12,T03,EC12,Voice reporting,5,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC12_SCP13,T03,EC12,Voice reporting,5,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC12_SCP14,T03,EC12,Voice reporting,5,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC12_SCP15,T03,EC12,Voice reporting,5,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC12_SCP16,T03,EC12,Voice reporting,5,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC12_SCP17,T03,EC12,Voice reporting,5,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC12_SCP18,T03,EC12,Voice reporting,5,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC12_SCP19,T03,EC12,Voice reporting,5,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC12_SCP20,T03,EC12,Voice reporting,5,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC12_SCP21,T03,EC12,Voice reporting,5,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC12_SCP22,T03,EC12,Voice reporting,5,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC12_SCP23,T03,EC12,Voice reporting,5,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC12_SCP24,T03,EC12,Voice reporting,5,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC12_SCP25,T03,EC12,Voice reporting,5,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC13_SCP01,T03,EC13,Blocking,5,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC13_SCP02,T03,EC13,Blocking,5,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC13_SCP03,T03,EC13,Blocking,5,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC13_SCP04,T03,EC13,Blocking,5,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC13_SCP05,T03,EC13,Blocking,5,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC13_SCP06,T03,EC13,Blocking,5,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC13_SCP07,T03,EC13,Blocking,5,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC13_SCP08,T03,EC13,Blocking,5,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC13_SCP09,T03,EC13,Blocking,5,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC13_SCP10,T03,EC13,Blocking,5,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC13_SCP11,T03,EC13,Blocking,5,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC13_SCP12,T03,EC13,Blocking,5,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC13_SCP13,T03,EC13,Blocking,5,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC13_SCP14,T03,EC13,Blocking,5,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC13_SCP15,T03,EC13,Blocking,5,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC13_SCP16,T03,EC13,Blocking,5,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC13_SCP17,T03,EC13,Blocking,5,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC13_SCP18,T03,EC13,Blocking,5,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC13_SCP19,T03,EC13,Blocking,5,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC13_SCP20,T03,EC13,Blocking,5,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC13_SCP21,T03,EC13,Blocking,5,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC13_SCP22,T03,EC13,Blocking,5,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC13_SCP23,T03,EC13,Blocking,5,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC13_SCP24,T03,EC13,Blocking,5,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC13_SCP25,T03,EC13,Blocking,5,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC14_SCP01,T03,EC14,Muting,5,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC14_SCP02,T03,EC14,Muting,5,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC14_SCP03,T03,EC14,Muting,5,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC14_SCP04,T03,EC14,Muting,5,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC14_SCP05,T03,EC14,Muting,5,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC14_SCP06,T03,EC14,Muting,5,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC14_SCP07,T03,EC14,Muting,5,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC14_SCP08,T03,EC14,Muting,5,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC14_SCP09,T03,EC14,Muting,5,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC14_SCP10,T03,EC14,Muting,5,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC14_SCP11,T03,EC14,Muting,5,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC14_SCP12,T03,EC14,Muting,5,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC14_SCP13,T03,EC14,Muting,5,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC14_SCP14,T03,EC14,Muting,5,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC14_SCP15,T03,EC14,Muting,5,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC14_SCP16,T03,EC14,Muting,5,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC14_SCP17,T03,EC14,Muting,5,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC14_SCP18,T03,EC14,Muting,5,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC14_SCP19,T03,EC14,Muting,5,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC14_SCP20,T03,EC14,Muting,5,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC14_SCP21,T03,EC14,Muting,5,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC14_SCP22,T03,EC14,Muting,5,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC14_SCP23,T03,EC14,Muting,5,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC14_SCP24,T03,EC14,Muting,5,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC14_SCP25,T03,EC14,Muting,5,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC15_SCP01,T04,EC15,Moderators,6,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC15_SCP02,T04,EC15,Moderators,6,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC15_SCP03,T04,EC15,Moderators,6,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC15_SCP04,T04,EC15,Moderators,6,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC15_SCP05,T04,EC15,Moderators,6,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC15_SCP06,T04,EC15,Moderators,6,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC15_SCP07,T04,EC15,Moderators,6,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC15_SCP08,T04,EC15,Moderators,6,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC15_SCP09,T04,EC15,Moderators,6,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC15_SCP10,T04,EC15,Moderators,6,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC15_SCP11,T04,EC15,Moderators,6,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC15_SCP12,T04,EC15,Moderators,6,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC15_SCP13,T04,EC15,Moderators,6,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC15_SCP14,T04,EC15,Moderators,6,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC15_SCP15,T04,EC15,Moderators,6,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC15_SCP16,T04,EC15,Moderators,6,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC15_SCP17,T04,EC15,Moderators,6,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC15_SCP18,T04,EC15,Moderators,6,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC15_SCP19,T04,EC15,Moderators,6,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC15_SCP20,T04,EC15,Moderators,6,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC15_SCP21,T04,EC15,Moderators,6,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC15_SCP22,T04,EC15,Moderators,6,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC15_SCP23,T04,EC15,Moderators,6,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC15_SCP24,T04,EC15,Moderators,6,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC15_SCP25,T04,EC15,Moderators,6,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC16_SCP01,T04,EC16,Chat filters,6,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC16_SCP02,T04,EC16,Chat filters,6,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC16_SCP03,T04,EC16,Chat filters,6,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC16_SCP04,T04,EC16,Chat filters,6,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC16_SCP05,T04,EC16,Chat filters,6,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC16_SCP06,T04,EC16,Chat filters,6,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC16_SCP07,T04,EC16,Chat filters,6,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC16_SCP08,T04,EC16,Chat filters,6,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC16_SCP09,T04,EC16,Chat filters,6,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC16_SCP10,T04,EC16,Chat filters,6,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC16_SCP11,T04,EC16,Chat filters,6,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC16_SCP12,T04,EC16,Chat filters,6,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC16_SCP13,T04,EC16,Chat filters,6,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC16_SCP14,T04,EC16,Chat filters,6,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC16_SCP15,T04,EC16,Chat filters,6,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC16_SCP16,T04,EC16,Chat filters,6,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC16_SCP17,T04,EC16,Chat filters,6,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC16_SCP18,T04,EC16,Chat filters,6,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC16_SCP19,T04,EC16,Chat filters,6,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC16_SCP20,T04,EC16,Chat filters,6,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC16_SCP21,T04,EC16,Chat filters,6,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC16_SCP22,T04,EC16,Chat filters,6,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC16_SCP23,T04,EC16,Chat filters,6,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC16_SCP24,T04,EC16,Chat filters,6,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC16_SCP25,T04,EC16,Chat filters,6,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC17_SCP01,T05,EC17,Terrorism,7,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC17_SCP02,T05,EC17,Terrorism,7,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC17_SCP03,T05,EC17,Terrorism,7,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC17_SCP04,T05,EC17,Terrorism,7,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC17_SCP05,T05,EC17,Terrorism,7,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC17_SCP06,T05,EC17,Terrorism,7,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC17_SCP07,T05,EC17,Terrorism,7,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC17_SCP08,T05,EC17,Terrorism,7,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC17_SCP09,T05,EC17,Terrorism,7,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC17_SCP10,T05,EC17,Terrorism,7,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC17_SCP11,T05,EC17,Terrorism,7,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC17_SCP12,T05,EC17,Terrorism,7,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC17_SCP13,T05,EC17,Terrorism,7,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC17_SCP14,T05,EC17,Terrorism,7,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC17_SCP15,T05,EC17,Terrorism,7,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC17_SCP16,T05,EC17,Terrorism,7,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC17_SCP17,T05,EC17,Terrorism,7,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC17_SCP18,T05,EC17,Terrorism,7,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC17_SCP19,T05,EC17,Terrorism,7,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC17_SCP20,T05,EC17,Terrorism,7,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC17_SCP21,T05,EC17,Terrorism,7,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC17_SCP22,T05,EC17,Terrorism,7,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC17_SCP23,T05,EC17,Terrorism,7,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC17_SCP24,T05,EC17,Terrorism,7,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC17_SCP25,T05,EC17,Terrorism,7,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC18_SCP01,T05,EC18,Bullying,7,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC18_SCP02,T05,EC18,Bullying,7,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC18_SCP03,T05,EC18,Bullying,7,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC18_SCP04,T05,EC18,Bullying,7,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC18_SCP05,T05,EC18,Bullying,7,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC18_SCP06,T05,EC18,Bullying,7,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC18_SCP07,T05,EC18,Bullying,7,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC18_SCP08,T05,EC18,Bullying,7,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC18_SCP09,T05,EC18,Bullying,7,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC18_SCP10,T05,EC18,Bullying,7,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC18_SCP11,T05,EC18,Bullying,7,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC18_SCP12,T05,EC18,Bullying,7,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC18_SCP13,T05,EC18,Bullying,7,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC18_SCP14,T05,EC18,Bullying,7,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC18_SCP15,T05,EC18,Bullying,7,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC18_SCP16,T05,EC18,Bullying,7,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC18_SCP17,T05,EC18,Bullying,7,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC18_SCP18,T05,EC18,Bullying,7,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC18_SCP19,T05,EC18,Bullying,7,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC18_SCP20,T05,EC18,Bullying,7,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC18_SCP21,T05,EC18,Bullying,7,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC18_SCP22,T05,EC18,Bullying,7,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC18_SCP23,T05,EC18,Bullying,7,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC18_SCP24,T05,EC18,Bullying,7,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC18_SCP25,T05,EC18,Bullying,7,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC19_SCP01,T05,EC19,Inappropriate behaviour,7,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC19_SCP02,T05,EC19,Inappropriate behaviour,7,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC19_SCP03,T05,EC19,Inappropriate behaviour,7,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC19_SCP04,T05,EC19,Inappropriate behaviour,7,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC19_SCP05,T05,EC19,Inappropriate behaviour,7,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC19_SCP06,T05,EC19,Inappropriate behaviour,7,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC19_SCP07,T05,EC19,Inappropriate behaviour,7,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC19_SCP08,T05,EC19,Inappropriate behaviour,7,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC19_SCP09,T05,EC19,Inappropriate behaviour,7,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC19_SCP10,T05,EC19,Inappropriate behaviour,7,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC19_SCP11,T05,EC19,Inappropriate behaviour,7,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC19_SCP12,T05,EC19,Inappropriate behaviour,7,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC19_SCP13,T05,EC19,Inappropriate behaviour,7,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC19_SCP14,T05,EC19,Inappropriate behaviour,7,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC19_SCP15,T05,EC19,Inappropriate behaviour,7,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC19_SCP16,T05,EC19,Inappropriate behaviour,7,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC19_SCP17,T05,EC19,Inappropriate behaviour,7,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC19_SCP18,T05,EC19,Inappropriate behaviour,7,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC19_SCP19,T05,EC19,Inappropriate behaviour,7,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC19_SCP20,T05,EC19,Inappropriate behaviour,7,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC19_SCP21,T05,EC19,Inappropriate behaviour,7,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC19_SCP22,T05,EC19,Inappropriate behaviour,7,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC19_SCP23,T05,EC19,Inappropriate behaviour,7,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC19_SCP24,T05,EC19,Inappropriate behaviour,7,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC19_SCP25,T05,EC19,Inappropriate behaviour,7,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC20_SCP01,T06,EC20,Mental health resources,8,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC20_SCP02,T06,EC20,Mental health resources,8,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC20_SCP03,T06,EC20,Mental health resources,8,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC20_SCP04,T06,EC20,Mental health resources,8,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC20_SCP05,T06,EC20,Mental health resources,8,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC20_SCP06,T06,EC20,Mental health resources,8,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC20_SCP07,T06,EC20,Mental health resources,8,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC20_SCP08,T06,EC20,Mental health resources,8,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC20_SCP09,T06,EC20,Mental health resources,8,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC20_SCP10,T06,EC20,Mental health resources,8,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC20_SCP11,T06,EC20,Mental health resources,8,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC20_SCP12,T06,EC20,Mental health resources,8,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC20_SCP13,T06,EC20,Mental health resources,8,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC20_SCP14,T06,EC20,Mental health resources,8,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC20_SCP15,T06,EC20,Mental health resources,8,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC20_SCP16,T06,EC20,Mental health resources,8,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC20_SCP17,T06,EC20,Mental health resources,8,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC20_SCP18,T06,EC20,Mental health resources,8,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC20_SCP19,T06,EC20,Mental health resources,8,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC20_SCP20,T06,EC20,Mental health resources,8,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC20_SCP21,T06,EC20,Mental health resources,8,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC20_SCP22,T06,EC20,Mental health resources,8,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC20_SCP23,T06,EC20,Mental health resources,8,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC20_SCP24,T06,EC20,Mental health resources,8,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC20_SCP25,T06,EC20,Mental health resources,8,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED
+EC21_SCP01,T06,EC21,Advice on sharing personal information,8,G01,SCP01,Target harden,,,,,,NOT_REVIEWED
+EC21_SCP02,T06,EC21,Advice on sharing personal information,8,G01,SCP02,Control access to facilities,,,,,,NOT_REVIEWED
+EC21_SCP03,T06,EC21,Advice on sharing personal information,8,G01,SCP03,Screen exits,,,,,,NOT_REVIEWED
+EC21_SCP04,T06,EC21,Advice on sharing personal information,8,G01,SCP04,Deflect offenders,,,,,,NOT_REVIEWED
+EC21_SCP05,T06,EC21,Advice on sharing personal information,8,G01,SCP05,Control tools/weapons,,,,,,NOT_REVIEWED
+EC21_SCP06,T06,EC21,Advice on sharing personal information,8,G02,SCP06,Extend guardianship,,,,,,NOT_REVIEWED
+EC21_SCP07,T06,EC21,Advice on sharing personal information,8,G02,SCP07,Assist natural surveillance,,,,,,NOT_REVIEWED
+EC21_SCP08,T06,EC21,Advice on sharing personal information,8,G02,SCP08,Reduce anonymity,,,,,,NOT_REVIEWED
+EC21_SCP09,T06,EC21,Advice on sharing personal information,8,G02,SCP09,Utilize place managers,,,,,,NOT_REVIEWED
+EC21_SCP10,T06,EC21,Advice on sharing personal information,8,G02,SCP10,Strengthen formal surveillance,,,,,,NOT_REVIEWED
+EC21_SCP11,T06,EC21,Advice on sharing personal information,8,G03,SCP11,Conceal targets,,,,,,NOT_REVIEWED
+EC21_SCP12,T06,EC21,Advice on sharing personal information,8,G03,SCP12,Remove targets,,,,,,NOT_REVIEWED
+EC21_SCP13,T06,EC21,Advice on sharing personal information,8,G03,SCP13,Identify property,,,,,,NOT_REVIEWED
+EC21_SCP14,T06,EC21,Advice on sharing personal information,8,G03,SCP14,Disrupt markets,,,,,,NOT_REVIEWED
+EC21_SCP15,T06,EC21,Advice on sharing personal information,8,G03,SCP15,Deny benefits,,,,,,NOT_REVIEWED
+EC21_SCP16,T06,EC21,Advice on sharing personal information,8,G04,SCP16,Reduce frustrations and stress,,,,,,NOT_REVIEWED
+EC21_SCP17,T06,EC21,Advice on sharing personal information,8,G04,SCP17,Avoid disputes,,,,,,NOT_REVIEWED
+EC21_SCP18,T06,EC21,Advice on sharing personal information,8,G04,SCP18,Reduce emotional arousal,,,,,,NOT_REVIEWED
+EC21_SCP19,T06,EC21,Advice on sharing personal information,8,G04,SCP19,Neutralize peer pressure,,,,,,NOT_REVIEWED
+EC21_SCP20,T06,EC21,Advice on sharing personal information,8,G04,SCP20,Discourage imitation,,,,,,NOT_REVIEWED
+EC21_SCP21,T06,EC21,Advice on sharing personal information,8,G05,SCP21,Set rules,,,,,,NOT_REVIEWED
+EC21_SCP22,T06,EC21,Advice on sharing personal information,8,G05,SCP22,Post instructions,,,,,,NOT_REVIEWED
+EC21_SCP23,T06,EC21,Advice on sharing personal information,8,G05,SCP23,Alert conscience,,,,,,NOT_REVIEWED
+EC21_SCP24,T06,EC21,Advice on sharing personal information,8,G05,SCP24,Assist compliance,,,,,,NOT_REVIEWED
+EC21_SCP25,T06,EC21,Advice on sharing personal information,8,G05,SCP25,Control drugs and alcohol,,,,,,NOT_REVIEWED

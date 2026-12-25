@@ -1,0 +1,11 @@
+﻿Dimension,Risk,Control,SCP,Technique,Old AI,Current AI,Expected,Check,Status
+Chat,Liên hệ ngoài ý muốn,Giới hạn nhóm liên hệ và tắt tiếng,SCP02,Control access to facilities,10,10,15,Kiểm tra ngoại lệ kênh thoại và văn bản,PROPOSED
+Chat,Liên hệ ngoài ý muốn,Giới hạn nhóm liên hệ và tắt tiếng,SCP17,Avoid disputes,10,10,15,Kiểm tra ngoại lệ kênh thoại và văn bản,PROPOSED
+Reporting,Mất ngữ cảnh hoặc lộ dữ liệu thoại,Giới hạn đoạn ghi âm và phản hồi trạng thái,SCP06,Extend guardianship,7,8,15,Kiểm tra phạm vi thiết bị và thời hạn giữ,PROPOSED
+Reporting,Mất ngữ cảnh hoặc lộ dữ liệu thoại,Giới hạn đoạn ghi âm và phản hồi trạng thái,SCP10,Strengthen formal surveillance,7,8,15,Kiểm tra phạm vi thiết bị và thời hạn giữ,PROPOSED
+Privacy,Tìm kiếm hoặc chia sẻ ngoài mong muốn,Thiết lập mặc định theo tuổi và quyền xóa,SCP11,Conceal targets,0,0,15,Xác định đối tượng xem và quyền người giám hộ,PROPOSED
+Privacy,Tìm kiếm hoặc chia sẻ ngoài mong muốn,Thiết lập mặc định theo tuổi và quyền xóa,SCP12,Remove targets,0,0,15,Xác định đối tượng xem và quyền người giám hộ,PROPOSED
+Moderation,Bỏ sót hoặc xử lý nhầm,Đánh giá bởi người và cơ chế khiếu nại,SCP09,Utilize place managers,8,11,15,Kiểm tra điều kiện và thời hạn khiếu nại,PROPOSED
+Moderation,Bỏ sót hoặc xử lý nhầm,Đánh giá bởi người và cơ chế khiếu nại,SCP10,Strengthen formal surveillance,8,11,15,Kiểm tra điều kiện và thời hạn khiếu nại,PROPOSED
+Parental Controls,Chi tiêu hoặc thời lượng ngoài dự kiến,Liên kết quản trị và hạn mức,SCP01,Target harden,8,10,15,Xác nhận chu kỳ đặt lại và hành vi hết giờ,PROPOSED
+Parental Controls,Chi tiêu hoặc thời lượng ngoài dự kiến,Liên kết quản trị và hạn mức,SCP06,Extend guardianship,8,10,15,Xác nhận chu kỳ đặt lại và hành vi hết giờ,PROPOSED

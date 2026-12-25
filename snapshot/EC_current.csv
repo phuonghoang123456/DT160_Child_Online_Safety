@@ -1,0 +1,106 @@
+﻿Platform,Code,Group,Question,Relation,AI level,Source,Location,Anchor,Scope,Next check,Origin
+RB,EC01,T01,Age registration,DIRECT,1,SRC002,page 4,actual birthday,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC02,T01,Child accounts,DIRECT,2,SRC002,page 4,linking to your child’s account,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC03,T01,Default age restrictions,DIRECT,2,SRC002,page 19,updated automatically when they reach,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC04,T02,Parental account,DIRECT,2,SRC002,page 10,need an account with parent privileges,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC05,T02,Parental PIN for settings,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC06,T02,Money limit by parents,DIRECT,2,SRC002,page 16,monthly spending limit,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC07,T02,Parental messaging restrictions,DIRECT,2,SRC002,page 13,who your child can chat,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC08,T02,Content recommendations settings for parents,INDIRECT,,SRC002,page 11,content maturity settings,Giới hạn nội dung truy cập. Cần kiểm tra riêng phần đề xuất.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC09,T02,Screen time limits,DIRECT,2,SRC002,page 17,restrict the amount of time,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC10,T02,Sharing user-generated content,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC11,T03,Reporting tools,DIRECT,2,SRC002,page 24,Reporting in-experience,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC12,T03,Voice reporting,INDIRECT,,SRC002,page 25,voice-enabled experience,Đoạn này chỉ mô tả tắt tiếng. Cần tìm báo cáo âm thanh.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC13,T03,Blocking,DIRECT,2,SRC002,page 21,Blocking in-experience,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC14,T03,Muting,DIRECT,2,SRC002,page 25,You can mute,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC15,T04,Moderators,DIRECT,2,SRC003,line 20,human moderators,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC16,T04,Chat filters,DIRECT,2,SRC003,line 24,Filtered chat remains,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC17,T05,Terrorism,DIRECT,1,SRC001,page 2,Terrorism and Violent Extremism,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC18,T05,Bullying,DIRECT,1,SRC001,page 1,"harassment, bullying",,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC19,T05,Inappropriate behaviour,DIRECT,1,SRC001,page 3,not permitted on Roblox,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+RB,EC20,T06,Mental health resources,DIRECT,2,SRC001,page 3,suicide prevention hotline,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,EC21,T06,Advice on sharing personal information,DIRECT,2,SRC002,page 20,keeping passwords,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,EC01,T01,Age registration,INDIRECT,,SRC007,line 12,under the age of 16,Ngưỡng tuổi tài khoản chưa xác nhận thao tác nhập ngày sinh.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC02,T01,Child accounts,DIRECT,2,SRC007,line 12,Child accounts are,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,EC03,T01,Default age restrictions,INDIRECT,,SRC007,line 12,under the age of 16,Chưa thấy cấu hình mặc định theo tuổi.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC04,T02,Parental account,DIRECT,2,SRC007,line 12,Only parent accounts,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,EC05,T02,Parental PIN for settings,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC06,T02,Money limit by parents,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC07,T02,Parental messaging restrictions,DIRECT,2,SRC007,line 16,Others can communicate,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,EC08,T02,Content recommendations settings for parents,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC09,T02,Screen time limits,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC10,T02,Sharing user-generated content,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC11,T03,Reporting tools,DIRECT,2,SRC007,line 19,player reporting tool,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,EC12,T03,Voice reporting,INDIRECT,,SRC007,line 19,inappropriate chat messages,Báo cáo tin nhắn. Chưa xác nhận báo cáo thoại.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC13,T03,Blocking,INDIRECT,,SRC007,line 21,hide all messages,Ẩn tin nhắn không chứng minh chặn tài khoản.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC14,T03,Muting,INDIRECT,,SRC007,line 21,hide all messages,"Chức năng ẩn văn bản trong Java Edition, cần phân biệt với tắt âm thanh.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC15,T04,Moderators,DIRECT,1,SRC007,line 19,Minecraft moderators,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC16,T04,Chat filters,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC17,T05,Terrorism,DIRECT,1,SRC005,line 16,terrorist or violent extremist,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC18,T05,Bullying,DIRECT,1,SRC005,line 16,bullying,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC19,T05,Inappropriate behaviour,DIRECT,1,SRC005,line 20,suspend or permanently ban,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC20,T06,Mental health resources,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+MC,EC21,T06,Advice on sharing personal information,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC01,T01,Age registration,INDIRECT,,SRC008,page 2,legal age of majority,"Điều kiện pháp lý về tuổi, chưa rõ quy trình đăng ký.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC02,T01,Child accounts,INDIRECT,,SRC008,page 4,needs a separate Epic Games Account,"Tài khoản riêng cho trẻ, cần kiểm tra loại tài khoản.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC03,T01,Default age restrictions,INDIRECT,,SRC009,page 5,maximum age rating,Xếp hạng đảo chưa xác nhận thiết lập mặc định cho trẻ.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC04,T02,Parental account,INDIRECT,,SRC008,page 4,parent or guardian with your own,Tài khoản của người giám hộ chưa xác nhận cơ chế liên kết.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC05,T02,Parental PIN for settings,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC06,T02,Money limit by parents,INDIRECT,,SRC008,page 2,responsible for any purchases,Trách nhiệm chi trả chưa chứng minh đặt hạn mức.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC07,T02,Parental messaging restrictions,INDIRECT,,SRC009,page 3,parental controls,"Đề cập liên quan đến chat, thiếu thao tác của phụ huynh.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC08,T02,Content recommendations settings for parents,INDIRECT,,SRC009,page 5,obtain age ratings,"Điều kiện của nhà phát triển, chưa xác nhận tùy chỉnh gợi ý.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC09,T02,Screen time limits,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC10,T02,Sharing user-generated content,INDIRECT,,SRC009,page 3,parental controls,Cần kiểm tra quyền chia sẻ nội dung của tài khoản trẻ.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC11,T03,Reporting tools,DIRECT,1,SRC008,page 12,in-game reporting,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC12,T03,Voice reporting,DIRECT,2,SRC008,page 12,voice chat audio data,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+FN,EC13,T03,Blocking,INDIRECT,,SRC008,page 12,block or mute,Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC14,T03,Muting,INDIRECT,,SRC008,page 12,block or mute,Chỉ nêu một số sản phẩm Epic. Kiểm tra phạm vi Fortnite.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC15,T04,Moderators,DIRECT,1,SRC008,page 12,human review,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC16,T04,Chat filters,INDIRECT,,SRC008,page 12,machine learning technologies,Phân tích hội thoại chưa chứng minh lọc tin nhắn trực tiếp.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC17,T05,Terrorism,DIRECT,1,SRC009,page 2,terrorist organizations,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC18,T05,Bullying,DIRECT,1,SRC009,page 3,Bullying and Harassment,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC19,T05,Inappropriate behaviour,DIRECT,1,SRC009,page 2,"harassment, bullying",,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC20,T06,Mental health resources,INDIRECT,,SRC009,page 7,self-harm or suicide,Quy định nội dung chưa chứng minh có tài nguyên hỗ trợ.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+FN,EC21,T06,Advice on sharing personal information,INDIRECT,,SRC009,page 3,Keep Personal Info Private,"Hướng dẫn cho nhà phát triển đảo, cần kiểm tra đối tượng.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC01,T01,Age registration,DIRECT,1,SRC014,line 17,especially your birthday,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC02,T01,Child accounts,DIRECT,2,SRC014,line 16,set up a child account,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC03,T01,Default age restrictions,DIRECT,2,SRC010,line 194,preset with age-appropriate,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC04,T02,Parental account,DIRECT,2,SRC014,line 16,Family Manager account,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC05,T02,Parental PIN for settings,INDIRECT,,SRC010,line 97,account password,Mật khẩu tài khoản chưa xác nhận mã PIN bảo vệ thiết lập.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC06,T02,Money limit by parents,DIRECT,2,SRC010,line 99,monthly spending limit is set,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC07,T02,Parental messaging restrictions,DIRECT,2,SRC010,line 57,Sending text messages and voice chatting,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC08,T02,Content recommendations settings for parents,INDIRECT,,SRC010,line 114,Age Filtering for Online Content,Lọc nội dung theo tuổi chưa chứng minh có tùy chỉnh gợi ý.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC09,T02,Screen time limits,DIRECT,1,SRC011,line 50,Restrict play time,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC10,T02,Sharing user-generated content,DIRECT,2,SRC010,line 59,Sharing user-generated content created,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC11,T03,Reporting tools,DIRECT,2,SRC013,line 20,How to report a message,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC12,T03,Voice reporting,DIRECT,2,SRC013,line 58,Voice Chat reporting is supported,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC13,T03,Blocking,DIRECT,2,SRC012,line 18,How to block a player,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC14,T03,Muting,DIRECT,1,SRC014,line 49,blocking or muting,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC15,T04,Moderators,DIRECT,2,SRC011,line 30,human moderators,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC16,T04,Chat filters,INDIRECT,,SRC011,line 32,detection of profane language,Cần phân biệt phát hiện tự động và lọc trực tiếp.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC17,T05,Terrorism,UNLOCATED,,,,,,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC18,T05,Bullying,DIRECT,1,SRC015,line 19,Do not bully,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC19,T05,Inappropriate behaviour,DIRECT,1,SRC015,line 18,Do not threaten,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+PS,EC20,T06,Mental health resources,DIRECT,2,SRC011,line 42,mental health support,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,EC21,T06,Advice on sharing personal information,DIRECT,2,SRC015,line 45,Do not reveal personal information,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC01,T01,Age registration,INDIRECT,,SRC018,line 5,children 13 or under,"Khuyến nghị tạo tài khoản, chưa xác nhận nhập tuổi.",Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC02,T01,Child accounts,DIRECT,2,SRC018,line 5,set up a child account,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC03,T01,Default age restrictions,INDIRECT,,SRC017,line 40,based on the age of their children,Tùy chọn lọc theo tuổi chưa xác nhận trạng thái mặc định.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC04,T02,Parental account,DIRECT,2,SRC017,line 7,family group to access,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC05,T02,Parental PIN for settings,INDIRECT,,SRC017,line 31,passkey to limit purchases,Mã khóa mua hàng chưa chứng minh mã PIN của phần thiết lập.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC06,T02,Money limit by parents,DIRECT,2,SRC017,line 33,Set up an allowance,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC07,T02,Parental messaging restrictions,DIRECT,1,SRC017,line 68,Choose who can communicate,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC08,T02,Content recommendations settings for parents,INDIRECT,,SRC017,line 40,Parents can filter,Lọc nội dung chưa chứng minh tùy chỉnh gợi ý.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC09,T02,Screen time limits,DIRECT,2,SRC017,line 18,manage how long,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC10,T02,Sharing user-generated content,INDIRECT,,SRC017,line 68,what your child watches,Quyền xem hoạt động khác với quyền chia sẻ nội dung.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC11,T03,Reporting tools,DIRECT,1,SRC017,line 81,report a player,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC12,T03,Voice reporting,INDIRECT,,SRC017,line 81,report specific content,Cần xác minh có kênh gửi bản ghi giọng nói.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC13,T03,Blocking,DIRECT,1,SRC017,line 79,Blocking a person,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC14,T03,Muting,DIRECT,1,SRC017,line 79,Muting a person,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC15,T04,Moderators,DIRECT,2,SRC016,line 33,human moderators,,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,EC16,T04,Chat filters,INDIRECT,,SRC016,line 15,may block text prompts,Chưa xác nhận phạm vi lọc chat giữa người chơi.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC17,T05,Terrorism,DIRECT,1,SRC019,line 72,flag of a terrorist organisation,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC18,T05,Bullying,DIRECT,1,SRC019,line 34,free from bullying,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC19,T05,Inappropriate behaviour,DIRECT,1,SRC019,line 77,harass or stalk,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC20,T06,Mental health resources,DIRECT,1,SRC019,line 97,Mental Health Resources,,Làm rõ trong tài liệu. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL
+XB,EC21,T06,Advice on sharing personal information,INDIRECT,,SRC019,line 236,Post private information,Quy tắc chống tiết lộ thông tin của người khác. Xem thêm SRC017.,Rà soát thêm. Mô tả rõ công cụ hoặc quy trình cụ thể,AI_PROVISIONAL

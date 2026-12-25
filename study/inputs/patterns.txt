@@ -1,0 +1,21 @@
+age registration|birthday|date of birth
+child account|child accounts|child.s account
+default age restrictions|age-appropriate|automatically when they reach
+parental account|parent accounts?|family (manager|group)|parent privileges
+parental pin|parental passcode|pin for settings
+money limit|spending limit|allowance
+messaging restrictions|who your child can chat|others can communicate|sending text messages|choose who can communicate
+content recommendations|recommended content
+screen time|play time|playtime
+sharing user-generated content|communication and user-generated
+reporting tools?|report abuse|player reporting|in-game reporting|how to report|report a player
+voice reporting|voice chat reporting|voice chat audio data
+blocking|block a player|block or mute
+muting|mute another user|block or mute
+moderators?|human review|moderation team
+chat filters?|filtered chat|chat filtering
+terrorism|terrorist
+bullying|bully
+inappropriate behaviour|do not threaten|blackmail|permanently ban|stalk another player|doxing
+mental health|suicide prevention hotline
+sharing personal information|keeping passwords|do not reveal personal information

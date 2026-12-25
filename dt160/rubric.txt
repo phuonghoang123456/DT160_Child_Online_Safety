@@ -1,0 +1,15 @@
+Chat|Ai được gửi tin nhắn?|Nêu nhóm được phép và cách giới hạn người gửi
+Chat|Có tắt tiếng người khác được không?|Nêu thao tác và phạm vi kênh bị tắt
+Chat|Có chặn người liên hệ được không?|Nêu thao tác và kết quả sau chặn
+Reporting|Có báo cáo hành vi trong trò chơi?|Nêu nơi gửi và bước chọn lý do
+Reporting|Có báo cáo thoại?|Nêu cách gửi và phạm vi đoạn thoại
+Reporting|Người gửi có theo dõi xử lý?|Nêu kênh phản hồi và cách tra cứu
+Privacy|Ai xem hồ sơ trẻ theo mặc định?|Nêu đối tượng xem và nhóm tuổi
+Privacy|Có giới hạn tìm kiếm tài khoản?|Nêu cách tắt và phạm vi tìm kiếm
+Privacy|Có quyền xóa dữ liệu?|Nêu người có quyền và đường dẫn yêu cầu
+Moderation|Có bộ lọc ngôn ngữ?|Nêu loại nội dung và cách hệ thống xử lý
+Moderation|Có người xem xét vi phạm?|Nêu điều kiện chuyển cho người và kết quả
+Moderation|Có khiếu nại quyết định?|Nêu kênh và điều kiện tiếp nhận
+Parental Controls|Có liên kết tài khoản phụ huynh?|Nêu bước liên kết và quyền được cấp
+Parental Controls|Có giới hạn chi tiêu?|Nêu thao tác và chu kỳ áp dụng
+Parental Controls|Có giới hạn thời gian chơi?|Nêu thao tác và điều gì xảy ra khi hết giờ

@@ -1,0 +1,89 @@
+RB|EC02|1|3|under 13 kids’ accounts|Tài khoản dưới 13 tuổi có hạn mức riêng. Chưa thấy cách tạo.
+RB|EC03|1|3|filters are even stricter|Chỉ xác nhận bộ lọc nghiêm hơn cho nhóm dưới 13 tuổi.
+RB|EC05|2|3|parent PIN is required|Mã PIN bảo vệ thay đổi thiết lập chi tiêu và thông báo.
+RB|EC06|2|3|monthly spending restrictions|Giới hạn chi theo tháng cho tài khoản dưới 13 tuổi.
+RB|EC07|2|3|limit chat to a selected list|Có thể chọn danh sách liên hệ hoặc tắt trò chuyện.
+RB|EC11|2|3|using our Report Abuse system|Gửi vi phạm tới đội an toàn qua Report Abuse.
+RB|EC13|1|3|block players|Có chặn người chơi, chưa nêu thao tác.
+RB|EC14|1|3|mute or block|Có tắt tiếng, chưa nêu thao tác.
+RB|EC16|2|3|We filter all text chat|Có lọc văn bản và quy tắc chặt hơn cho trẻ dưới 13 tuổi.
+RB|EC18|1|1|Threats, Bullying, and Harassment|Nhóm hành vi bị cấm.
+RB|X01|1|3|limit chat to a selected list|Có giới hạn người liên hệ, chưa thấy trình tự thiết lập chi tiết.
+RB|X02|1|3|mute or block|Chưa rõ kênh bị tác động.
+RB|X03|1|3|block players|Chưa rõ kết quả sau chặn.
+RB|X04|1|3|using our Report Abuse system|Chưa có bước chọn lý do.
+RB|X10|2|3|We filter all text chat|Lọc văn bản và chặn nội dung không phù hợp.
+RB|X14|1|3|monthly spending restrictions|Có chu kỳ tháng nhưng chưa đủ các bước thiết lập.
+FN|EC11|1|9|report their island|Báo cáo người chơi hoặc đảo. Phạm vi quy tắc người sáng tạo.
+FN|EC13|1|9|block the person|Cho phép chặn người chơi.
+FN|X03|1|9|block the person|Thiếu quy trình và kết quả cụ thể.
+FN|X04|1|9|player reporting|Nhắc đến báo cáo trong Fortnite, chưa thấy các bước chọn lý do.
+PS|EC02|2|10|add your child's account|Thêm tài khoản của trẻ vào gia đình.
+PS|EC04|2|10|family manager, parents or guardians|Nêu quyền của người quản lý và người giám hộ.
+PS|X13|2|10|add your child's account|Tạo gia đình, thêm tài khoản trẻ và quản lý thiết lập.
+RB|EC15|2|3|human moderators|Người và máy duyệt tài nguyên trước khi công khai.
+RB|EC17|1|1|Terrorism and Violent Extremism|Nêu rõ không dung thứ khủng bố.
+RB|EC19|1|1|not permitted on Roblox|Nêu hành vi bị cấm trên Roblox.
+RB|EC20|2|1|suicide prevention hotline|Có đường dẫn đến đường dây hỗ trợ.
+RB|X11|2|3|human moderators|Kiểm duyệt tài nguyên trước khi hiển thị.
+MC|EC02|2|7|Child accounts are|Có ngưỡng tuổi tùy lãnh thổ.
+MC|EC04|2|7|Only parent accounts|Quyền chỉnh sửa thuộc tài khoản cha mẹ.
+MC|EC07|2|7|Others can communicate|Chọn mọi người, bạn bè hoặc chặn.
+MC|EC11|2|7|player reporting tool|Java 1.19.1 có công cụ báo cáo nội dung chat.
+MC|EC15|1|7|Minecraft moderators|Báo cáo chuyển đến kiểm duyệt viên.
+MC|EC17|1|5|terrorist or violent extremist|Liệt kê nội dung cực đoan bị cấm.
+MC|EC18|1|5|bullying|Nêu bắt nạt trong danh sách cấm.
+MC|EC19|1|5|suspend or permanently ban|Nêu hình phạt đình chỉ hoặc cấm vĩnh viễn.
+MC|X01|2|7|Others can communicate|Nêu nơi chỉnh và lựa chọn người liên hệ.
+MC|X04|2|7|player reporting tool|Có công cụ và thao tác chọn loại báo cáo.
+MC|X11|1|7|Minecraft moderators|Chưa nêu kết quả sau khi gửi.
+MC|X12|2|5|submit a case review|Có điều kiện và liên kết xét lại.
+MC|X13|2|7|Only parent accounts|Liên kết Microsoft để cha mẹ sửa thiết lập.
+FN|EC17|1|9|terrorist organizations|Cấm quảng bá tổ chức khủng bố trong đảo.
+FN|EC18|1|9|Bullying and Harassment|Quy tắc chống bắt nạt giữa người sáng tạo.
+FN|EC19|1|9|harassment, bullying|Danh sách cấm quấy rối và tiết lộ thông tin.
+PS|EC01|1|14|especially your birthday|Yêu cầu ngày sinh đúng.
+PS|EC03|2|10|preset with age-appropriate|Thiết lập sẵn theo tuổi trên PS5.
+PS|EC06|2|10|monthly spending limit is set|Hạn mức tháng mặc định bằng 0.
+PS|EC07|2|10|Sending text messages and voice chatting|Hạn chế nhắn tin, có ngoại lệ.
+PS|EC09|1|11|Restrict play time|Nêu giới hạn giờ chơi.
+PS|EC10|2|10|Sharing user-generated content created|Cấm chia sẻ nội dung khi bật hạn chế.
+PS|EC11|2|13|How to report a message|Có hướng dẫn thao tác trên PS5.
+PS|EC12|2|13|Voice Chat reporting is supported|Chỉ PS5, nêu phạm vi đoạn ghi.
+PS|EC13|2|12|How to block a player|Các bước chặn trực tiếp trên PS5.
+PS|EC15|2|11|human moderators|Người duyệt báo cáo vi phạm.
+PS|EC18|1|15|Do not bully|Cấm bắt nạt.
+PS|EC19|1|15|Do not threaten|Cấm đe dọa và gây hại.
+PS|EC20|2|11|mental health support|Nêu hỗ trợ qua tin nhắn.
+PS|EC21|2|15|Do not reveal personal information|Cảnh báo hậu quả tiết lộ thông tin.
+PS|X01|2|10|Sending text messages|Nêu tính năng bị tắt và ngoại lệ.
+PS|X03|2|12|How to block a player|Có thao tác và giới hạn tương tác.
+PS|X04|2|13|choose the reason for your report|Chọn lý do báo cáo.
+PS|X05|2|13|40-second clip|Đoạn 40 giây có phần đệm tự động.
+PS|X06|1|13|You receive notifications|Có thông báo theo giai đoạn.
+PS|X10|1|11|detection of profane language|Nêu phát hiện ngôn ngữ vi phạm.
+PS|X11|2|11|human moderators review|Đánh giá báo cáo và chọn xử lý.
+PS|X14|2|10|monthly spending limit is set|Thiết lập theo tháng với mặc định 0.
+PS|X15|1|11|Restrict play time|Chưa rõ hành vi khi hết giờ.
+XB|EC02|2|18|set up a child account|Có quy trình tạo tài khoản trẻ.
+XB|EC04|2|17|family group to access|Nhóm gia đình mở quyền quản lý.
+XB|EC06|2|17|Set up an allowance|Cấp tiền vào tài khoản trẻ để hạn chế mua.
+XB|EC07|1|17|Choose who can communicate|Có quyền chọn người liên hệ.
+XB|EC09|2|17|manage how long|Quản lý thời lượng Xbox và Windows.
+XB|EC11|1|17|report a player|Báo cáo người chơi và nội dung.
+XB|EC13|1|17|Blocking a person|Mô tả tác dụng chặn.
+XB|EC14|1|17|Muting a person|Mô tả phạm vi tắt tiếng.
+XB|EC15|2|16|human moderators|Người duyệt khiếu nại có thể đảo quyết định.
+XB|EC17|1|19|flag of a terrorist organisation|Ví dụ hình đại diện tổ chức khủng bố.
+XB|EC18|1|19|free from bullying|Nêu chuẩn cộng đồng không bắt nạt.
+XB|EC19|1|19|harass or stalk|Cấm theo dõi, quấy rối.
+XB|EC20|1|19|Mental Health Resources|Có liên kết tài nguyên hỗ trợ.
+XB|X01|1|17|Choose who can communicate|Thiếu các bước chọn người.
+XB|X02|1|17|Muting a person|Thiếu thao tác tắt tiếng.
+XB|X03|1|17|Blocking a person|Thiếu thao tác chặn.
+XB|X04|1|17|report a player|Chưa thấy bước chọn lý do.
+XB|X11|2|16|human moderators|Nhân viên xem xét và có thể khôi phục.
+XB|X12|2|16|Complaints must be submitted|Có điều kiện và thời hạn sáu tháng.
+XB|X13|2|18|Manage family members|Đường dẫn quản lý thành viên và quyền riêng tư.
+XB|X14|1|17|Set up an allowance|Chưa rõ chu kỳ hạn mức.
+XB|X15|1|17|manage how long|Chưa thấy hành vi khi hết giờ.

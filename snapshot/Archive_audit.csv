@@ -1,0 +1,20 @@
+﻿ID,Status,Lag days,Words,Matches supplied digest,Note
+SRC001,TEXT_PENDING,10,3889,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC002,EXCLUDED_AFTER_TARGET,-90,,,Lưu sau mốc 90 ngày. Loại khỏi phân tích.
+SRC003,TEXT_PENDING,10,1507,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC004,TEXT_PENDING,0,2857,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC005,TEXT_PENDING,8,473,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC006,TEXT_PENDING,0,4435,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC007,TEXT_PENDING,10,810,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC008,REVIEW_CONTENT,6,1,True,HTML động. EulaStore có 5 mục lựa chọn. Mẫu trang blank. Không đủ nội dung điều khoản.
+SRC009,TEXT_PENDING,39,3980,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC010,TEXT_PENDING,8,2127,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC011,TEXT_PENDING,19,680,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC012,TEXT_PENDING,9,522,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC013,TEXT_PENDING,9,889,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC014,TEXT_PENDING,99,1213,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC015,TEXT_PENDING,8,751,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC016,TEXT_PENDING,122,970,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC017,TEXT_PENDING,7,1360,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC018,TEXT_PENDING,62,682,True,Đối chiếu được mã băm. Chưa xác minh thủ công.
+SRC019,TEXT_PENDING,7,4033,True,Đối chiếu được mã băm. Chưa xác minh thủ công.

@@ -1,0 +1,211 @@
+﻿evaluation_id,period,platform_id,platform_name,theme_id,theme_name,criterion_id,criterion_name,assigned_score,source_id,evidence_file,evidence_locator,evidence_quote,coding_reason,coder_id,review_status,evaluation_status
+HISTORICAL_RB_EC01,historical,RB,Roblox,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC01,historical,MC,Minecraft,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC01,historical,FN,Fortnite,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC01,historical,PS,PlayStation,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC01,historical,XB,Xbox,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC02,historical,RB,Roblox,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC02,historical,MC,Minecraft,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC02,historical,FN,Fortnite,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC02,historical,PS,PlayStation,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC02,historical,XB,Xbox,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC03,historical,RB,Roblox,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC03,historical,MC,Minecraft,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC03,historical,FN,Fortnite,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC03,historical,PS,PlayStation,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC03,historical,XB,Xbox,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC04,historical,RB,Roblox,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC04,historical,MC,Minecraft,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC04,historical,FN,Fortnite,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC04,historical,PS,PlayStation,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC04,historical,XB,Xbox,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC05,historical,RB,Roblox,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC05,historical,MC,Minecraft,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC05,historical,FN,Fortnite,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC05,historical,PS,PlayStation,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC05,historical,XB,Xbox,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC06,historical,RB,Roblox,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC06,historical,MC,Minecraft,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC06,historical,FN,Fortnite,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC06,historical,PS,PlayStation,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC06,historical,XB,Xbox,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC07,historical,RB,Roblox,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC07,historical,MC,Minecraft,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC07,historical,FN,Fortnite,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC07,historical,PS,PlayStation,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC07,historical,XB,Xbox,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC08,historical,RB,Roblox,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC08,historical,MC,Minecraft,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC08,historical,FN,Fortnite,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC08,historical,PS,PlayStation,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC08,historical,XB,Xbox,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC09,historical,RB,Roblox,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC09,historical,MC,Minecraft,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC09,historical,FN,Fortnite,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC09,historical,PS,PlayStation,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC09,historical,XB,Xbox,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC10,historical,RB,Roblox,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC10,historical,MC,Minecraft,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC10,historical,FN,Fortnite,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC10,historical,PS,PlayStation,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC10,historical,XB,Xbox,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC11,historical,RB,Roblox,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC11,historical,MC,Minecraft,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC11,historical,FN,Fortnite,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC11,historical,PS,PlayStation,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC11,historical,XB,Xbox,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC12,historical,RB,Roblox,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC12,historical,MC,Minecraft,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC12,historical,FN,Fortnite,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC12,historical,PS,PlayStation,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC12,historical,XB,Xbox,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC13,historical,RB,Roblox,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC13,historical,MC,Minecraft,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC13,historical,FN,Fortnite,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC13,historical,PS,PlayStation,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC13,historical,XB,Xbox,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC14,historical,RB,Roblox,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC14,historical,MC,Minecraft,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC14,historical,FN,Fortnite,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC14,historical,PS,PlayStation,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC14,historical,XB,Xbox,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC15,historical,RB,Roblox,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC15,historical,MC,Minecraft,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC15,historical,FN,Fortnite,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC15,historical,PS,PlayStation,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC15,historical,XB,Xbox,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC16,historical,RB,Roblox,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC16,historical,MC,Minecraft,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC16,historical,FN,Fortnite,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC16,historical,PS,PlayStation,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC16,historical,XB,Xbox,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC17,historical,RB,Roblox,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC17,historical,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC17,historical,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC17,historical,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC17,historical,XB,Xbox,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC18,historical,RB,Roblox,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC18,historical,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC18,historical,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC18,historical,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC18,historical,XB,Xbox,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC19,historical,RB,Roblox,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC19,historical,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC19,historical,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC19,historical,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC19,historical,XB,Xbox,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC20,historical,RB,Roblox,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC20,historical,MC,Minecraft,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC20,historical,FN,Fortnite,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC20,historical,PS,PlayStation,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC20,historical,XB,Xbox,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_RB_EC21,historical,RB,Roblox,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_MC_EC21,historical,MC,Minecraft,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_FN_EC21,historical,FN,Fortnite,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_PS_EC21,historical,PS,PlayStation,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+HISTORICAL_XB_EC21,historical,XB,Xbox,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC01,current,RB,Roblox,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC01,current,MC,Minecraft,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC01,current,FN,Fortnite,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC01,current,PS,PlayStation,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC01,current,XB,Xbox,T01,Age restrictions and measures,EC01,Age registration,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC02,current,RB,Roblox,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC02,current,MC,Minecraft,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC02,current,FN,Fortnite,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC02,current,PS,PlayStation,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC02,current,XB,Xbox,T01,Age restrictions and measures,EC02,Child accounts,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC03,current,RB,Roblox,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC03,current,MC,Minecraft,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC03,current,FN,Fortnite,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC03,current,PS,PlayStation,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC03,current,XB,Xbox,T01,Age restrictions and measures,EC03,Default age restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC04,current,RB,Roblox,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC04,current,MC,Minecraft,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC04,current,FN,Fortnite,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC04,current,PS,PlayStation,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC04,current,XB,Xbox,T02,Parental settings,EC04,Parental account,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC05,current,RB,Roblox,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC05,current,MC,Minecraft,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC05,current,FN,Fortnite,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC05,current,PS,PlayStation,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC05,current,XB,Xbox,T02,Parental settings,EC05,Parental PIN for settings,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC06,current,RB,Roblox,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC06,current,MC,Minecraft,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC06,current,FN,Fortnite,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC06,current,PS,PlayStation,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC06,current,XB,Xbox,T02,Parental settings,EC06,Money limit by parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC07,current,RB,Roblox,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC07,current,MC,Minecraft,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC07,current,FN,Fortnite,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC07,current,PS,PlayStation,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC07,current,XB,Xbox,T02,Parental settings,EC07,Parental messaging restrictions,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC08,current,RB,Roblox,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC08,current,MC,Minecraft,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC08,current,FN,Fortnite,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC08,current,PS,PlayStation,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC08,current,XB,Xbox,T02,Parental settings,EC08,Content recommendations settings for parents,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC09,current,RB,Roblox,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC09,current,MC,Minecraft,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC09,current,FN,Fortnite,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC09,current,PS,PlayStation,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC09,current,XB,Xbox,T02,Parental settings,EC09,Screen time limits,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC10,current,RB,Roblox,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC10,current,MC,Minecraft,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC10,current,FN,Fortnite,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC10,current,PS,PlayStation,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC10,current,XB,Xbox,T02,Parental settings,EC10,Sharing user-generated content,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC11,current,RB,Roblox,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC11,current,MC,Minecraft,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC11,current,FN,Fortnite,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC11,current,PS,PlayStation,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC11,current,XB,Xbox,T03,User empowerment features,EC11,Reporting tools,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC12,current,RB,Roblox,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC12,current,MC,Minecraft,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC12,current,FN,Fortnite,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC12,current,PS,PlayStation,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC12,current,XB,Xbox,T03,User empowerment features,EC12,Voice reporting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC13,current,RB,Roblox,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC13,current,MC,Minecraft,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC13,current,FN,Fortnite,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC13,current,PS,PlayStation,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC13,current,XB,Xbox,T03,User empowerment features,EC13,Blocking,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC14,current,RB,Roblox,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC14,current,MC,Minecraft,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC14,current,FN,Fortnite,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC14,current,PS,PlayStation,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC14,current,XB,Xbox,T03,User empowerment features,EC14,Muting,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC15,current,RB,Roblox,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC15,current,MC,Minecraft,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC15,current,FN,Fortnite,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC15,current,PS,PlayStation,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC15,current,XB,Xbox,T04,Moderation,EC15,Moderators,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC16,current,RB,Roblox,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC16,current,MC,Minecraft,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC16,current,FN,Fortnite,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC16,current,PS,PlayStation,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC16,current,XB,Xbox,T04,Moderation,EC16,Chat filters,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC17,current,RB,Roblox,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC17,current,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC17,current,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC17,current,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC17,current,XB,Xbox,T05,Prohibition and zero tolerance policy,EC17,Terrorism,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC18,current,RB,Roblox,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC18,current,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC18,current,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC18,current,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC18,current,XB,Xbox,T05,Prohibition and zero tolerance policy,EC18,Bullying,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC19,current,RB,Roblox,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC19,current,MC,Minecraft,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC19,current,FN,Fortnite,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC19,current,PS,PlayStation,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC19,current,XB,Xbox,T05,Prohibition and zero tolerance policy,EC19,Inappropriate behaviour,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC20,current,RB,Roblox,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC20,current,MC,Minecraft,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC20,current,FN,Fortnite,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC20,current,PS,PlayStation,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC20,current,XB,Xbox,T06,User information and support,EC20,Mental health resources,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_RB_EC21,current,RB,Roblox,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_MC_EC21,current,MC,Minecraft,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_FN_EC21,current,FN,Fortnite,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_PS_EC21,current,PS,PlayStation,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED
+CURRENT_XB_EC21,current,XB,Xbox,T06,User information and support,EC21,Advice on sharing personal information,,,,,,,,PENDING,NOT_EVALUATED

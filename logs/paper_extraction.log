@@ -1,0 +1,52 @@
+=================================================================
+DT160 - ORIGINAL PAPER EXTRACTION
+=================================================================
+[PASS] PDF found: original_paper.pdf
+FILE SIZE: 1,316,639 bytes
+SHA256: 1f4f65ae18d2c864a5886b6a0909272a56500ca0ff7b16dc05d2d42a65f9abcd
+TOTAL PAGES: 22
+
+=================================================================
+EXTRACTING PDF PAGES
+=================================================================
+[SUCCESS] PAGE 01 | WORDS: 808 | CHARACTERS: 5,638
+[SUCCESS] PAGE 02 | WORDS: 1,113 | CHARACTERS: 7,345
+[SUCCESS] PAGE 03 | WORDS: 1,196 | CHARACTERS: 7,784
+[SUCCESS] PAGE 04 | WORDS: 1,153 | CHARACTERS: 7,614
+[SUCCESS] PAGE 05 | WORDS: 1,082 | CHARACTERS: 7,196
+[SUCCESS] PAGE 06 | WORDS: 971 | CHARACTERS: 6,323
+[SUCCESS] PAGE 07 | WORDS: 840 | CHARACTERS: 5,634
+[SUCCESS] PAGE 08 | WORDS: 569 | CHARACTERS: 3,656
+[SUCCESS] PAGE 09 | WORDS: 870 | CHARACTERS: 5,630
+[SUCCESS] PAGE 10 | WORDS: 962 | CHARACTERS: 6,345
+[SUCCESS] PAGE 11 | WORDS: 832 | CHARACTERS: 5,667
+[SUCCESS] PAGE 12 | WORDS: 974 | CHARACTERS: 6,602
+[SUCCESS] PAGE 13 | WORDS: 1,122 | CHARACTERS: 7,337
+[SUCCESS] PAGE 14 | WORDS: 1,142 | CHARACTERS: 7,394
+[SUCCESS] PAGE 15 | WORDS: 1,160 | CHARACTERS: 7,600
+[SUCCESS] PAGE 16 | WORDS: 783 | CHARACTERS: 5,983
+[SUCCESS] PAGE 17 | WORDS: 820 | CHARACTERS: 6,327
+[SUCCESS] PAGE 18 | WORDS: 816 | CHARACTERS: 6,386
+[SUCCESS] PAGE 19 | WORDS: 873 | CHARACTERS: 6,532
+[SUCCESS] PAGE 20 | WORDS: 853 | CHARACTERS: 6,473
+[SUCCESS] PAGE 21 | WORDS: 730 | CHARACTERS: 6,061
+[SUCCESS] PAGE 22 | WORDS: 226 | CHARACTERS: 1,823
+
+=================================================================
+OUTPUT FILES
+=================================================================
+[SAVED] docs\research\original_paper_text.txt
+[SAVED] docs\research\original_paper_pages.json
+[SAVED] docs\research\paper_metadata.json
+[SAVED] docs\research\paper_pages
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+TOTAL PAGES: 22
+EXTRACTED PAGES: 22
+EMPTY PAGES: 0
+TOTAL WORDS: 19,895
+TOTAL CHARACTERS: 137,350
+EXTRACTION STATUS: SUCCESS
+READY FOR STEP 2.2

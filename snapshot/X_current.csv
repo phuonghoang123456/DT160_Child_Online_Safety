@@ -1,0 +1,76 @@
+﻿Platform,Code,Group,Question,Relation,AI level,Source,Location,Anchor,Scope,Next check,Origin
+RB,X01,Chat,Ai được gửi tin nhắn?,DIRECT,2,SRC002,page 13,who your child can chat,Chọn đối tượng trò chuyện trong phần Communication.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X02,Chat,Có tắt tiếng người khác được không?,DIRECT,2,SRC002,page 25,You can mute,Chọn biểu tượng loa trong trải nghiệm có thoại.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X03,Chat,Có chặn người liên hệ được không?,DIRECT,2,SRC002,page 21,Blocking in-experience,"Mở menu, chọn người chơi, xác nhận chặn và xem cách bỏ chặn ở trang 22.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X04,Reporting,Có báo cáo hành vi trong trò chơi?,DIRECT,1,SRC002,page 24,Reporting in-experience,"Có biểu mẫu, cần tìm bước chọn lý do bắt buộc.",Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do,AI_PROVISIONAL
+RB,X05,Reporting,Có báo cáo thoại?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách gửi và phạm vi đoạn thoại,AI_PROVISIONAL
+RB,X06,Reporting,Người gửi có theo dõi xử lý?,UNLOCATED,,,,,,Rà soát thêm. Nêu kênh phản hồi và cách tra cứu,AI_PROVISIONAL
+RB,X07,Privacy,Ai xem hồ sơ trẻ theo mặc định?,UNLOCATED,,,,,,Rà soát thêm. Nêu đối tượng xem và nhóm tuổi,AI_PROVISIONAL
+RB,X08,Privacy,Có giới hạn tìm kiếm tài khoản?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách tắt và phạm vi tìm kiếm,AI_PROVISIONAL
+RB,X09,Privacy,Có quyền xóa dữ liệu?,UNLOCATED,,,,,,Rà soát thêm. Nêu người có quyền và đường dẫn yêu cầu,AI_PROVISIONAL
+RB,X10,Moderation,Có bộ lọc ngôn ngữ?,DIRECT,2,SRC003,line 24,Filtered chat remains,Liệt kê nội dung bị chặn và quy tắc nghiêm hơn cho trẻ dưới 13.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X11,Moderation,Có người xem xét vi phạm?,DIRECT,2,SRC003,line 20,human moderators,Kết hợp kiểm duyệt viên và máy để xét tài nguyên trước khi đăng.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X12,Moderation,Có khiếu nại quyết định?,DIRECT,1,SRC002,page 27,Appeal:,"Có mô tả quyền xem xét lại, thiếu kênh cụ thể ở mục từ này.",Làm rõ trong tài liệu. Nêu kênh và điều kiện tiếp nhận,AI_PROVISIONAL
+RB,X13,Parental Controls,Có liên kết tài khoản phụ huynh?,DIRECT,2,SRC002,page 4,Add parent,"Liên kết qua Add parent tại trang 4, quyền quản lý tại trang 10.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X14,Parental Controls,Có giới hạn chi tiêu?,DIRECT,2,SRC002,page 16,monthly spending limit,"Đặt trần chi tiêu, đặt lại mỗi tháng.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+RB,X15,Parental Controls,Có giới hạn thời gian chơi?,DIRECT,2,SRC002,page 17,restrict the amount of time,Giới hạn hằng ngày và ngừng chơi khi hết giờ.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,X01,Chat,Ai được gửi tin nhắn?,DIRECT,2,SRC007,line 16,Others can communicate,"Cài đặt Microsoft cho mọi người, bạn bè hoặc chặn.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,X02,Chat,Có tắt tiếng người khác được không?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và phạm vi kênh bị tắt,AI_PROVISIONAL
+MC,X03,Chat,Có chặn người liên hệ được không?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và kết quả sau chặn,AI_PROVISIONAL
+MC,X04,Reporting,Có báo cáo hành vi trong trò chơi?,DIRECT,2,SRC007,line 19,player reporting tool,"Trong Java Edition, mở Player Reporting và chọn loại báo cáo.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,X05,Reporting,Có báo cáo thoại?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách gửi và phạm vi đoạn thoại,AI_PROVISIONAL
+MC,X06,Reporting,Người gửi có theo dõi xử lý?,UNLOCATED,,,,,,Rà soát thêm. Nêu kênh phản hồi và cách tra cứu,AI_PROVISIONAL
+MC,X07,Privacy,Ai xem hồ sơ trẻ theo mặc định?,UNLOCATED,,,,,,Rà soát thêm. Nêu đối tượng xem và nhóm tuổi,AI_PROVISIONAL
+MC,X08,Privacy,Có giới hạn tìm kiếm tài khoản?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách tắt và phạm vi tìm kiếm,AI_PROVISIONAL
+MC,X09,Privacy,Có quyền xóa dữ liệu?,UNLOCATED,,,,,,Rà soát thêm. Nêu người có quyền và đường dẫn yêu cầu,AI_PROVISIONAL
+MC,X10,Moderation,Có bộ lọc ngôn ngữ?,UNLOCATED,,,,,,Rà soát thêm. Nêu loại nội dung và cách hệ thống xử lý,AI_PROVISIONAL
+MC,X11,Moderation,Có người xem xét vi phạm?,DIRECT,1,SRC007,line 19,Minecraft moderators,"Báo cáo được gửi cho đội ngũ, chưa rõ kết quả phản hồi.",Làm rõ trong tài liệu. Nêu điều kiện chuyển cho người và kết quả,AI_PROVISIONAL
+MC,X12,Moderation,Có khiếu nại quyết định?,DIRECT,2,SRC005,line 22,submit a case review,Có điều kiện về thời hạn xử lý và liên kết gửi yêu cầu xem lại.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,X13,Parental Controls,Có liên kết tài khoản phụ huynh?,DIRECT,2,SRC007,line 12,Only parent accounts,Liên kết với người lớn và quyền sửa thiết lập qua Microsoft.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+MC,X14,Parental Controls,Có giới hạn chi tiêu?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và chu kỳ áp dụng,AI_PROVISIONAL
+MC,X15,Parental Controls,Có giới hạn thời gian chơi?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và điều gì xảy ra khi hết giờ,AI_PROVISIONAL
+FN,X01,Chat,Ai được gửi tin nhắn?,UNLOCATED,,,,,,Rà soát thêm. Nêu nhóm được phép và cách giới hạn người gửi,AI_PROVISIONAL
+FN,X02,Chat,Có tắt tiếng người khác được không?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và phạm vi kênh bị tắt,AI_PROVISIONAL
+FN,X03,Chat,Có chặn người liên hệ được không?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và kết quả sau chặn,AI_PROVISIONAL
+FN,X04,Reporting,Có báo cáo hành vi trong trò chơi?,DIRECT,1,SRC008,page 12,in-game reporting,Epic nêu kênh trong trò chơi. Chưa rõ bước chọn lý do.,Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do,AI_PROVISIONAL
+FN,X05,Reporting,Có báo cáo thoại?,DIRECT,1,SRC008,page 12,voice chat audio data,Nêu thu âm khi bật báo cáo. Thiếu quy trình gửi đầy đủ trong đoạn.,Làm rõ trong tài liệu. Nêu cách gửi và phạm vi đoạn thoại,AI_PROVISIONAL
+FN,X06,Reporting,Người gửi có theo dõi xử lý?,UNLOCATED,,,,,,Rà soát thêm. Nêu kênh phản hồi và cách tra cứu,AI_PROVISIONAL
+FN,X07,Privacy,Ai xem hồ sơ trẻ theo mặc định?,UNLOCATED,,,,,,Rà soát thêm. Nêu đối tượng xem và nhóm tuổi,AI_PROVISIONAL
+FN,X08,Privacy,Có giới hạn tìm kiếm tài khoản?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách tắt và phạm vi tìm kiếm,AI_PROVISIONAL
+FN,X09,Privacy,Có quyền xóa dữ liệu?,UNLOCATED,,,,,,Rà soát thêm. Nêu người có quyền và đường dẫn yêu cầu,AI_PROVISIONAL
+FN,X10,Moderation,Có bộ lọc ngôn ngữ?,UNLOCATED,,,,,,Rà soát thêm. Nêu loại nội dung và cách hệ thống xử lý,AI_PROVISIONAL
+FN,X11,Moderation,Có người xem xét vi phạm?,DIRECT,1,SRC008,page 12,human review,"Xét hội thoại có yếu tố con người, chưa rõ điều kiện chuyển tuyến.",Làm rõ trong tài liệu. Nêu điều kiện chuyển cho người và kết quả,AI_PROVISIONAL
+FN,X12,Moderation,Có khiếu nại quyết định?,DIRECT,1,SRC008,page 12,submit an appeal here,"Có liên kết, cần xác định điều kiện riêng cho Fortnite.",Làm rõ trong tài liệu. Nêu kênh và điều kiện tiếp nhận,AI_PROVISIONAL
+FN,X13,Parental Controls,Có liên kết tài khoản phụ huynh?,UNLOCATED,,,,,,Rà soát thêm. Nêu bước liên kết và quyền được cấp,AI_PROVISIONAL
+FN,X14,Parental Controls,Có giới hạn chi tiêu?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và chu kỳ áp dụng,AI_PROVISIONAL
+FN,X15,Parental Controls,Có giới hạn thời gian chơi?,UNLOCATED,,,,,,Rà soát thêm. Nêu thao tác và điều gì xảy ra khi hết giờ,AI_PROVISIONAL
+PS,X01,Chat,Ai được gửi tin nhắn?,DIRECT,2,SRC010,line 57,Sending text messages,"Restriction giới hạn người chơi khác, có ngoại lệ tin nhắn soạn sẵn.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X02,Chat,Có tắt tiếng người khác được không?,DIRECT,1,SRC014,line 49,blocking or muting,Nêu tắt tiếng nhưng thiếu thao tác cho từng kênh.,Làm rõ trong tài liệu. Nêu thao tác và phạm vi kênh bị tắt,AI_PROVISIONAL
+PS,X03,Chat,Có chặn người liên hệ được không?,DIRECT,2,SRC012,line 18,How to block a player,Hướng dẫn chặn và mô tả ảnh hưởng tới tương tác.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X04,Reporting,Có báo cáo hành vi trong trò chơi?,DIRECT,2,SRC013,line 23,choose the reason for your report,Game Base có lựa chọn Report và lý do trên PS5.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X05,Reporting,Có báo cáo thoại?,DIRECT,2,SRC013,line 63,40-second clip,"Có cách chọn và gửi đoạn thoại trên PS5, gồm cả khoảng đệm.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X06,Reporting,Người gửi có theo dõi xử lý?,DIRECT,1,SRC013,line 86,You receive notifications,"Có thông báo qua các giai đoạn, chưa rõ cách tự tra cứu.",Làm rõ trong tài liệu. Nêu kênh phản hồi và cách tra cứu,AI_PROVISIONAL
+PS,X07,Privacy,Ai xem hồ sơ trẻ theo mặc định?,UNLOCATED,,,,,,Rà soát thêm. Nêu đối tượng xem và nhóm tuổi,AI_PROVISIONAL
+PS,X08,Privacy,Có giới hạn tìm kiếm tài khoản?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách tắt và phạm vi tìm kiếm,AI_PROVISIONAL
+PS,X09,Privacy,Có quyền xóa dữ liệu?,UNLOCATED,,,,,,Rà soát thêm. Nêu người có quyền và đường dẫn yêu cầu,AI_PROVISIONAL
+PS,X10,Moderation,Có bộ lọc ngôn ngữ?,DIRECT,1,SRC011,line 32,detection of profane language,"Phát hiện tự động, chưa xác minh lọc thời gian thực.",Làm rõ trong tài liệu. Nêu loại nội dung và cách hệ thống xử lý,AI_PROVISIONAL
+PS,X11,Moderation,Có người xem xét vi phạm?,DIRECT,2,SRC011,line 30,human moderators review,Nhân viên xem xét báo cáo và chọn biện pháp với tài khoản.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X12,Moderation,Có khiếu nại quyết định?,UNLOCATED,,,,,,Rà soát thêm. Nêu kênh và điều kiện tiếp nhận,AI_PROVISIONAL
+PS,X13,Parental Controls,Có liên kết tài khoản phụ huynh?,DIRECT,1,SRC014,line 16,Family Manager account,"Có quản lý gia đình, thiếu quy trình liên kết cụ thể trong đoạn.",Làm rõ trong tài liệu. Nêu bước liên kết và quyền được cấp,AI_PROVISIONAL
+PS,X14,Parental Controls,Có giới hạn chi tiêu?,DIRECT,2,SRC010,line 99,monthly spending limit is set,"Cách đặt theo tháng, giá trị mặc định bằng 0.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+PS,X15,Parental Controls,Có giới hạn thời gian chơi?,DIRECT,1,SRC011,line 50,Restrict play time,"Có công cụ, cần kiểm tra hành vi khi hết giờ.",Làm rõ trong tài liệu. Nêu thao tác và điều gì xảy ra khi hết giờ,AI_PROVISIONAL
+XB,X01,Chat,Ai được gửi tin nhắn?,DIRECT,1,SRC017,line 68,Choose who can communicate,"Có lựa chọn người giao tiếp, chưa liệt kê thao tác và nhóm.",Làm rõ trong tài liệu. Nêu nhóm được phép và cách giới hạn người gửi,AI_PROVISIONAL
+XB,X02,Chat,Có tắt tiếng người khác được không?,DIRECT,1,SRC017,line 79,Muting a person,"Nêu tác dụng trong game và phiên chat, thiếu các bước.",Làm rõ trong tài liệu. Nêu thao tác và phạm vi kênh bị tắt,AI_PROVISIONAL
+XB,X03,Chat,Có chặn người liên hệ được không?,DIRECT,1,SRC017,line 79,Blocking a person,"Có hệ quả của chặn, chưa nêu thao tác đầy đủ.",Làm rõ trong tài liệu. Nêu thao tác và kết quả sau chặn,AI_PROVISIONAL
+XB,X04,Reporting,Có báo cáo hành vi trong trò chơi?,DIRECT,1,SRC017,line 81,report a player,"Có kênh khiếu nại, chưa rõ cách chọn lý do trong game.",Làm rõ trong tài liệu. Nêu nơi gửi và bước chọn lý do,AI_PROVISIONAL
+XB,X05,Reporting,Có báo cáo thoại?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách gửi và phạm vi đoạn thoại,AI_PROVISIONAL
+XB,X06,Reporting,Người gửi có theo dõi xử lý?,UNLOCATED,,,,,,Rà soát thêm. Nêu kênh phản hồi và cách tra cứu,AI_PROVISIONAL
+XB,X07,Privacy,Ai xem hồ sơ trẻ theo mặc định?,UNLOCATED,,,,,,Rà soát thêm. Nêu đối tượng xem và nhóm tuổi,AI_PROVISIONAL
+XB,X08,Privacy,Có giới hạn tìm kiếm tài khoản?,UNLOCATED,,,,,,Rà soát thêm. Nêu cách tắt và phạm vi tìm kiếm,AI_PROVISIONAL
+XB,X09,Privacy,Có quyền xóa dữ liệu?,UNLOCATED,,,,,,Rà soát thêm. Nêu người có quyền và đường dẫn yêu cầu,AI_PROVISIONAL
+XB,X10,Moderation,Có bộ lọc ngôn ngữ?,UNLOCATED,,,,,,Rà soát thêm. Nêu loại nội dung và cách hệ thống xử lý,AI_PROVISIONAL
+XB,X11,Moderation,Có người xem xét vi phạm?,DIRECT,2,SRC016,line 33,human moderators,Kiểm duyệt viên xem khiếu nại đủ điều kiện và có thể khôi phục tài khoản.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,X12,Moderation,Có khiếu nại quyết định?,DIRECT,2,SRC016,line 32,Complaints must be submitted,"Thời hạn, trường hợp loại trừ và đường dẫn yêu cầu xét lại.",Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,X13,Parental Controls,Có liên kết tài khoản phụ huynh?,DIRECT,2,SRC018,line 11,Manage family members,Có đường dẫn thiết lập nhóm gia đình và quản lý quyền riêng tư.,Kiểm tra lại phạm vi áp dụng trước khi kết luận.,AI_PROVISIONAL
+XB,X14,Parental Controls,Có giới hạn chi tiêu?,DIRECT,1,SRC017,line 33,Set up an allowance,"Cấp tiền cho tài khoản, chưa xác định chu kỳ.",Làm rõ trong tài liệu. Nêu thao tác và chu kỳ áp dụng,AI_PROVISIONAL
+XB,X15,Parental Controls,Có giới hạn thời gian chơi?,DIRECT,1,SRC017,line 18,manage how long,"Có thời lượng và phạm vi thiết bị, thiếu hành vi lúc hết giờ.",Làm rõ trong tài liệu. Nêu thao tác và điều gì xảy ra khi hết giờ,AI_PROVISIONAL

@@ -1,0 +1,25 @@
+{
+    "project_id": "DT160",
+    "step": "2.7.3",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "paper_sha256": "1f4f65ae18d2c864a5886b6a0909272a56500ca0ff7b16dc05d2d42a65f9abcd",
+    "tables_located": 6,
+    "expected_criteria": 21,
+    "expected_cells": 105,
+    "verified_scores": 0,
+    "total_checks": 8,
+    "passed": 8,
+    "failed": 0,
+    "checks": {
+        "Six tables located": true,
+        "Expected table numbers": true,
+        "Expected criteria count": true,
+        "Expected cell count": true,
+        "All image files exist": true,
+        "All text files exist": true,
+        "All layout files exist": true,
+        "Image integrity": true
+    },
+    "status": "SUCCESS",
+    "visual_verification": "PENDING"
+}

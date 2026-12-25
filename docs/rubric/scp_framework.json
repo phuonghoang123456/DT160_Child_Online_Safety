@@ -1,0 +1,310 @@
+{
+    "project_id": "DT160",
+    "framework_name": "Situational Crime Prevention",
+    "framework_version": "1.0.0",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "theoretical_source": "Cornish and Clarke (2003)",
+    "paper_reference": 83,
+    "group_count": 5,
+    "technique_count": 25,
+    "groups": [
+        {
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "group_name_vi": "Tang muc do kho",
+            "description": "Make harmful or criminal behaviour more difficult to perform."
+        },
+        {
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "group_name_vi": "Tang nguy co bi phat hien",
+            "description": "Increase the likelihood of detection and accountability."
+        },
+        {
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "group_name_vi": "Giam loi ich",
+            "description": "Reduce the benefits associated with harmful behaviour."
+        },
+        {
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "group_name_vi": "Giam yeu to kich dong",
+            "description": "Reduce conditions that encourage conflict or harmful behaviour."
+        },
+        {
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "group_name_vi": "Loai bo ly do bien minh",
+            "description": "Clarify acceptable behaviour and support compliance."
+        }
+    ],
+    "techniques": [
+        {
+            "technique_id": "SCP01",
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "technique_name": "Target harden",
+            "technique_name_vi": "Tang cuong bao ve muc tieu",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP02",
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "technique_name": "Control access to facilities",
+            "technique_name_vi": "Kiem soat quyen truy cap",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP03",
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "technique_name": "Screen exits",
+            "technique_name_vi": "Kiem soat loi ra",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP04",
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "technique_name": "Deflect offenders",
+            "technique_name_vi": "Chuyen huong doi tuong vi pham",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP05",
+            "group_id": "G01",
+            "group_name": "Increase the effort",
+            "technique_name": "Control tools/weapons",
+            "technique_name_vi": "Kiem soat cong cu gay hai",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP06",
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "technique_name": "Extend guardianship",
+            "technique_name_vi": "Mo rong su giam ho",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP07",
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "technique_name": "Assist natural surveillance",
+            "technique_name_vi": "Ho tro giam sat tu nhien",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP08",
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "technique_name": "Reduce anonymity",
+            "technique_name_vi": "Giam tinh an danh",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP09",
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "technique_name": "Utilize place managers",
+            "technique_name_vi": "Su dung nguoi quan ly moi truong",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP10",
+            "group_id": "G02",
+            "group_name": "Increase the risks",
+            "technique_name": "Strengthen formal surveillance",
+            "technique_name_vi": "Tang cuong giam sat chinh thuc",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP11",
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "technique_name": "Conceal targets",
+            "technique_name_vi": "Che giau muc tieu",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP12",
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "technique_name": "Remove targets",
+            "technique_name_vi": "Loai bo muc tieu khoi nguy hiem",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP13",
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "technique_name": "Identify property",
+            "technique_name_vi": "Nhan dien tai san",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP14",
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "technique_name": "Disrupt markets",
+            "technique_name_vi": "Gian doan thi truong bat hop phap",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP15",
+            "group_id": "G03",
+            "group_name": "Reduce the rewards",
+            "technique_name": "Deny benefits",
+            "technique_name_vi": "Loai bo loi ich cua hanh vi vi pham",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP16",
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "technique_name": "Reduce frustrations and stress",
+            "technique_name_vi": "Giam that vong va cang thang",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP17",
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "technique_name": "Avoid disputes",
+            "technique_name_vi": "Tranh tranh chap",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP18",
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "technique_name": "Reduce emotional arousal",
+            "technique_name_vi": "Giam kich dong cam xuc",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP19",
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "technique_name": "Neutralize peer pressure",
+            "technique_name_vi": "Han che ap luc dong trang lua",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP20",
+            "group_id": "G04",
+            "group_name": "Reduce provocations",
+            "technique_name": "Discourage imitation",
+            "technique_name_vi": "Han che hanh vi bat chuoc",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP21",
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "technique_name": "Set rules",
+            "technique_name_vi": "Thiet lap quy tac",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP22",
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "technique_name": "Post instructions",
+            "technique_name_vi": "Cong bo huong dan",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP23",
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "technique_name": "Alert conscience",
+            "technique_name_vi": "Nang cao y thuc",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP24",
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "technique_name": "Assist compliance",
+            "technique_name_vi": "Ho tro tuan thu",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        },
+        {
+            "technique_id": "SCP25",
+            "group_id": "G05",
+            "group_name": "Remove excuses",
+            "technique_name": "Control drugs and alcohol",
+            "technique_name_vi": "Kiem soat chat kich thich va do uong co con",
+            "theoretical_source": "Cornish and Clarke (2003)",
+            "paper_reference": 83,
+            "paper_doi": "10.1093/cybsec/tyag016"
+        }
+    ],
+    "mapping_rules": {
+        "mapping_type": "MANY_TO_MANY",
+        "multiple_techniques_allowed": true,
+        "human_review_required": true,
+        "evidence_required": true,
+        "automatic_assignment": false,
+        "missing_mapping": null
+    },
+    "notes": [
+        "SCP taxonomy is a theoretical framework.",
+        "Identifiers are assigned by DT160.",
+        "Vietnamese labels are project translations.",
+        "Mappings require documentary evidence.",
+        "Not all techniques must be applicable.",
+        "No empirical mapping is assigned here."
+    ]
+}

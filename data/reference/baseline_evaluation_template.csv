@@ -1,0 +1,106 @@
+﻿evaluation_id,platform_id,platform_name,theme_id,criterion_id,criterion_name,reference_table,score,source_id,evidence_text,evidence_location,coding_rationale,coder_id,status
+RB_EC01,RB,Roblox,T01,EC01,Age registration,3,,,,,,,NOT_EVALUATED
+RB_EC02,RB,Roblox,T01,EC02,Child accounts,3,,,,,,,NOT_EVALUATED
+RB_EC03,RB,Roblox,T01,EC03,Default age restrictions,3,,,,,,,NOT_EVALUATED
+RB_EC04,RB,Roblox,T02,EC04,Parental account,4,,,,,,,NOT_EVALUATED
+RB_EC05,RB,Roblox,T02,EC05,Parental PIN for settings,4,,,,,,,NOT_EVALUATED
+RB_EC06,RB,Roblox,T02,EC06,Money limit by parents,4,,,,,,,NOT_EVALUATED
+RB_EC07,RB,Roblox,T02,EC07,Parental messaging restrictions,4,,,,,,,NOT_EVALUATED
+RB_EC08,RB,Roblox,T02,EC08,Content recommendations settings for parents,4,,,,,,,NOT_EVALUATED
+RB_EC09,RB,Roblox,T02,EC09,Screen time limits,4,,,,,,,NOT_EVALUATED
+RB_EC10,RB,Roblox,T02,EC10,Sharing user-generated content,4,,,,,,,NOT_EVALUATED
+RB_EC11,RB,Roblox,T03,EC11,Reporting tools,5,,,,,,,NOT_EVALUATED
+RB_EC12,RB,Roblox,T03,EC12,Voice reporting,5,,,,,,,NOT_EVALUATED
+RB_EC13,RB,Roblox,T03,EC13,Blocking,5,,,,,,,NOT_EVALUATED
+RB_EC14,RB,Roblox,T03,EC14,Muting,5,,,,,,,NOT_EVALUATED
+RB_EC15,RB,Roblox,T04,EC15,Moderators,6,,,,,,,NOT_EVALUATED
+RB_EC16,RB,Roblox,T04,EC16,Chat filters,6,,,,,,,NOT_EVALUATED
+RB_EC17,RB,Roblox,T05,EC17,Terrorism,7,,,,,,,NOT_EVALUATED
+RB_EC18,RB,Roblox,T05,EC18,Bullying,7,,,,,,,NOT_EVALUATED
+RB_EC19,RB,Roblox,T05,EC19,Inappropriate behaviour,7,,,,,,,NOT_EVALUATED
+RB_EC20,RB,Roblox,T06,EC20,Mental health resources,8,,,,,,,NOT_EVALUATED
+RB_EC21,RB,Roblox,T06,EC21,Advice on sharing personal information,8,,,,,,,NOT_EVALUATED
+MC_EC01,MC,Minecraft,T01,EC01,Age registration,3,,,,,,,NOT_EVALUATED
+MC_EC02,MC,Minecraft,T01,EC02,Child accounts,3,,,,,,,NOT_EVALUATED
+MC_EC03,MC,Minecraft,T01,EC03,Default age restrictions,3,,,,,,,NOT_EVALUATED
+MC_EC04,MC,Minecraft,T02,EC04,Parental account,4,,,,,,,NOT_EVALUATED
+MC_EC05,MC,Minecraft,T02,EC05,Parental PIN for settings,4,,,,,,,NOT_EVALUATED
+MC_EC06,MC,Minecraft,T02,EC06,Money limit by parents,4,,,,,,,NOT_EVALUATED
+MC_EC07,MC,Minecraft,T02,EC07,Parental messaging restrictions,4,,,,,,,NOT_EVALUATED
+MC_EC08,MC,Minecraft,T02,EC08,Content recommendations settings for parents,4,,,,,,,NOT_EVALUATED
+MC_EC09,MC,Minecraft,T02,EC09,Screen time limits,4,,,,,,,NOT_EVALUATED
+MC_EC10,MC,Minecraft,T02,EC10,Sharing user-generated content,4,,,,,,,NOT_EVALUATED
+MC_EC11,MC,Minecraft,T03,EC11,Reporting tools,5,,,,,,,NOT_EVALUATED
+MC_EC12,MC,Minecraft,T03,EC12,Voice reporting,5,,,,,,,NOT_EVALUATED
+MC_EC13,MC,Minecraft,T03,EC13,Blocking,5,,,,,,,NOT_EVALUATED
+MC_EC14,MC,Minecraft,T03,EC14,Muting,5,,,,,,,NOT_EVALUATED
+MC_EC15,MC,Minecraft,T04,EC15,Moderators,6,,,,,,,NOT_EVALUATED
+MC_EC16,MC,Minecraft,T04,EC16,Chat filters,6,,,,,,,NOT_EVALUATED
+MC_EC17,MC,Minecraft,T05,EC17,Terrorism,7,,,,,,,NOT_EVALUATED
+MC_EC18,MC,Minecraft,T05,EC18,Bullying,7,,,,,,,NOT_EVALUATED
+MC_EC19,MC,Minecraft,T05,EC19,Inappropriate behaviour,7,,,,,,,NOT_EVALUATED
+MC_EC20,MC,Minecraft,T06,EC20,Mental health resources,8,,,,,,,NOT_EVALUATED
+MC_EC21,MC,Minecraft,T06,EC21,Advice on sharing personal information,8,,,,,,,NOT_EVALUATED
+FN_EC01,FN,Fortnite,T01,EC01,Age registration,3,,,,,,,NOT_EVALUATED
+FN_EC02,FN,Fortnite,T01,EC02,Child accounts,3,,,,,,,NOT_EVALUATED
+FN_EC03,FN,Fortnite,T01,EC03,Default age restrictions,3,,,,,,,NOT_EVALUATED
+FN_EC04,FN,Fortnite,T02,EC04,Parental account,4,,,,,,,NOT_EVALUATED
+FN_EC05,FN,Fortnite,T02,EC05,Parental PIN for settings,4,,,,,,,NOT_EVALUATED
+FN_EC06,FN,Fortnite,T02,EC06,Money limit by parents,4,,,,,,,NOT_EVALUATED
+FN_EC07,FN,Fortnite,T02,EC07,Parental messaging restrictions,4,,,,,,,NOT_EVALUATED
+FN_EC08,FN,Fortnite,T02,EC08,Content recommendations settings for parents,4,,,,,,,NOT_EVALUATED
+FN_EC09,FN,Fortnite,T02,EC09,Screen time limits,4,,,,,,,NOT_EVALUATED
+FN_EC10,FN,Fortnite,T02,EC10,Sharing user-generated content,4,,,,,,,NOT_EVALUATED
+FN_EC11,FN,Fortnite,T03,EC11,Reporting tools,5,,,,,,,NOT_EVALUATED
+FN_EC12,FN,Fortnite,T03,EC12,Voice reporting,5,,,,,,,NOT_EVALUATED
+FN_EC13,FN,Fortnite,T03,EC13,Blocking,5,,,,,,,NOT_EVALUATED
+FN_EC14,FN,Fortnite,T03,EC14,Muting,5,,,,,,,NOT_EVALUATED
+FN_EC15,FN,Fortnite,T04,EC15,Moderators,6,,,,,,,NOT_EVALUATED
+FN_EC16,FN,Fortnite,T04,EC16,Chat filters,6,,,,,,,NOT_EVALUATED
+FN_EC17,FN,Fortnite,T05,EC17,Terrorism,7,,,,,,,NOT_EVALUATED
+FN_EC18,FN,Fortnite,T05,EC18,Bullying,7,,,,,,,NOT_EVALUATED
+FN_EC19,FN,Fortnite,T05,EC19,Inappropriate behaviour,7,,,,,,,NOT_EVALUATED
+FN_EC20,FN,Fortnite,T06,EC20,Mental health resources,8,,,,,,,NOT_EVALUATED
+FN_EC21,FN,Fortnite,T06,EC21,Advice on sharing personal information,8,,,,,,,NOT_EVALUATED
+PS_EC01,PS,PlayStation,T01,EC01,Age registration,3,,,,,,,NOT_EVALUATED
+PS_EC02,PS,PlayStation,T01,EC02,Child accounts,3,,,,,,,NOT_EVALUATED
+PS_EC03,PS,PlayStation,T01,EC03,Default age restrictions,3,,,,,,,NOT_EVALUATED
+PS_EC04,PS,PlayStation,T02,EC04,Parental account,4,,,,,,,NOT_EVALUATED
+PS_EC05,PS,PlayStation,T02,EC05,Parental PIN for settings,4,,,,,,,NOT_EVALUATED
+PS_EC06,PS,PlayStation,T02,EC06,Money limit by parents,4,,,,,,,NOT_EVALUATED
+PS_EC07,PS,PlayStation,T02,EC07,Parental messaging restrictions,4,,,,,,,NOT_EVALUATED
+PS_EC08,PS,PlayStation,T02,EC08,Content recommendations settings for parents,4,,,,,,,NOT_EVALUATED
+PS_EC09,PS,PlayStation,T02,EC09,Screen time limits,4,,,,,,,NOT_EVALUATED
+PS_EC10,PS,PlayStation,T02,EC10,Sharing user-generated content,4,,,,,,,NOT_EVALUATED
+PS_EC11,PS,PlayStation,T03,EC11,Reporting tools,5,,,,,,,NOT_EVALUATED
+PS_EC12,PS,PlayStation,T03,EC12,Voice reporting,5,,,,,,,NOT_EVALUATED
+PS_EC13,PS,PlayStation,T03,EC13,Blocking,5,,,,,,,NOT_EVALUATED
+PS_EC14,PS,PlayStation,T03,EC14,Muting,5,,,,,,,NOT_EVALUATED
+PS_EC15,PS,PlayStation,T04,EC15,Moderators,6,,,,,,,NOT_EVALUATED
+PS_EC16,PS,PlayStation,T04,EC16,Chat filters,6,,,,,,,NOT_EVALUATED
+PS_EC17,PS,PlayStation,T05,EC17,Terrorism,7,,,,,,,NOT_EVALUATED
+PS_EC18,PS,PlayStation,T05,EC18,Bullying,7,,,,,,,NOT_EVALUATED
+PS_EC19,PS,PlayStation,T05,EC19,Inappropriate behaviour,7,,,,,,,NOT_EVALUATED
+PS_EC20,PS,PlayStation,T06,EC20,Mental health resources,8,,,,,,,NOT_EVALUATED
+PS_EC21,PS,PlayStation,T06,EC21,Advice on sharing personal information,8,,,,,,,NOT_EVALUATED
+XB_EC01,XB,Xbox,T01,EC01,Age registration,3,,,,,,,NOT_EVALUATED
+XB_EC02,XB,Xbox,T01,EC02,Child accounts,3,,,,,,,NOT_EVALUATED
+XB_EC03,XB,Xbox,T01,EC03,Default age restrictions,3,,,,,,,NOT_EVALUATED
+XB_EC04,XB,Xbox,T02,EC04,Parental account,4,,,,,,,NOT_EVALUATED
+XB_EC05,XB,Xbox,T02,EC05,Parental PIN for settings,4,,,,,,,NOT_EVALUATED
+XB_EC06,XB,Xbox,T02,EC06,Money limit by parents,4,,,,,,,NOT_EVALUATED
+XB_EC07,XB,Xbox,T02,EC07,Parental messaging restrictions,4,,,,,,,NOT_EVALUATED
+XB_EC08,XB,Xbox,T02,EC08,Content recommendations settings for parents,4,,,,,,,NOT_EVALUATED
+XB_EC09,XB,Xbox,T02,EC09,Screen time limits,4,,,,,,,NOT_EVALUATED
+XB_EC10,XB,Xbox,T02,EC10,Sharing user-generated content,4,,,,,,,NOT_EVALUATED
+XB_EC11,XB,Xbox,T03,EC11,Reporting tools,5,,,,,,,NOT_EVALUATED
+XB_EC12,XB,Xbox,T03,EC12,Voice reporting,5,,,,,,,NOT_EVALUATED
+XB_EC13,XB,Xbox,T03,EC13,Blocking,5,,,,,,,NOT_EVALUATED
+XB_EC14,XB,Xbox,T03,EC14,Muting,5,,,,,,,NOT_EVALUATED
+XB_EC15,XB,Xbox,T04,EC15,Moderators,6,,,,,,,NOT_EVALUATED
+XB_EC16,XB,Xbox,T04,EC16,Chat filters,6,,,,,,,NOT_EVALUATED
+XB_EC17,XB,Xbox,T05,EC17,Terrorism,7,,,,,,,NOT_EVALUATED
+XB_EC18,XB,Xbox,T05,EC18,Bullying,7,,,,,,,NOT_EVALUATED
+XB_EC19,XB,Xbox,T05,EC19,Inappropriate behaviour,7,,,,,,,NOT_EVALUATED
+XB_EC20,XB,Xbox,T06,EC20,Mental health resources,8,,,,,,,NOT_EVALUATED
+XB_EC21,XB,Xbox,T06,EC21,Advice on sharing personal information,8,,,,,,,NOT_EVALUATED

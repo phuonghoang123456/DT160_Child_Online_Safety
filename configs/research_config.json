@@ -1,0 +1,76 @@
+{
+    "project_id": "DT160",
+    "project_name": "Child Online Safety in Metaverse-Ready Games",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "research_method": "Comparative Thematic Analysis",
+    "theoretical_framework": "Situational Crime Prevention",
+    "platforms": [
+        {
+            "id": "RB",
+            "name": "Roblox",
+            "type": "game"
+        },
+        {
+            "id": "MC",
+            "name": "Minecraft",
+            "type": "game"
+        },
+        {
+            "id": "FN",
+            "name": "Fortnite",
+            "type": "game"
+        },
+        {
+            "id": "PS",
+            "name": "PlayStation",
+            "type": "console"
+        },
+        {
+            "id": "XB",
+            "name": "Xbox",
+            "type": "console"
+        }
+    ],
+    "baseline": {
+        "theme_count": 6,
+        "subcategory_count": 15,
+        "scp_technique_count": 25,
+        "score_values": [0, 1, 2],
+        "missing_value": null
+    },
+    "data_periods": {
+        "historical": "2024-2025",
+        "current": "2026"
+    },
+    "improved_method": {
+        "dimensions": [
+            "Chat",
+            "Reporting",
+            "Privacy",
+            "Moderation",
+            "Parental Controls"
+        ],
+        "evidence_tracking": true,
+        "sha256_verification": true,
+        "privacy_extension": true
+    },
+    "experiments": {
+        "rounds": 3,
+        "random_seeds": [42, 43, 44],
+        "rater_count": 2
+    },
+    "evaluation_metrics": [
+        "cohen_kappa",
+        "paper_agreement",
+        "coverage",
+        "actionable_gaps",
+        "stability",
+        "error_analysis"
+    ],
+    "ethical_constraints": {
+        "public_documents_only": true,
+        "direct_child_participation": false,
+        "personal_data_collection": false,
+        "contact_real_users": false
+    }
+}

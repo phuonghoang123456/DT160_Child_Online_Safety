@@ -1,0 +1,31 @@
+﻿platform_id,platform_name,theme_id,theme_name,criterion_count,score_0_count,score_1_count,score_2_count,total_score,maximum_score,mean_score,coverage_percent,specific_measure_percent,normalized_score_percent,dataset_role
+RB,Roblox,T01,Age restrictions and measures,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+RB,Roblox,T02,Parental settings,7,0,5,2,9,14,1.285714,100.0,28.5714,64.2857,PUBLISHED_REFERENCE
+RB,Roblox,T03,User empowerment features,4,1,3,0,3,8,0.75,75.0,0.0,37.5,PUBLISHED_REFERENCE
+RB,Roblox,T04,Moderation,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+RB,Roblox,T05,Prohibition and zero tolerance policy,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+RB,Roblox,T06,User information and support,2,0,1,1,3,4,1.5,100.0,50.0,75.0,PUBLISHED_REFERENCE
+MC,Minecraft,T01,Age restrictions and measures,3,1,2,0,2,6,0.666667,66.6667,0.0,33.3333,PUBLISHED_REFERENCE
+MC,Minecraft,T02,Parental settings,7,4,3,0,3,14,0.428571,42.8571,0.0,21.4286,PUBLISHED_REFERENCE
+MC,Minecraft,T03,User empowerment features,4,1,3,0,3,8,0.75,75.0,0.0,37.5,PUBLISHED_REFERENCE
+MC,Minecraft,T04,Moderation,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+MC,Minecraft,T05,Prohibition and zero tolerance policy,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+MC,Minecraft,T06,User information and support,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+FN,Fortnite,T01,Age restrictions and measures,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+FN,Fortnite,T02,Parental settings,7,2,4,1,6,14,0.857143,71.4286,14.2857,42.8571,PUBLISHED_REFERENCE
+FN,Fortnite,T03,User empowerment features,4,0,4,0,4,8,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+FN,Fortnite,T04,Moderation,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+FN,Fortnite,T05,Prohibition and zero tolerance policy,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+FN,Fortnite,T06,User information and support,2,1,1,0,1,4,0.5,50.0,0.0,25.0,PUBLISHED_REFERENCE
+PS,PlayStation,T01,Age restrictions and measures,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+PS,PlayStation,T02,Parental settings,7,0,5,2,9,14,1.285714,100.0,28.5714,64.2857,PUBLISHED_REFERENCE
+PS,PlayStation,T03,User empowerment features,4,0,4,0,4,8,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+PS,PlayStation,T04,Moderation,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+PS,PlayStation,T05,Prohibition and zero tolerance policy,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+PS,PlayStation,T06,User information and support,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T01,Age restrictions and measures,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T02,Parental settings,7,0,7,0,7,14,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T03,User empowerment features,4,0,4,0,4,8,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T04,Moderation,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T05,Prohibition and zero tolerance policy,3,0,3,0,3,6,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE
+XB,Xbox,T06,User information and support,2,0,2,0,2,4,1.0,100.0,0.0,50.0,PUBLISHED_REFERENCE

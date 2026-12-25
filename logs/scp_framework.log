@@ -1,0 +1,97 @@
+=================================================================
+DT160 - SCP FRAMEWORK
+=================================================================
+
+[1] CHECK INPUT FILES
+[PASS] docs\rubric\coding_framework.json
+[PASS] results\metrics\coding_framework_validation.json
+
+[2] FIVE SCP GROUPS
+G01 | Increase the effort
+G02 | Increase the risks
+G03 | Reduce the rewards
+G04 | Reduce provocations
+G05 | Remove excuses
+
+[3] TWENTY-FIVE SCP TECHNIQUES
+SCP01 | G01 | Target harden
+SCP02 | G01 | Control access to facilities
+SCP03 | G01 | Screen exits
+SCP04 | G01 | Deflect offenders
+SCP05 | G01 | Control tools/weapons
+SCP06 | G02 | Extend guardianship
+SCP07 | G02 | Assist natural surveillance
+SCP08 | G02 | Reduce anonymity
+SCP09 | G02 | Utilize place managers
+SCP10 | G02 | Strengthen formal surveillance
+SCP11 | G03 | Conceal targets
+SCP12 | G03 | Remove targets
+SCP13 | G03 | Identify property
+SCP14 | G03 | Disrupt markets
+SCP15 | G03 | Deny benefits
+SCP16 | G04 | Reduce frustrations and stress
+SCP17 | G04 | Avoid disputes
+SCP18 | G04 | Reduce emotional arousal
+SCP19 | G04 | Neutralize peer pressure
+SCP20 | G04 | Discourage imitation
+SCP21 | G05 | Set rules
+SCP22 | G05 | Post instructions
+SCP23 | G05 | Alert conscience
+SCP24 | G05 | Assist compliance
+SCP25 | G05 | Control drugs and alcohol
+
+[4] TECHNIQUE DISTRIBUTION
+G01 | Increase the effort | TECHNIQUES: 5
+G02 | Increase the risks | TECHNIQUES: 5
+G03 | Reduce the rewards | TECHNIQUES: 5
+G04 | Reduce provocations | TECHNIQUES: 5
+G05 | Remove excuses | TECHNIQUES: 5
+
+[5] SCP MAPPING TEMPLATE
+EVALUATION CRITERIA: 21
+SCP TECHNIQUES: 25
+POTENTIAL MAPPING ROWS: 525
+MAPPING TYPE: MANY_TO_MANY
+ASSIGNED MAPPINGS: 0
+
+[6] VALIDATION
+[PASS] Previous step completed
+[PASS] Paper DOI
+[PASS] SCP group count
+[PASS] Unique group IDs
+[PASS] SCP technique count
+[PASS] Unique technique IDs
+[PASS] Sequential technique IDs
+[PASS] Valid group references
+[PASS] Five techniques per group
+[PASS] Evaluation criterion count
+[PASS] Mapping template row count
+[PASS] Unique mapping IDs
+[PASS] Valid criterion references
+[PASS] Valid technique references
+[PASS] Many-to-many mapping enabled
+[PASS] Multiple techniques allowed
+[PASS] Human review required
+[PASS] Evidence required
+[PASS] No fabricated mapping
+[PASS] Initial mapping status
+
+[7] SAVE OUTPUT FILES
+[SAVED] docs/rubric/scp_framework.json
+[SAVED] data/reference/scp_groups.csv
+[SAVED] data/reference/scp_techniques.csv
+[SAVED] data/reference/scp_mapping_template.csv
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+TOTAL SCP GROUPS: 5
+TOTAL SCP TECHNIQUES: 25
+TOTAL EVALUATION CRITERIA: 21
+TOTAL MAPPING ROWS: 525
+ASSIGNED MAPPINGS IN NEW TEMPLATE: 0
+TOTAL CHECKS: 20
+PASSED: 20
+FAILED: 0
+SCP FRAMEWORK STATUS: SUCCESS
+READY FOR STEP 2.7

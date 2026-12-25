@@ -1,0 +1,7 @@
+{
+ "RB":[1,2,2,2,null,2,2,null,2,null,2,null,2,2,2,2,1,1,1,2,2],
+ "MC":[null,2,null,2,null,null,2,null,null,null,2,null,null,null,1,null,1,1,1,null,null],
+ "FN":[null,null,null,null,null,null,null,null,null,null,1,2,null,null,1,null,1,1,1,null,null],
+ "PS":[1,2,2,2,null,2,2,null,1,2,2,2,2,1,2,null,null,1,1,2,2],
+ "XB":[null,2,null,2,null,2,1,null,2,null,1,null,1,1,2,null,1,1,1,1,null]
+}

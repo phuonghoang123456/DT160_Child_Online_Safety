@@ -1,0 +1,209 @@
+
+{
+    "project_id": "DT160",
+    "methodology_version": "1.0.0",
+    "paper_doi": "10.1093/cybsec/tyag016",
+    "original_methodology": {
+        "research_approach": "Qualitative",
+        "research_design": "Comparative document analysis",
+        "analysis_method": "Comparative thematic analysis",
+        "coding_framework": "Grounded theory-informed coding",
+        "theoretical_framework": "Situational Crime Prevention",
+        "source_location": {
+            "methodology_pages": [5, 6, 7],
+            "coding_framework_figure": 1,
+            "coding_framework_page": 8,
+            "data_source_tables": [1, 2],
+            "result_tables": [3, 4, 5, 6, 7, 8]
+        },
+        "data_collection": {
+            "initial_collection_period": {
+                "start": "2024-05",
+                "end": "2024-07"
+            },
+            "document_update_period": "2025-03",
+            "source_types": [
+                "Community standards",
+                "Safety guidelines",
+                "Parental control instructions",
+                "End User License Agreements",
+                "Usage guidelines",
+                "Reporting instructions",
+                "Blocking instructions",
+                "Codes of conduct"
+            ],
+            "platform_count": 5
+        },
+        "coding_stages": [
+            {
+                "id": "OC",
+                "order": 1,
+                "name": "Open Coding",
+                "description": "Identify initial concepts and safety measures in platform policy documents."
+            },
+            {
+                "id": "AC",
+                "order": 2,
+                "name": "Axial Coding",
+                "description": "Compare and refine codes across platforms and identify relationships between categories."
+            },
+            {
+                "id": "SC",
+                "order": 3,
+                "name": "Selective Coding",
+                "description": "Consolidate categories into six overarching themes."
+            }
+        ],
+        "quality_control": {
+            "iterative_code_refinement": true,
+            "team_discussion": true,
+            "cross_checking": true,
+            "consensus_resolution": true
+        },
+        "initial_thematic_areas": [
+            "Parental controls",
+            "Reporting",
+            "Blocking and muting",
+            "Moderation",
+            "Inappropriate behaviours",
+            "Additional resources"
+        ],
+        "final_themes": [
+            {
+                "id": "T01",
+                "name": "Age restrictions and measures"
+            },
+            {
+                "id": "T02",
+                "name": "Parental settings"
+            },
+            {
+                "id": "T03",
+                "name": "User empowerment features"
+            },
+            {
+                "id": "T04",
+                "name": "Moderation"
+            },
+            {
+                "id": "T05",
+                "name": "Prohibition and zero-tolerance policies"
+            },
+            {
+                "id": "T06",
+                "name": "User information and support"
+            }
+        ],
+        "subcategory_count": 15,
+        "scp_framework_technique_count": 25,
+        "direct_effectiveness_measurement": false
+    },
+    "replication_methodology": {
+        "implementation_language": "Python",
+        "replication_type": "Document-based methodological replication",
+        "human_coding_required": true,
+        "automatic_data_processing": true,
+        "automatic_final_coding": false,
+        "historical_replication": {
+            "enabled": true,
+            "period": "2024-2025",
+            "require_historical_evidence": true
+        },
+        "current_analysis": {
+            "enabled": true,
+            "period": "2026",
+            "separate_from_historical_replication": true
+        },
+        "score_mapping": {
+            "0": "No mention in examined policy documents",
+            "1": "Measure mentioned in policy documents",
+            "2": "Clear mention of strong specific tools or procedures"
+        },
+        "missing_evidence": {
+            "score": null,
+            "label": "NOT_EVALUATED",
+            "treat_as_zero": false
+        },
+        "evidence_requirements": [
+            "source_id",
+            "platform_id",
+            "source_url",
+            "document_version",
+            "access_date",
+            "evidence_text",
+            "evidence_location",
+            "code_id",
+            "coding_rationale",
+            "coder_id"
+        ],
+        "integrity_verification": {
+            "enabled": true,
+            "algorithm": "SHA256"
+        },
+        "output_formats": [
+            "CSV",
+            "JSON",
+            "PNG"
+        ],
+        "workflow": [
+            {
+                "id": "M01",
+                "name": "Source identification"
+            },
+            {
+                "id": "M02",
+                "name": "Document collection"
+            },
+            {
+                "id": "M03",
+                "name": "Data preprocessing"
+            },
+            {
+                "id": "M04",
+                "name": "Open coding"
+            },
+            {
+                "id": "M05",
+                "name": "Axial coding"
+            },
+            {
+                "id": "M06",
+                "name": "Selective coding"
+            },
+            {
+                "id": "M07",
+                "name": "Comparative analysis"
+            },
+            {
+                "id": "M08",
+                "name": "SCP mapping"
+            },
+            {
+                "id": "M09",
+                "name": "Reference result comparison"
+            },
+            {
+                "id": "M10",
+                "name": "Gap analysis"
+            }
+        ]
+    },
+    "proposed_extensions": {
+        "privacy_dimension": true,
+        "structured_evidence_tracking": true,
+        "quantitative_policy_comparison": true,
+        "coding_reliability_analysis": true,
+        "experimental_rounds": 3,
+        "random_seeds": [42, 43, 44],
+        "status": "PROPOSED",
+        "note": "These extensions belong to DT160 and are not claimed to be part of the original study."
+    },
+    "research_constraints": {
+        "public_documents_only": true,
+        "collect_personal_data": false,
+        "interact_with_children": false,
+        "simulate_harmful_behavior": false,
+        "build_website": false,
+        "claim_real_world_effectiveness": false
+    }
+}
